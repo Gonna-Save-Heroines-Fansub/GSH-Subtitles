@@ -1,0 +1,212 @@
+﻿[Script Info]
+Title: English (US)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 640
+PlayResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.56,0:00:03.73,Default,Miyuki,0,0,0,,Okay, let's all toast Izumi-chan for her win.
+Dialogue: 0,0:00:04.00,0:00:05.73,Default,All,0,0,0,,Cheers!
+Dialogue: 0,0:00:06.69,0:00:08.86,Default,Izumi,0,0,0,,Thanks so much, you guys.
+Dialogue: 0,0:00:12.85,0:00:16.29,Default,Miyuki,0,0,0,,This is delicious. Tastes just like haute cuisine.
+Dialogue: 0,0:00:16.29,0:00:18.49,Default,Aoba,0,0,0,,I helped him cook it.
+Dialogue: 0,0:00:18.49,0:00:21.12,Default,Aroma,0,0,0,,Bet all you did was nibble the food.
+Dialogue: 0,0:00:21.75,0:00:24.29,Default,Izumi,0,0,0,,Th-This is amazing, Kotesashi-kun.
+Dialogue: 0,0:00:24.29,0:00:27.50,Default,Chiyo,0,0,0,,Wow, so you can cook, too, Koyo-chin?
+Dialogue: 0,0:00:27.76,0:00:31.63,Default,Koyo,0,0,0,,My aunt runs a restaurant, \Nand I help her out sometimes.
+Dialogue: 0,0:00:31.90,0:00:35.74,Default,Aroma,0,0,0,,Where does it end? You're already \Na wannabe massage therapist, and now this?
+Dialogue: 0,0:00:35.74,0:00:37.64,Default,Aroma,0,0,0,,But I must admit, this {\i1}is{\i0} pretty good.
+Dialogue: 0,0:00:37.91,0:00:40.14,Default,Aoba,0,0,0,,You rock, Koyo.
+Dialogue: 0,0:00:40.14,0:00:44.80,Default,Aroma,0,0,0,,You're supposed to stay seated during meals! \NJeez, didn't anyone teach you manners, Aoba?
+Dialogue: 0,0:00:44.80,0:00:47.40,Default,Aoba,0,0,0,,Didn't anyone teach {\i1}you{\i0} \Nnot to eat like a pig?
+Dialogue: 0,0:00:49.01,0:00:52.96,Default,Chiyo,0,0,0,,Still, I gotta say, I'm glad \Nyou finally got your win.
+Dialogue: 0,0:00:53.73,0:00:57.55,Default,Chiyo,0,0,0,,I heard you were in a slump or something.\N How'd you get out of it?
+Dialogue: 0,0:00:57.55,0:00:58.51,Default,Izumi,0,0,0,,Well...
+Dialogue: 0,0:00:59.49,0:01:01.79,Default,Izumi,0,0,0,,It's thanks to Kotesashi-kun.
+Dialogue: 0,0:01:02.11,0:01:06.79,Default,Izumi,0,0,0,,His massage finally helped me clear my mind\N so that I could swim better.
+Dialogue: 0,0:01:07.71,0:01:11.28,Default,Izumi,0,0,0,,My body felt so limber, \NI almost didn't recognize myself.
+Dialogue: 0,0:01:12.08,0:01:16.05,Default,Izumi,0,0,0,,Kotesashi-kun, I know this \Nis belated, but thank you.
+Dialogue: 0,0:01:16.57,0:01:19.55,Default,Izumi,0,0,0,,It's all because of you that I won.
+Dialogue: 0,0:01:20.35,0:01:23.44,Default,Koyo,0,0,0,,I can't take credit. \NIt's only because you're so talented.
+Dialogue: 0,0:01:24.40,0:01:26.46,Default,Miyuki,0,0,0,,That's our Koyo-kun.
+Dialogue: 0,0:01:26.46,0:01:28.69,Default,Miyuki,0,0,0,,But what exactly did you do for her?
+Dialogue: 0,0:01:28.69,0:01:30.44,Default,Koyo,0,0,0,,Well, I...
+Dialogue: 0,0:01:34.24,0:01:36.45,Default,Izumi,0,0,0,,You can't tell them.
+Dialogue: 0,0:01:36.45,0:01:38.16,Default,Aroma,0,0,0,,Huh? Why not?
+Dialogue: 0,0:01:38.16,0:01:40.83,Default,Aoba,0,0,0,,That's not fair. We should know, too.
+Dialogue: 0,0:01:41.12,0:01:43.83,Default,Izumi,0,0,0,,No. It must stay a secret.
+Dialogue: 0,0:01:45.36,0:01:47.55,Default,Miyuki,0,0,0,,Now, now, there's no harm in it.
+Dialogue: 0,0:01:47.55,0:01:50.58,Default,Miyuki,0,0,0,,Izumi-chan's allowed a secret or two.
+Dialogue: 0,0:01:50.94,0:01:54.67,Default,Miyuki,0,0,0,,In any case, it'd be a shame \Nif we let this good food go cold.
+Dialogue: 0,0:01:54.67,0:01:56.05,Default,All,0,0,0,,Yeah.
+Dialogue: 0,0:01:56.05,0:01:59.01,Default,Sign,0,0,0,,{\an8}HANDS OFF: SAWARANAIDE KOTESASHI-KUN
+Dialogue: 0,0:02:05.63,0:02:09.52,Default,Koyo,0,0,0,,Aoba-san, have you already eaten your fill?
+Dialogue: 0,0:02:09.52,0:02:11.77,Default,Koyo,0,0,0,,You've hardly touched your food.
+Dialogue: 0,0:02:12.48,0:02:15.03,Default,Koyo,0,0,0,,You need to eat properly to stay in shape.
+Dialogue: 0,0:02:17.61,0:02:18.78,Default,Aoba,0,0,0,,If that's the case...
+Dialogue: 0,0:02:19.60,0:02:23.53,Default,Aoba,0,0,0,,I'll eat a little more \Nif you feed me personally, Koyo.
+Dialogue: 0,0:02:24.34,0:02:26.16,Default,Koyo,0,0,0,,Huh? But why?
+Dialogue: 0,0:02:26.16,0:02:29.36,Default,Aoba,0,0,0,,Because we agreed you'd do\N whatever I tell you.
+Dialogue: 0,0:02:29.36,0:02:29.92,Default,Aoba,0,0,0,,Come on.
+Dialogue: 0,0:02:32.85,0:02:36.17,Default,Koyo,0,0,0,,{\i1}Well, if it gets her to eat...
+Dialogue: 0,0:02:36.17,0:02:37.42,Default,Koyo,0,0,0,,Okay, you win.
+Dialogue: 0,0:02:41.01,0:02:42.43,Default,Aoba,0,0,0,,Yummy!
+Dialogue: 0,0:02:43.15,0:02:44.87,Default,Aoba,0,0,0,,Thanks, Koyo.
+Dialogue: 0,0:02:44.87,0:02:46.91,Default,Koyo,0,0,0,,{\i1}Why's she being so clingy?
+Dialogue: 0,0:02:49.44,0:02:51.28,Default,Koyo,0,0,0,,Aoba-san, please let go.
+Dialogue: 0,0:02:51.28,0:02:52.56,Default,Aoba,0,0,0,,Aw.
+Dialogue: 0,0:02:52.56,0:02:56.54,Default,Miyuki,0,0,0,,That's enough, Aoba. \NYou're making him uncomfortable.
+Dialogue: 0,0:02:57.81,0:03:02.32,Default,Aoba,0,0,0,,{\i1}Well, this much PDA \Nshould have his heart racing.
+Dialogue: 0,0:03:02.32,0:03:03.41,Default,Aoba,0,0,0,,Oh, fine.
+Dialogue: 0,0:03:03.85,0:03:07.91,Default,Miyuki,0,0,0,,Still, I'm glad you're finally settling\N into our dorm, Koyo-kun.
+Dialogue: 0,0:03:08.17,0:03:10.11,Default,Koyo,0,0,0,,Uh, I guess I am.
+Dialogue: 0,0:03:10.70,0:03:13.11,Default,Koyo,0,0,0,,{\i1}Does this count as "settling in"?
+Dialogue: 0,0:03:19.97,0:03:21.97,Default,Aroma,0,0,0,,Chiyo-san, are you tired?
+Dialogue: 0,0:03:22.31,0:03:25.85,Default,Chiyo,0,0,0,,Nah, my eyes just feel heavy.
+Dialogue: 0,0:03:25.85,0:03:28.85,Default,Aroma,0,0,0,,You were up all night \Ngaming again, weren't you?
+Dialogue: 0,0:03:29.84,0:03:32.20,Default,Chiyo,0,0,0,,I have a rival I really need to beat.
+Dialogue: 0,0:03:32.20,0:03:35.86,Default,Aroma,0,0,0,,Now you're acting like \Na shonen manga protagonist.
+Dialogue: 0,0:03:35.86,0:03:40.49,Default,Miyuki,0,0,0,,I heard you skipped practice yesterday. \NI hope that wasn't due to your gaming.
+Dialogue: 0,0:03:41.49,0:03:43.03,Default,Chiyo,0,0,0,,Of course not.
+Dialogue: 0,0:03:43.67,0:03:44.53,Default,Miyuki,0,0,0,,Oh, jeez.
+Dialogue: 0,0:03:44.99,0:03:46.74,Default,Chiyo,0,0,0,,Anyway, you can relax.
+Dialogue: 0,0:03:47.04,0:03:49.50,Default,Chiyo,0,0,0,,I promise I'll go to practice tomorrow.
+Dialogue: 0,0:04:02.63,0:04:06.51,Default,Chiyo,0,0,0,,Bah! I lost {\i1}again{\i0}! \NThis kid's way too overpowered.
+Dialogue: 0,0:04:08.56,0:04:10.61,Default,Chiyo,0,0,0,,Midnight already?
+Dialogue: 0,0:04:10.61,0:04:12.14,Default,Chiyo,0,0,0,,One last round.
+Dialogue: 0,0:04:14.29,0:04:15.15,Default,Chiyo,0,0,0,,Who's that?
+Dialogue: 0,0:04:15.47,0:04:16.69,Default,Chiyo,0,0,0,,You can come in.
+Dialogue: 0,0:04:21.44,0:04:23.01,Default,Chiyo,0,0,0,,Koyo-chin?
+Dialogue: 0,0:04:23.01,0:04:25.16,Default,Koyo,0,0,0,,Sorry. I know it's really late.
+Dialogue: 0,0:04:25.16,0:04:27.46,Default,Chiyo,0,0,0,,Here for your next one-night stand?
+Dialogue: 0,0:04:27.46,0:04:28.66,Default,Koyo,0,0,0,,A-Absolutely not!
+Dialogue: 0,0:04:28.66,0:04:30.47,Default,Chiyo,0,0,0,,Then, what's up?
+Dialogue: 0,0:04:30.47,0:04:32.91,Default,Chiyo,0,0,0,,Gonna tell me to hit the hay already?
+Dialogue: 0,0:04:33.21,0:04:35.67,Default,Koyo,0,0,0,,Well, I {\i1}do{\i0} want you to turn in early.
+Dialogue: 0,0:04:35.84,0:04:37.83,Default,Koyo,0,0,0,,But you won't listen to me.
+Dialogue: 0,0:04:38.92,0:04:42.05,Default,Koyo,0,0,0,,So I'm here to help you\N win your online game.
+Dialogue: 0,0:04:43.46,0:04:48.60,Default,Koyo,0,0,0,,Our chairman told me to create an environment \Nwhere all of you can focus on sports.
+Dialogue: 0,0:04:48.60,0:04:52.31,Default,Koyo,0,0,0,,So I'll get in trouble \Nif you don't show up for practice.
+Dialogue: 0,0:04:52.83,0:04:56.56,Default,Koyo,0,0,0,,If you're up late gaming because\N you want to beat a tough opponent,
+Dialogue: 0,0:04:57.00,0:04:59.32,Default,Koyo,0,0,0,,then I'll just have to help you win.
+Dialogue: 0,0:04:59.76,0:05:05.20,Default,Koyo,0,0,0,,For that, we need you in top condition\N to win your game so you can sleep earlier.
+Dialogue: 0,0:05:05.20,0:05:08.20,Default,Chiyo,0,0,0,,Huh? And how're we supposed to do that?
+Dialogue: 0,0:05:08.20,0:05:12.84,Default,Koyo,0,0,0,,From what I can see, you've been \Ngaming so much, your eyes are tired.
+Dialogue: 0,0:05:12.84,0:05:16.53,Default,Koyo,0,0,0,,I believe this fatigue comes \Nfrom your neck and shoulders.
+Dialogue: 0,0:05:16.53,0:05:20.46,Default,Chiyo,0,0,0,,I see. So you're here to massage me\N and make me all better.
+Dialogue: 0,0:05:20.90,0:05:22.47,Default,Chiyo,0,0,0,,A massage does sound sweet.
+Dialogue: 0,0:05:23.27,0:05:26.51,Default,Chiyo,0,0,0,,And I {\i1}have{\i0} been feeling pretty stiff lately.
+Dialogue: 0,0:05:26.51,0:05:29.35,Default,Chiyo,0,0,0,,You can go ahead and start with my neck.
+Dialogue: 0,0:05:29.35,0:05:32.64,Default,Koyo,0,0,0,,We do need to loosen up your neck,
+Dialogue: 0,0:05:32.64,0:05:35.47,Default,Koyo,0,0,0,,but there's a more effective \Nmassage we can do.
+Dialogue: 0,0:05:37.05,0:05:38.11,Default,Koyo,0,0,0,,We'll massage...
+Dialogue: 0,0:05:38.11,0:05:39.48,Default,Koyo,0,0,0,,your armpits!
+Dialogue: 0,0:05:39.94,0:05:43.59,Default,Koyo,0,0,0,,Massaging your armpits and the side \Nof your torso will loosen up your neck.
+Dialogue: 0,0:05:43.59,0:05:45.49,Default,Chiyo,0,0,0,,What? My {\i1}armpits{\i0}?!
+Dialogue: 0,0:05:46.22,0:05:50.37,Default,Koyo,0,0,0,,Will you allow me to massage \Nyour armpits, Chiyo-san?
+Dialogue: 0,0:05:50.68,0:05:53.74,Default,Chiyo,0,0,0,,{\i1}What the... Is this dude nuts?
+Dialogue: 0,0:05:53.74,0:05:56.50,Default,Chiyo,0,0,0,,{\i1}Wh-Why work on my {\i0}armpits{\i1}?
+Dialogue: 0,0:05:59.83,0:06:02.13,Default,Chiyo,0,0,0,,{\i1}Actually, if it feels good, who cares?
+Dialogue: 0,0:06:02.13,0:06:03.91,Default,Chiyo,0,0,0,,Sure, go ahead.
+Dialogue: 0,0:06:03.91,0:06:07.08,Default,Chiyo,0,0,0,,But don't make it all ticklish, Koyo-chin.
+Dialogue: 0,0:06:08.01,0:06:12.01,Default,Koyo,0,0,0,,It'll be fine. This massage \Nwon't tickle at all.
+Dialogue: 0,0:06:12.01,0:06:15.02,Default,Chiyo,0,0,0,,Huh? Uh, what's the catch?
+Dialogue: 0,0:06:15.54,0:06:18.11,Default,Koyo,0,0,0,,You'll just have to wait\N and see for yourself.
+Dialogue: 0,0:06:18.11,0:06:19.87,Default,Koyo,0,0,0,,Okay, let's go to your bed.
+Dialogue: 0,0:06:20.84,0:06:22.27,Default,Koyo,0,0,0,,Wait, it's a mess!
+Dialogue: 0,0:06:22.70,0:06:25.16,Default,Koyo,0,0,0,,When was the last time\N you cleaned this room?!
+Dialogue: 0,0:06:25.16,0:06:27.03,Default,Koyo,0,0,0,,I can't massage you like this.
+Dialogue: 0,0:06:28.33,0:06:31.33,Default,Chiyo,0,0,0,,Well, since you're here, \Nmaybe you can clean up for me?
+Dialogue: 0,0:06:32.80,0:06:35.17,Default,Chiyo,0,0,0,,You want me to go to practice, don't you?
+Dialogue: 0,0:06:35.80,0:06:38.04,Default,Koyo,0,0,0,,Ugh, fine. I'll do it.
+Dialogue: 0,0:06:38.04,0:06:39.62,Default,Chiyo,0,0,0,,Thanks, Mom.
+Dialogue: 0,0:06:39.62,0:06:41.04,Default,Koyo,0,0,0,,And I'm not your mom.
+Dialogue: 0,0:06:43.42,0:06:45.98,Default,Koyo,0,0,0,,Put bottles in the trash\N when you finish them.
+Dialogue: 0,0:06:45.98,0:06:47.17,Default,Chiyo,0,0,0,,Sure thing.
+Dialogue: 0,0:06:47.17,0:06:48.62,Default,Koyo,0,0,0,,Honestly.
+Dialogue: 0,0:06:51.25,0:06:52.73,Default,Koyo,0,0,0,,{\i1}Wait, these bottles...
+Dialogue: 0,0:06:50.93,0:06:54.68,Default,Sign,0,0,0,,{\an8}MOIST SPRING WATER | WAI OCHA TEA
+Dialogue: 0,0:06:53.38,0:06:54.68,Default,Chiyo,0,0,0,,So I was wondering...
+Dialogue: 0,0:06:54.68,0:06:58.64,Default,Chiyo,0,0,0,,Who do you like better, Koyo-chin?\N Izumi or Aoba?
+Dialogue: 0,0:06:59.48,0:07:02.19,Default,Koyo,0,0,0,,Excuse me? Why bring them up?
+Dialogue: 0,0:07:02.81,0:07:06.07,Default,Chiyo,0,0,0,,It's obvious they both have a thing for you.
+Dialogue: 0,0:07:07.93,0:07:09.57,Default,Koyo,0,0,0,,{\i1}If that's really true...
+Dialogue: 0,0:07:09.99,0:07:12.07,Default,Vice Principal,0,0,0,,{\i1}Our girls are at a critical stage\N of their careers.
+Dialogue: 0,0:07:12.29,0:07:15.20,Default,Vice Principal,0,0,0,,{\i1}Romantic dalliances \Nare out of the question.
+Dialogue: 0,0:07:15.20,0:07:18.51,Default,Chiyo,0,0,0,,They might not be totally \Ncrushing on you right now,
+Dialogue: 0,0:07:18.51,0:07:21.92,Default,Chiyo,0,0,0,,but they're bound to fall \Nfor you sooner or later.
+Dialogue: 0,0:07:21.92,0:07:26.71,Default,Chiyo,0,0,0,,But if you're not interested, \Nyou'd better stop leading them on.
+Dialogue: 0,0:07:27.45,0:07:31.22,Default,Chiyo,0,0,0,,They're too into their sports \Nto know how to deal with a guy.
+Dialogue: 0,0:07:31.70,0:07:34.60,Default,Koyo,0,0,0,,Wait, I'd never do anything to lead them on!
+Dialogue: 0,0:07:34.60,0:07:39.48,Default,Chiyo,0,0,0,,Still, {\i1}I'm{\i0} safe at least, \Nsince I've dated a whole {\i1}bunch{\i0} of guys.
+Dialogue: 0,0:07:39.90,0:07:43.48,Default,Chiyo,0,0,0,,And with that out of the way, \NI'll have that massage now!
+Dialogue: 0,0:07:44.00,0:07:46.23,Default,Koyo,0,0,0,,All right. I'll start my treatment.
+Dialogue: 0,0:07:46.74,0:07:48.36,Default,Koyo,0,0,0,,Do I have your permission to use oil?
+Dialogue: 0,0:07:48.36,0:07:51.74,Default,Chiyo,0,0,0,,Yup, yup. Do {\i1}whatever{\i0} you want.
+Dialogue: 0,0:07:52.07,0:07:53.52,Default,Koyo,0,0,0,,Then, I'll begin.
+Dialogue: 0,0:07:54.10,0:07:56.12,Default,Koyo,0,0,0,,I'll start with your neckline.
+Dialogue: 0,0:07:58.64,0:08:01.42,Default,Chiyo,0,0,0,,This feels amazingly incredible.
+Dialogue: 0,0:08:02.33,0:08:06.88,Default,Chiyo,0,0,0,,And it doesn't even tickle at all.\N I'm in heaven.
+Dialogue: 0,0:08:08.28,0:08:10.63,Default,Koyo,0,0,0,,{\i1}Her muscles are perfectly proportioned.
+Dialogue: 0,0:08:10.63,0:08:15.14,Default,Koyo,0,0,0,,{\i1}But her shoulders are too stiff\N for her to perform at her peak.
+Dialogue: 0,0:08:15.81,0:08:18.64,Default,Koyo,0,0,0,,{\i1}I need to put an end to\N Chiyo-san's gaming addiction!
+Dialogue: 0,0:08:19.66,0:08:21.68,Default,Koyo,0,0,0,,Next, please lie on your side.
+Dialogue: 0,0:08:21.68,0:08:22.89,Default,Chiyo,0,0,0,,Okie-doke.
+Dialogue: 0,0:08:23.68,0:08:26.07,Default,Koyo,0,0,0,,I'll start by stretching your armpit.
+Dialogue: 0,0:08:27.49,0:08:30.47,Default,Koyo,0,0,0,,I'll also apply pressure \Nwith the palm of my hand.
+Dialogue: 0,0:08:30.47,0:08:32.32,Default,Chiyo,0,0,0,,I'm stretched out!
+Dialogue: 0,0:08:32.32,0:08:34.83,Default,Koyo,0,0,0,,By pressing down on your shoulder blade,
+Dialogue: 0,0:08:34.83,0:08:38.28,Default,Koyo,0,0,0,,we'll be able to stimulate muscles\N you don't normally use.
+Dialogue: 0,0:08:38.69,0:08:40.04,Default,Koyo,0,0,0,,Now for your armpit.
+Dialogue: 0,0:08:42.04,0:08:45.20,Default,Chiyo,0,0,0,,See, I told you! I'm too ticklish there!
+Dialogue: 0,0:08:46.05,0:08:49.55,Default,Koyo,0,0,0,,Don't worry. It'll stop \Nbeing ticklish soon enough.
+Dialogue: 0,0:08:50.13,0:08:51.42,Default,Koyo,0,0,0,,I must be callous now.
+Dialogue: 0,0:08:53.12,0:08:53.92,Default,Chiyo,0,0,0,,Yowch!
+Dialogue: 0,0:08:54.22,0:08:57.68,Default,Chiyo,0,0,0,,Ow! Ow! Koyo-chin! \NYou're pressing too hard there!
+Dialogue: 0,0:08:57.68,0:08:59.81,Default,Koyo,0,0,0,,I'm hardly pressing that spot.
+Dialogue: 0,0:08:59.81,0:09:03.31,Default,Chiyo,0,0,0,,No, it still hurts!
+Dialogue: 0,0:09:03.83,0:09:07.56,Default,Chiyo,0,0,0,,You're literally hurting me! \NWhy are you pressing so hard?!
+Dialogue: 0,0:09:07.93,0:09:10.21,Default,Koyo,0,0,0,,Chiyo-san, may I see your hand?
+Dialogue: 0,0:09:13.77,0:09:14.95,Default,Koyo,0,0,0,,Does this hurt?
+Dialogue: 0,0:09:14.95,0:09:16.86,Default,Chiyo,0,0,0,,No, it doesn't.
+Dialogue: 0,0:09:16.86,0:09:19.38,Default,Koyo,0,0,0,,That's how much pressure \NI'm applying to your armpit.
+Dialogue: 0,0:09:20.38,0:09:23.88,Default,Koyo,0,0,0,,Your armpit contains muscles \Nthat contribute to stiff necks.
+Dialogue: 0,0:09:19.95,0:09:28.46,Default,Sign,0,0,0,,{\an8}TERES MINOR\NTERES MAJOR | SUBSCAPULARIS
+Dialogue: 0,0:09:24.43,0:09:28.46,Default,Koyo,0,0,0,,By massaging your armpits, \Nwe can relieve the tension.
+Dialogue: 0,0:09:28.46,0:09:34.72,Default,Sign,0,0,0,,{\an8}AXILLARY LYMPH NODES
+Dialogue: 0,0:09:28.46,0:09:33.47,Default,Koyo,0,0,0,,{\an8}Also, the pain is coming \Nfrom your axillary lymph nodes.
+Dialogue: 0,0:09:33.47,0:09:34.72,Default,Chiyo,0,0,0,,{\an8}Lymph nodes?
+Dialogue: 0,0:09:34.72,0:09:43.97,Default,Sign,0,0,0,,{\an8}AXILLARY LYMPH NODES
+Dialogue: 0,0:09:34.72,0:09:36.72,Default,Koyo,0,0,0,,{\an8}We need to massage them,
+Dialogue: 0,0:09:36.72,0:09:40.72,Default,Koyo,0,0,0,,{\an8}or your blood and lymph circulation \Nwill worsen and prolong your neck stiffness.
+Dialogue: 0,0:09:41.40,0:09:43.97,Default,Koyo,0,0,0,,{\an8}However, we can't apply \Ntoo much pressure to them.
+Dialogue: 0,0:09:43.97,0:09:50.11,Default,Koyo,0,0,0,,It can be painful, but if you let me \Nhandle it, we'll cure your stiff neck.
+Dialogue: 0,0:09:50.11,0:09:53.11,Default,Chiyo,0,0,0,,But... But I can't stand pain.
+Dialogue: 0,0:09:53.71,0:09:57.58,Default,Koyo,0,0,0,,I'm pretty sure you also want\N to kick your gaming habit.
+Dialogue: 0,0:09:57.58,0:09:58.24,Default,Chiyo,0,0,0,,Huh?
+Dialogue: 0,0:09:58.98,0:10:04.00,Default,Koyo,0,0,0,,I can tell from looking at your body\Nthat you take physical fitness seriously.
+Dialogue: 0,0:10:04.00,0:10:08.75,Default,Koyo,0,0,0,,You might look slim at first glance, \Nbut you've built up muscle where needed.
+Dialogue: 0,0:10:09.67,0:10:13.93,Default,Koyo,0,0,0,,No one's able to maintain a physique\Nlike that without constant training.
+Dialogue: 0,0:10:14.54,0:10:17.10,Default,Koyo,0,0,0,,Your room may have been filled with bottles.
+Dialogue: 0,0:10:17.67,0:10:21.13,Default,Koyo,0,0,0,,But none of them were soda bottles.
+Dialogue: 0,0:10:21.13,0:10:23.26,Default,Koyo,0,0,0,,They were either for water or tea.
+Dialogue: 0,0:10:21.26,0:10:23.26,Default,Sign,0,0,0,,{\an8}WAI OCHA TEA
+Dialogue: 0,0:10:23.26,0:10:26.56,Default,Koyo,0,0,0,,You're an athlete \Nwho takes good care of her body.
+Dialogue: 0,0:10:27.80,0:10:32.41,Default,Koyo,0,0,0,,But because you're so competitive \Nand hard on yourself, you can't quit gaming.
+Dialogue: 0,0:10:32.41,0:10:37.45,Default,Koyo,0,0,0,,Your personality won't allow you to quit \Nonce you've set your sights on winning.
+Dialogue: 0,0:10:37.45,0:10:40.16,Default,Chiyo,0,0,0,,Y-Yeah, that's me. Is that a crime now?
+Dialogue: 0,0:10:40.57,0:10:41.91,Default,Koyo,0,0,0,,There's nothing wrong with it.
+Dialogue: 0,0:10:42.21,0:10:46.04,Default,Koyo,0,0,0,,Every athlete requires \Na strong, competitive will.
+Dialogue: 0,0:10:48.41,0:10:52.42,Default,Koyo,0,0,0,,You're absolutely right about\Nthis armpit massage being painful.
+Dialogue: 0,0:10:52.78,0:10:55.80,Default,Koyo,0,0,0,,Still, are you willing \Nto bear with it a little longer?
+Dialogue: 0,0:11:48.69,0:11:52.19,Default,CREDITS,0,0,0,,{\an8}TRANSLATION: GAD ONYENEHO\NTIMING: HENRY LIN
+Dialogue: 0,0:11:52.19,0:11:54.99,Default,CREDITS,0,0,0,,{\an8}EDITING: SMR\NQUALITY CONTROL: GABRIELLA RAMIREZ
+Dialogue: 0,0:11:54.99,0:11:57.32,Default,CREDITS,0,0,0,,{\an8}TRANSLATION CHECK: SRIRAM GURUNATHAN

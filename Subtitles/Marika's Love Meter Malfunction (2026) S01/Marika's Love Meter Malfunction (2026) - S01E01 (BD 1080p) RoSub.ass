@@ -19,21 +19,22 @@ Script Updated By: KazuyaShuu
 Update Details: GSH
 
 [Aegisub Project Garbage]
+Last Style Storage: Default
 Audio File: ../../../../Anime/[H-Enc] Marika-chan no Koukando wa Bukkowareteiru (BDRip 1080p HEVC FLAC)/Marika-chan no Koukando wa Bukkowareteiru - 01.mkv
 Video File: ../../../../Anime/[H-Enc] Marika-chan no Koukando wa Bukkowareteiru (BDRip 1080p HEVC FLAC)/Marika-chan no Koukando wa Bukkowareteiru - 01.mkv
 Keyframes File: ../../../../Fansubbing/kf-gen/keyframes/Marika-chan no Koukando wa Bukkowareteiru - 01_keyframes.log
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.500000
-Scroll Position: 52
-Active Line: 65
-Video Position: 6098
+Video Zoom Percent: 0.375000
+Scroll Position: 66
+Active Line: 81
+Video Position: 6967
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Dialogue,Gandhi Sans,72,&H00FFFFFF,&H000000FF,&H00000000,&HB4000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,150,150,60,0
+Style: Dialogue,Gandhi Sans,72,&H00FFFFFF,&H000000FF,&H0019002A,&HB4000000,-1,0,0,0,100,100,0,0,1,3.6,1.6,2,150,150,60,0
 Style: DedzuyaSigns,Arial,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,20,0
-Style: Credits,Calibri,30,&H00FFFFFF,&H000000FF,&H00101418,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,200,0,60,0
+Style: Hakaritai Koukando TL,Sour Gummy Medium,70,&H008949FE,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,90,100,0,0,1,0,0,8,40,450,25,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -47,7 +48,7 @@ Dialogue: 99,0:00:20.88,0:00:23.17,Dialogue,GIRL 1,0,0,0,,{\an8}Băiatul acela e
 Dialogue: 99,0:00:23.17,0:00:24.55,Dialogue,GIRL 2,0,0,0,,{\an8}Nici nu știam că e cu noi în clasă.
 Dialogue: 99,0:00:24.55,0:00:27.88,Dialogue,KANATA,0,0,0,,Nu cred că vreo fată ar fi interesată de mine \Nnici măcar dacă mi-aș vinde sufletul!
 Dialogue: 99,0:00:27.88,0:00:29.13,Dialogue,KANATA,0,0,0,,{\i1}Te rog!
-Dialogue: 99,0:00:29.88,0:00:34.43,Dialogue,KANATA,0,0,0,,{\i1}Fă-mă să văd afecțiunea celorlalte persoane, \Nexact ca într-un joc cu întâlniri!
+Dialogue: 99,0:00:29.88,0:00:34.43,Dialogue,KANATA,0,0,0,,{\i1}Îmi doresc să pot vedea afecțiunea celorlalte \Npersoane, exact ca într-un joc cu întâlniri!
 Dialogue: 99,0:00:34.85,0:00:37.06,Dialogue,MARIKA,0,0,0,,Scuze de întârziere! \NM-ai așteptat mult?
 Dialogue: 99,0:00:37.68,0:00:39.31,Dialogue,KANATA,0,0,0,,{\i1}Te rog...
 Dialogue: 99,0:00:39.31,0:00:40.94,Dialogue,KANATA,0,0,0,,{\i1}Te implor!
@@ -81,7 +82,7 @@ Dialogue: 99,0:02:01.43,0:02:03.69,Dialogue,BOY 3,0,0,0,,{\an8}Oare are vreun b�
 Dialogue: 99,0:02:02.85,0:02:06.77,Dialogue,KANATA,0,0,0,,{\i1\t(3340,3920,\3c&HFFFFFF&\4c&HFFFFFF&\c&HFFFFFF&)}Mă întreb cum arată \Ntermometrul ei al afecțiunii.
 Dialogue: 99,0:02:07.86,0:02:09.73,Dialogue,MARIKA,0,0,0,,'Neața, Kanata!
 Dialogue: 99,0:02:13.86,0:02:15.28,Dialogue,KANATA,0,0,0,,{\i1}Poftim?!
-Dialogue: 99,0:02:15.99,0:02:19.29,Dialogue,KANATA,0,0,0,,{\i1}Termometrul afecțiunii lui \NMarika s-a stricat complet!
+Dialogue: 99,0:02:15.99,0:02:19.29,Dialogue,KANATA,0,0,0,,{\i1}Termometrul afecțiunii \Nlui Marika este defect!
 Dialogue: 99,0:02:23.29,0:02:24.25,Dialogue,KANATA,0,0,0,,{\i1\an8}Ce?
 Dialogue: 99,0:02:24.54,0:02:25.75,Dialogue,KANATA,0,0,0,,{\i1}A fost cumva un vis?
 Dialogue: 99,0:02:26.38,0:02:29.50,Dialogue,MARIKA,0,0,0,,Știai că această \Nînghețată e ediție limitată?
@@ -104,9 +105,29 @@ Dialogue: 99,0:04:08.48,0:04:11.90,Dialogue,MARIKA,0,0,0,,De ce nu ai ochi \Nnum
 Dialogue: 99,0:04:11.90,0:04:14.32,Dialogue,NARRATOR,0,0,0,,{\i1}Termometrul afecțiunii \Nnu greșește {\i0}niciodată{\i1}.
 Dialogue: 99,0:04:14.32,0:04:18.07,Dialogue,NARRATOR,0,0,0,,{\i1}Dar, pentru că iubirea ei \Npentru Kanata e mult prea grea,
 Dialogue: 99,0:04:18.07,0:04:20.24,Dialogue,NARRATOR,0,0,0,,{\i1}termometrul nu \Na reușit să-i facă față.
-Dialogue: 99,0:04:20.24,0:04:23.41,Dialogue,MARIKA,0,0,0,,Îl {\i1}voi{\i0} face să mă observe! Orice ar fi!
+Dialogue: 99,0:04:20.24,0:04:23.41,Dialogue,MARIKA,0,0,0,,Îl {\i1}voi{\i0} face să mă \Nobserve! Orice ar fi!
 Dialogue: 99,0:04:23.41,0:04:27.58,Dialogue,NARRATOR,0,0,0,,{\i1}Va fi acest termometru \Ncupidonul lor sau...
-Dialogue: 0,0:02:16.87,0:02:19.29,DedzuyaSigns,,0,0,0,,{\an2\c&H012F58&\pos(1083.77,187.66)}Temometrul afecțiunii lui Marika s-a stricat
-Dialogue: 0,0:02:19.37,0:02:24.25,DedzuyaSigns,,0,0,0,,{\an1\pos(186.33,976.67)}„Am început să văd termometre ale afecțiunii”
-Dialogue: 0,0:02:24.25,0:02:29.50,DedzuyaSigns,,0,0,0,,{\an8\bord14\3c&H5AAAD6&\fs80}Suuuper Hyper\NExtra Rich Sakura Flavor
-Dialogue: 1,0:02:24.25,0:02:29.50,DedzuyaSigns,,0,0,0,,{\an8\bord8\3c&H7355EF&\fs80}Suuuper Hyper\NExtra Rich Sakura Flavor
+Dialogue: 0,0:02:15.99,0:02:16.03,DedzuyaSigns,,0,0,0,,{\an2\pos(714.93,74.89)\fscx74.96\fscy74.96\fnIQE Ecouson\c&H093B63&\blur1}Termometrul afecțiunii lui Marika este defect
+Dialogue: 0,0:02:16.03,0:02:16.07,DedzuyaSigns,,0,0,0,,{\an2\pos(1016.71,166.77)\fscx55.04\fscy55.04\fnIQE Ecouson\c&H093B63&\blur0.8}Termometrul afecțiunii lui Marika este defect
+Dialogue: 0,0:02:16.07,0:02:16.74,DedzuyaSigns,,0,0,0,,{\an2\pos(1093,190)\fscx50\fscy50\fnIQE Ecouson\c&H093B63&\blur0.7}Termometrul afecțiunii lui Marika este defect
+Dialogue: 0,0:02:16.74,0:02:16.78,DedzuyaSigns,,0,0,0,,{\an2\pos(1093,190)\fscx50\fscy50\fnIQE Ecouson\c&H093B63&\blur0.7\clip(m 632.33 104 l 1128.33 220 1121.67 272.67 598.33 228.67)}Termometrul afecțiunii lui Marika este defect
+Dialogue: 0,0:02:16.78,0:02:16.82,DedzuyaSigns,,0,0,0,,{\an2\pos(1093,190)\fscx50\fscy50\fnIQE Ecouson\c&H093B63&\blur0.7\clip(m 560.09 74.91 l 755.73 106.18 724.45 239.27)}Termometrul afecțiunii lui Marika este defect
+Dialogue: 0,0:02:16.82,0:02:19.28,DedzuyaSigns,,0,0,0,,{\an2\pos(1093,190)\fscx50\fscy50\fnIQE Ecouson\c&H093B63&\blur0.7}Termometrul afecțiunii lui Marika este defect
+Dialogue: 0,0:02:19.37,0:02:24.25,DedzuyaSigns,,0,0,0,,{\an1\pos(187,973)\fscx70\fscy70\fnFira Sans\b1\bord3\c&H000000&\1a&HFF&\blur0.5\fad(1000,1000)\t(955,1000,\1a&H00&)\t(3880,3925,\1a&HFF&)}„Am început să văd termometre ale afecțiunii”
+Dialogue: 1,0:02:19.37,0:02:24.25,DedzuyaSigns,,0,0,0,,{\an1\pos(187,973)\fscx70\fscy70\fnFira Sans\b1\blur0.7\fad(1000,1000)}„{\c&HFF44DB&}Am început să văd termometre ale afecțiunii{\c&HFFFFFF&}”
+Dialogue: 0,0:02:24.25,0:02:29.50,DedzuyaSigns,,0,0,0,,{=6}{\move(576.6,332.43,668.65,332.43,19,5233)\fscx40\fscy40\frz37\fry-6\fax-0.3\fnRowtella\b1\bord8\c&H63B0E1&\3c&H63B0E1&\blur0.9\clip}C{\frz36.739}u {\frz36.217}g{\frz35.957}u{\frz35.696}s{\frz35.435}t{\frz35.174}-{\frz34.913}s{\frz34.652}u{\frz34.391}p{\frz34.13}e{\frz33.87}r{\frz33.609}-{\frz33.348}m{\frz33.087}e{\frz32.826}g{\frz32.565}a{\frz32.304}-{\frz32.043}e{\frz31.783}x{\frz31.522}t{\frz31.261}r{\frz31}a {\frz35}\N{\frz37}p{\frz36.647}u{\frz36.294}t{\frz35.941}e{\frz35.588}r{\frz35.235}n{\frz34.882}i{\frz34.529}c {\frz33.824}d{\frz33.471}e {\frz32.765}c{\frz32.412}i{\frz32.059}r{\frz31.706}e{\frz31.353}ș{\frz31}e
+Dialogue: 1,0:02:24.25,0:02:29.50,DedzuyaSigns,,0,0,0,,{=5}{\move(576.6,332.43,668.65,332.43,19,5233)\fscx40\fscy40\frz37\fry-6\fax-0.3\fnRowtella\b1\bord5\c&H7C5CF5&\3c&H7C5CF5&\blur0.9\clip()}C{\frz36.739}u {\frz36.217}g{\frz35.957}u{\frz35.696}s{\frz35.435}t{\frz35.174}-{\frz34.913}s{\frz34.652}u{\frz34.391}p{\frz34.13}e{\frz33.87}r{\frz33.609}-{\frz33.348}m{\frz33.087}e{\frz32.826}g{\frz32.565}a{\frz32.304}-{\frz32.043}e{\frz31.783}x{\frz31.522}t{\frz31.261}r{\frz31}a {\frz35}\N{\frz37}p{\frz36.647}u{\frz36.294}t{\frz35.941}e{\frz35.588}r{\frz35.235}n{\frz34.882}i{\frz34.529}c {\frz33.824}d{\frz33.471}e {\frz32.765}c{\frz32.412}i{\frz32.059}r{\frz31.706}e{\frz31.353}ș{\frz31}e
+Dialogue: 2,0:02:24.25,0:02:29.50,DedzuyaSigns,,0,0,0,,{=4}{\move(576.6,332.43,668.65,332.43,19,5233)\fscx40\fscy40\frz37\fry-6\fax-0.3\fnRowtella\b1\c&HF1F1F3&\blur0.9\clip}C{\frz36.739}u {\frz36.217}g{\frz35.957}u{\frz35.696}s{\frz35.435}t{\frz35.174}-{\frz34.913}s{\frz34.652}u{\frz34.391}p{\frz34.13}e{\frz33.87}r{\frz33.609}-{\frz33.348}m{\frz33.087}e{\frz32.826}g{\frz32.565}a{\frz32.304}-{\frz32.043}e{\frz31.783}x{\frz31.522}t{\frz31.261}r{\frz31}a {\frz35}\N{\frz37}p{\frz36.647}u{\frz36.294}t{\frz35.941}e{\frz35.588}r{\frz35.235}n{\frz34.882}i{\frz34.529}c {\frz33.824}d{\frz33.471}e {\frz32.765}c{\frz32.412}i{\frz32.059}r{\frz31.706}e{\frz31.353}ș{\frz31}e
+Dialogue: 0,0:04:46.00,0:04:50.23,Hakaritai Koukando TL,,0,0,0,,{\fsp-1\blur0.6}Mi-aș dori să existe niște numere vizibile numai mie
+Dialogue: 0,0:04:50.57,0:04:56.63,Hakaritai Koukando TL,,0,0,0,,{\fsp-1\blur0.6}De care să mă pot folosi ca să-ți înțeleg sentimentele
+Dialogue: 0,0:04:57.25,0:05:02.53,Hakaritai Koukando TL,,0,0,0,,{\fsp-1\blur0.6}Cine e acea fată cu privirea atât de pură și inocentă?
+Dialogue: 0,0:05:02.91,0:05:07.68,Hakaritai Koukando TL,,0,0,0,,{\fsp-1\blur0.6}Vreau ca eu să fiu singura fată specială în ochii tăi
+Dialogue: 0,0:05:08.95,0:05:12.68,Hakaritai Koukando TL,,0,0,0,,{\fsp-1\blur0.6}Oare încotro se îndreaptă iubirea noastră?
+Dialogue: 0,0:05:13.88,0:05:19.37,Hakaritai Koukando TL,,0,0,0,,{\fsp-1\blur0.6}Simt cum termometrul afecțiunii mele e pe cale să explodeze
+Dialogue: 0,0:05:19.77,0:05:21.13,Hakaritai Koukando TL,,0,0,0,,{\fsp-1\blur0.6}(Vreau să ai ochi numai pentru mine)
+Dialogue: 0,0:00:00.00,0:00:00.00,DedzuyaSigns,,0,0,0,,
+
+[Aegisub Extradata]
+Data: 4,a-mo,e{"originalText"#3A"{\\fnRowtella\\b1\\i0\\fscx40.00\\fscy40.00\\fry-6\\c&HF1F1F3&\\blur0.9\\frz37\\pos(576.6#2C332.43)\\fax-0.3}C{*\\frz36.739}u {*\\frz36.217}g{*\\frz35.957}u{*\\frz35.696}s{*\\frz35.435}t{*\\frz35.174}-{*\\frz34.913}s{*\\frz34.652}u{*\\frz34.391}p{*\\frz34.13}e{*\\frz33.87}r{*\\frz33.609}-{*\\frz33.348}m{*\\frz33.087}e{*\\frz32.826}g{*\\frz32.565}a{*\\frz32.304}-{*\\frz32.043}e{*\\frz31.783}x{*\\frz31.522}t{*\\frz31.261}r{\\frz31}a {*\\frz35}\\N{\\frz37}p{*\\frz36.647}u{*\\frz36.294}t{*\\frz35.941}e{*\\frz35.588}r{*\\frz35.235}n{*\\frz34.882}i{*\\frz34.529}c {*\\frz33.824}d{*\\frz33.471}e {*\\frz32.765}c{*\\frz32.412}i{*\\frz32.059}r{*\\frz31.706}e{*\\frz31.353}ș{\\frz31}e"#2C"uuid"#3A"e1680348-332a-43a8-8f85-414d5895f87d"}
+Data: 5,a-mo,e{"originalText"#3A"{\\fnRowtella\\b1\\i0\\fscx40.00\\fscy40.00\\fry-6\\c&H7955F3&\\blur0.9\\3c&H7955F3&\\bord5\\frz37\\pos(576.6#2C332.43)\\fax-0.3}C{*\\frz36.739}u {*\\frz36.217}g{*\\frz35.957}u{*\\frz35.696}s{*\\frz35.435}t{*\\frz35.174}-{*\\frz34.913}s{*\\frz34.652}u{*\\frz34.391}p{*\\frz34.13}e{*\\frz33.87}r{*\\frz33.609}-{*\\frz33.348}m{*\\frz33.087}e{*\\frz32.826}g{*\\frz32.565}a{*\\frz32.304}-{*\\frz32.043}e{*\\frz31.783}x{*\\frz31.522}t{*\\frz31.261}r{\\frz31}a {*\\frz35}\\N{\\frz37}p{*\\frz36.647}u{*\\frz36.294}t{*\\frz35.941}e{*\\frz35.588}r{*\\frz35.235}n{*\\frz34.882}i{*\\frz34.529}c {*\\frz33.824}d{*\\frz33.471}e {*\\frz32.765}c{*\\frz32.412}i{*\\frz32.059}r{*\\frz31.706}e{*\\frz31.353}ș{\\frz31}e"#2C"uuid"#3A"520bc1d2-f99e-49ff-93c8-42bd804d3666"}
+Data: 6,a-mo,e{"originalText"#3A"{\\fnRowtella\\b1\\i0\\fscx40.00\\fscy40.00\\fry-6\\c&H63B0E1&\\blur0.9\\bord8\\3c&H63B0E1&\\frz37\\pos(576.6#2C332.43)\\fax-0.3}C{*\\frz36.739}u {*\\frz36.217}g{*\\frz35.957}u{*\\frz35.696}s{*\\frz35.435}t{*\\frz35.174}-{*\\frz34.913}s{*\\frz34.652}u{*\\frz34.391}p{*\\frz34.13}e{*\\frz33.87}r{*\\frz33.609}-{*\\frz33.348}m{*\\frz33.087}e{*\\frz32.826}g{*\\frz32.565}a{*\\frz32.304}-{*\\frz32.043}e{*\\frz31.783}x{*\\frz31.522}t{*\\frz31.261}r{\\frz31}a {*\\frz35}\\N{\\frz37}p{*\\frz36.647}u{*\\frz36.294}t{*\\frz35.941}e{*\\frz35.588}r{*\\frz35.235}n{*\\frz34.882}i{*\\frz34.529}c {*\\frz33.824}d{*\\frz33.471}e {*\\frz32.765}c{*\\frz32.412}i{*\\frz32.059}r{*\\frz31.706}e{*\\frz31.353}ș{\\frz31}e"#2C"uuid"#3A"1da3334b-1de9-49b6-87a0-10e9042f8791"}

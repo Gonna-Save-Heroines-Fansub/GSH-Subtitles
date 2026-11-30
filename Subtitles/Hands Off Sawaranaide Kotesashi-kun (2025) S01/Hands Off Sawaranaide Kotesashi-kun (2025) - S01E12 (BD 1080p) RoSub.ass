@@ -1,0 +1,223 @@
+﻿[Script Info]
+Title: English (US)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 640
+PlayResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.57,0:00:04.16,Default,Koyo,0,0,0,,{\i1}The vice principal?
+Dialogue: 0,0:00:04.16,0:00:06.49,Default,Vice Principal,0,0,0,,You'll be tardy if you keep dilly-dallying.
+Dialogue: 0,0:00:06.49,0:00:08.46,Default,Koyo,0,0,0,,I-I apologize.
+Dialogue: 0,0:00:08.46,0:00:10.61,Default,Vice Principal,0,0,0,,You're Kotesashi-kun, correct?
+Dialogue: 0,0:00:11.76,0:00:13.85,Default,Vice Principal,0,0,0,,We need to talk.
+Dialogue: 0,0:00:13.85,0:00:17.62,Default,Vice Principal,0,0,0,,Come see me in the multipurpose room \Nin Building B after school.
+Dialogue: 0,0:00:18.48,0:00:19.87,Default,Koyo,0,0,0,,U-Uh, sure.
+Dialogue: 0,0:00:20.12,0:00:21.62,Default,Vice Principal,0,0,0,,I'll see you after school.
+Dialogue: 0,0:00:24.62,0:00:26.63,Default,Aroma,0,0,0,,What did you do to piss {\i1}her{\i0} off?
+Dialogue: 0,0:00:26.63,0:00:30.18,Default,Aoba,0,0,0,,Is the vice principal calling you in \Npersonally {\i1}ever{\i0} a good thing?
+Dialogue: 0,0:00:30.18,0:00:32.51,Default,Koyo,0,0,0,,But I don't know what I've done.
+Dialogue: 0,0:00:33.51,0:00:38.01,Default,Sign,0,0,0,,{\an8}HANDS OFF: SAWARANAIDE KOTESASHI-KUN
+Dialogue: 0,0:00:39.23,0:00:41.52,Default,Koyo,0,0,0,,{\i1}Building B is basically deserted.
+Dialogue: 0,0:00:43.96,0:00:45.82,Default,Koyo,0,0,0,,I-I'm here.
+Dialogue: 0,0:00:47.28,0:00:51.03,Default,Vice Principal,0,0,0,,I've been waiting for you,\N Kotesashi-kun. Take a seat.
+Dialogue: 0,0:00:51.03,0:00:52.90,Default,Koyo,0,0,0,,Uh, yes, ma'am.
+Dialogue: 0,0:00:53.50,0:00:56.28,Default,Koyo,0,0,0,,So was there a reason you asked me here?
+Dialogue: 0,0:00:56.54,0:00:59.34,Default,Vice Principal,0,0,0,,I want to know who I'm dealing with.
+Dialogue: 0,0:00:59.34,0:01:02.88,Default,Vice Principal,0,0,0,,Lately, your name has been on the lips\N of students at this school.
+Dialogue: 0,0:01:02.88,0:01:06.53,Default,Vice Principal,0,0,0,,They claim your massage \Nimproves a person's condition,
+Dialogue: 0,0:01:06.53,0:01:09.54,Default,Vice Principal,0,0,0,,and the stretches you taught them\N have led to wins.
+Dialogue: 0,0:01:10.16,0:01:12.55,Default,Vice Principal,0,0,0,,It appears you're gifted, Kotesashi-kun.
+Dialogue: 0,0:01:12.98,0:01:16.05,Default,Koyo,0,0,0,,{\i1}What does she want to know about me?
+Dialogue: 0,0:01:16.51,0:01:18.05,Default,Vice Principal,0,0,0,,{\i1}You won't deceive me.
+Dialogue: 0,0:01:18.76,0:01:19.93,Default,Vice Principal,0,0,0,,So...
+Dialogue: 0,0:01:21.42,0:01:23.62,Default,Vice Principal,0,0,0,,Let's see if these rumors are true.
+Dialogue: 0,0:01:23.62,0:01:26.69,Default,Vice Principal,0,0,0,,Would you mind giving me a shoulder rub?
+Dialogue: 0,0:01:27.04,0:01:30.44,Default,Koyo,0,0,0,,Uh, sure I can, but I don't think\N you need to disrobe for it.
+Dialogue: 0,0:01:30.78,0:01:33.59,Default,Vice Principal,0,0,0,,{\i1}He doesn't seem rattled at all.
+Dialogue: 0,0:01:33.59,0:01:37.57,Default,Vice Principal,0,0,0,,{\i1}But every boy alive is guaranteed \Nto have illicit thoughts!
+Dialogue: 0,0:01:38.01,0:01:40.58,Default,Vice Principal,0,0,0,,{\i1}I'm tasked with \Nmaintaining order in this school.
+Dialogue: 0,0:01:40.58,0:01:43.70,Default,Vice Principal,0,0,0,,{\i1}And I'll literally give the shirt\N off my back to that end.
+Dialogue: 0,0:01:43.70,0:01:45.96,Default,Vice Principal,0,0,0,,I blame this hot weather.
+Dialogue: 0,0:01:45.96,0:01:49.71,Default,Vice Principal,0,0,0,,A good massage will improve my blood flow \Nand make me sweat more profusely.
+Dialogue: 0,0:01:50.13,0:01:52.09,Default,Koyo,0,0,0,,U-Understood.
+Dialogue: 0,0:01:53.01,0:01:54.84,Default,Koyo,0,0,0,,Okay, I'll start now.
+Dialogue: 0,0:01:54.84,0:01:56.06,Default,Koyo,0,0,0,,Excuse me.
+Dialogue: 0,0:01:58.80,0:02:00.71,Default,Vice Principal,0,0,0,,{\i1}Those hands are incredible.
+Dialogue: 0,0:02:00.71,0:02:04.22,Default,Vice Principal,0,0,0,,{\i1}This might be more stimulating \Nthan any seitai therapy I've been to.
+Dialogue: 0,0:02:04.64,0:02:07.35,Default,Vice Principal,0,0,0,,{\i1}But I won't capitulate.
+Dialogue: 0,0:02:08.18,0:02:11.90,Default,Vice Principal,0,0,0,,So do you think my shoulders are stiff?
+Dialogue: 0,0:02:11.90,0:02:15.86,Default,Koyo,0,0,0,,Yeah. I usually never encounter\Nthis level of tightness.
+Dialogue: 0,0:02:16.17,0:02:20.08,Default,Vice Principal,0,0,0,,I for one think these are the cause.
+Dialogue: 0,0:02:20.08,0:02:22.49,Default,Vice Principal,0,0,0,,They say a large bust \Nputs stress on the shoulders.
+Dialogue: 0,0:02:23.15,0:02:26.10,Default,Vice Principal,0,0,0,,{\i1}No man could ever resist my boobs.
+Dialogue: 0,0:02:26.10,0:02:28.35,Default,Vice Principal,0,0,0,,{\i1}Go on. Drop the act.
+Dialogue: 0,0:02:28.35,0:02:30.07,Default,Vice Principal,0,0,0,,{\i1}I know you want to fondle them.
+Dialogue: 0,0:02:30.07,0:02:33.05,Default,Vice Principal,0,0,0,,{\i1}But the second you do, \NI'll expel you on the spot.
+Dialogue: 0,0:02:39.11,0:02:42.51,Default,Koyo,0,0,0,,I'm afraid the cause of the stiffness \Nin your shoulders lies in your pelvis.
+Dialogue: 0,0:02:43.89,0:02:48.01,Default,Koyo,0,0,0,,You're right that many people with \Nlarge chests suffer from stiff shoulders.
+Dialogue: 0,0:02:48.01,0:02:52.15,Default,Koyo,0,0,0,,But in your case, the likeliest cause\N is your sitting position.
+Dialogue: 0,0:02:52.57,0:02:54.27,Default,Vice Principal,0,0,0,,Wh-What do you mean?
+Dialogue: 0,0:02:54.65,0:02:58.25,Default,Koyo,0,0,0,,You had your legs crossed \Nwhen I first entered the room.
+Dialogue: 0,0:02:58.25,0:03:02.00,Default,Koyo,0,0,0,,And you've had them crossed\Nall through this massage.
+Dialogue: 0,0:03:02.00,0:03:05.85,Default,Koyo,0,0,0,,Perhaps you've developed \Na habit of crossing your legs.
+Dialogue: 0,0:03:05.85,0:03:08.55,Default,Koyo,0,0,0,,But doing that will misalign your pelvis.
+Dialogue: 0,0:03:08.55,0:03:11.22,Default,Koyo,0,0,0,,I believe that's the origin\N of your stiff shoulders.
+Dialogue: 0,0:03:12.44,0:03:16.75,Default,Vice Principal,0,0,0,,Wait, you were able to determine that \Njust from rubbing my shoulders?
+Dialogue: 0,0:03:16.75,0:03:18.42,Default,Vice Principal,0,0,0,,You never even touched my pelvis.
+Dialogue: 0,0:03:18.86,0:03:21.93,Default,Koyo,0,0,0,,This isn't the first time \NI've treated you, ma'am.
+Dialogue: 0,0:03:21.93,0:03:24.01,Default,Vice Principal,0,0,0,,Huh? That's absurd.
+Dialogue: 0,0:03:24.01,0:03:26.54,Default,Koyo,0,0,0,,It was on my first day in this city.
+Dialogue: 0,0:03:26.54,0:03:29.56,Default,Koyo,0,0,0,,I treated you when you fell \Ndue to your lower back problems.
+Dialogue: 0,0:03:29.88,0:03:33.94,Default,Vice Principal,0,0,0,,Koyo Kotesashi was the one \Nwho helped me back then?
+Dialogue: 0,0:03:34.49,0:03:38.67,Default,Koyo,0,0,0,,I'd also completely forgotten about it\N until I rubbed your shoulders.
+Dialogue: 0,0:03:38.67,0:03:41.79,Default,Koyo,0,0,0,,Your hair wasn't tied in a bun at the time.
+Dialogue: 0,0:03:42.29,0:03:46.20,Default,Koyo,0,0,0,,But I never forget the bodies\N of the people I massage.
+Dialogue: 0,0:03:47.23,0:03:52.32,Default,Koyo,0,0,0,,That's how I made the connection between\Nyour lower back problems and misaligned pelvis.
+Dialogue: 0,0:03:52.32,0:03:56.59,Default,Koyo,0,0,0,,If you'd like, I can show you some stretches\N that can realign your pelvis.
+Dialogue: 0,0:03:56.59,0:04:00.24,Default,Koyo,0,0,0,,It'll help treat your stiff shoulders \Nand the problems with your lower back.
+Dialogue: 0,0:04:02.44,0:04:03.59,Default,Vice Principal,0,0,0,,No need.
+Dialogue: 0,0:04:03.59,0:04:05.27,Default,Vice Principal,0,0,0,,And this massage is over.
+Dialogue: 0,0:04:06.35,0:04:08.78,Default,Vice Principal,0,0,0,,I need to head back.
+Dialogue: 0,0:04:10.62,0:04:13.10,Default,Koyo,0,0,0,,Uh, what's going on?
+Dialogue: 0,0:04:13.76,0:04:18.75,Default,Vice Principal,0,0,0,,{\i1}How could I have missed that it was \NKoyo Kotesashi who cured me that time?
+Dialogue: 0,0:04:19.25,0:04:22.88,Default,Vice Principal,0,0,0,,{\i1}But that's proof he engages \Nin those activities outside of school.
+Dialogue: 0,0:04:22.88,0:04:25.30,Default,Vice Principal,0,0,0,,{\i1}This time, I'll bring that boy to heel.
+Dialogue: 0,0:04:26.62,0:04:27.85,Default,Chairman,0,0,0,,{\i1}It's me.
+Dialogue: 0,0:04:27.85,0:04:30.73,Default,Vice Principal,0,0,0,,It's Shiraoka. Apologies for \Ncalling you during your break.
+Dialogue: 0,0:04:30.73,0:04:32.13,Default,Chairman,0,0,0,,{\i1}What is it?
+Dialogue: 0,0:04:32.13,0:04:34.25,Default,Vice Principal,0,0,0,,I wish to conduct a training camp next week...
+Dialogue: 0,0:04:34.25,0:04:36.77,Default,Vice Principal,0,0,0,,{\i1}at our facilities in Okinawa.
+Dialogue: 0,0:04:37.52,0:04:40.13,Default,Chairman,0,0,0,,A camp for which team?
+Dialogue: 0,0:04:40.44,0:04:42.17,Default,Vice Principal,0,0,0,,{\i1}No specific team.
+Dialogue: 0,0:04:42.17,0:04:46.51,Default,Vice Principal,0,0,0,,{\i1}It'll be for multiple second-year students\N who are prospective team captains.
+Dialogue: 0,0:04:46.51,0:04:48.51,Default,Chairman,0,0,0,,Sure. I approve.
+Dialogue: 0,0:04:49.09,0:04:52.14,Default,Vice Principal,0,0,0,,Thank you, sir. I also have \None more favor to ask.
+Dialogue: 0,0:04:52.64,0:04:55.24,Default,Chairman,0,0,0,,You do whatever you want.
+Dialogue: 0,0:04:55.24,0:04:59.12,Default,Chairman,0,0,0,,Always remember that \NI have complete faith in you.
+Dialogue: 0,0:04:59.12,0:05:01.78,Default,Vice Principal,0,0,0,,{\i1}Thank you again, sir. Bye.
+Dialogue: 0,0:05:03.67,0:05:05.44,Default,Vice Principal,0,0,0,,{\i1}Everything is set.
+Dialogue: 0,0:05:05.44,0:05:08.11,Default,Vice Principal,0,0,0,,{\i1}Just you wait, Koyo Kotesashi.
+Dialogue: 0,0:05:08.11,0:05:12.01,Default,Vice Principal,0,0,0,,{\i1}I'll unmask your true depravity in Okinawa!
+Dialogue: 0,0:05:14.49,0:05:16.04,Default,All,0,0,0,,Thanks for the food.
+Dialogue: 0,0:05:21.08,0:05:22.55,Default,Aoba,0,0,0,,I'm done.
+Dialogue: 0,0:05:22.55,0:05:27.55,Default,Koyo,0,0,0,,Aoba-san. Skimping on food \Nwill affect your performance.
+Dialogue: 0,0:05:27.83,0:05:30.38,Default,Aoba,0,0,0,,I'm just not that hungry.
+Dialogue: 0,0:05:30.38,0:05:33.43,Default,Koyo,0,0,0,,But you hardly ate anything for lunch either.
+Dialogue: 0,0:05:33.43,0:05:35.52,Default,Aoba,0,0,0,,Really? Even so...
+Dialogue: 0,0:05:35.52,0:05:37.94,Default,Aroma,0,0,0,,This is why you're so painfully scrawny.
+Dialogue: 0,0:05:37.94,0:05:41.25,Default,Aoba,0,0,0,,Excuse you? Sure you're not just projecting?
+Dialogue: 0,0:05:41.25,0:05:46.95,Default,Aroma,0,0,0,,Actually, Koyo taught me some workouts \Nthat are gradually filling me out.
+Dialogue: 0,0:05:47.27,0:05:50.95,Default,Aoba,0,0,0,,Oh, yeah? Well, I'm also thick \Nin all the right places.
+Dialogue: 0,0:05:50.95,0:05:54.20,Default,Miyuki,0,0,0,,Now, now, let's all settle down.
+Dialogue: 0,0:05:59.04,0:06:03.99,Default,Chiyo,0,0,0,,If us second-years are off to Okinawa next week,\N that means we'll be in swimsuits.
+Dialogue: 0,0:06:03.99,0:06:07.59,Default,Chiyo,0,0,0,,I hear Koyo-chin's also joining us\N for the training camp.
+Dialogue: 0,0:06:07.59,0:06:11.14,Default,Izumi,0,0,0,,Huh? Koyo-kun will see me in a bathing suit?
+Dialogue: 0,0:06:11.14,0:06:13.62,Default,Chiyo,0,0,0,,Everybody's seen you in one.
+Dialogue: 0,0:06:15.50,0:06:18.41,Default,Chiyo,0,0,0,,In any case, we won't look \Nvery hot in swimsuits.
+Dialogue: 0,0:06:18.41,0:06:19.85,Default,Miyuki,0,0,0,,What do you mean?
+Dialogue: 0,0:06:19.85,0:06:22.44,Default,Chiyo,0,0,0,,If Koyo-chin here is such a massage expert,
+Dialogue: 0,0:06:22.44,0:06:27.74,Default,Chiyo,0,0,0,,he should be able to massage my boobs\N so they're as big as yours.
+Dialogue: 0,0:06:27.74,0:06:28.78,Default,Koyo,0,0,0,,I can do that.
+Dialogue: 0,0:06:30.86,0:06:34.52,Default,Chiyo,0,0,0,,Then, do me! Do me! \NI wanna be as huge as Miyuki-chan!
+Dialogue: 0,0:06:35.12,0:06:36.93,Default,Aroma,0,0,0,,I'm curious, I'll admit.
+Dialogue: 0,0:06:36.93,0:06:38.75,Default,Aoba,0,0,0,,But isn't it too good to be true?
+Dialogue: 0,0:06:39.10,0:06:42.33,Default,Koyo,0,0,0,,My mom was able to do \Nthat kind of massage too.
+Dialogue: 0,0:06:42.33,0:06:47.01,Default,Koyo,0,0,0,,It'd be unethical if I did it, \Nbut I can at least teach you the techniques.
+Dialogue: 0,0:06:47.01,0:06:52.51,Default,Miyuki,0,0,0,,Does that mean you're going to teach us\N how to do the massage on ourselves?
+Dialogue: 0,0:06:53.01,0:06:56.67,Default,Koyo,0,0,0,,True, nobody would be comfortable \Nwith a male watching.
+Dialogue: 0,0:06:56.67,0:07:00.77,Default,Koyo,0,0,0,,In that case, what if I wear \Nanother blindfold while I teach you all?
+Dialogue: 0,0:07:02.52,0:07:05.74,Default,Miyuki,0,0,0,,Just like last time. What a great idea.
+Dialogue: 0,0:07:05.74,0:07:07.42,Default,Aroma,0,0,0,,Are you able to do that?
+Dialogue: 0,0:07:07.42,0:07:09.98,Default,Koyo,0,0,0,,Of course. I've recently \Nhad practice doing just that.
+Dialogue: 0,0:07:09.98,0:07:11.28,Default,Aroma,0,0,0,,In that case...
+Dialogue: 0,0:07:11.28,0:07:12.44,Default,Aoba,0,0,0,,Sure.
+Dialogue: 0,0:07:13.05,0:07:14.33,Default,Izumi,0,0,0,,Yeah.
+Dialogue: 0,0:07:14.33,0:07:15.34,Default,Chiyo,0,0,0,,I guess?
+Dialogue: 0,0:07:15.91,0:07:20.02,Default,Miyuki,0,0,0,,Okay, once we're done with our meals, \Nlet's go increase the size of our busts.
+Dialogue: 0,0:07:20.02,0:07:22.79,Default,All,0,0,0,,What? You too, Miyuki-chan?
+Dialogue: 0,0:07:20.02,0:07:22.79,Default,All,0,0,0,,{\an8}What? You too, Miyuki-san?
+Dialogue: 0,0:07:24.54,0:07:26.55,Default,Koyo,0,0,0,,If you're ready, let's begin.
+Dialogue: 0,0:07:26.55,0:07:30.16,Default,Chiyo,0,0,0,,I know this is last-minute, \Nbut this whole setup is wild!
+Dialogue: 0,0:07:30.16,0:07:31.72,Default,Izumi,0,0,0,,Not now, Chiyo-chan.
+Dialogue: 0,0:07:31.72,0:07:32.93,Default,Chiyo,0,0,0,,But c'mon.
+Dialogue: 0,0:07:32.93,0:07:38.06,Default,Chiyo,0,0,0,,Teaching chicks how to massage their boobs \Nmust be a huge turn on for Koyo-chin.
+Dialogue: 0,0:07:38.06,0:07:39.72,Default,Aroma,0,0,0,,Huh? A turn on?
+Dialogue: 0,0:07:39.72,0:07:42.37,Default,Aoba,0,0,0,,Yeah, I'd think that'd be obvious.
+Dialogue: 0,0:07:42.37,0:07:45.46,Default,Chiyo,0,0,0,,If you're a high school boy \Nwith a normal sex drive,
+Dialogue: 0,0:07:45.46,0:07:48.69,Default,Chiyo,0,0,0,,this situation would make you \Ndrool all over your shirt.
+Dialogue: 0,0:07:49.02,0:07:51.30,Default,Koyo,0,0,0,,Sex drive? Me?
+Dialogue: 0,0:07:52.01,0:07:54.70,Default,Koyo,0,0,0,,I'm afraid I turned that switch off years ago.
+Dialogue: 0,0:07:54.70,0:07:56.17,Default,Aoba,0,0,0,,Switch?
+Dialogue: 0,0:07:56.17,0:08:00.93,Default,Koyo,0,0,0,,If I'm gonna be a sports doctor, \NI'll have to treat women too.
+Dialogue: 0,0:08:00.93,0:08:03.83,Default,Koyo,0,0,0,,But I won't be able to do my job\N if I get flustered every time.
+Dialogue: 0,0:08:04.46,0:08:08.84,Default,Koyo,0,0,0,,So when I decided to become a sports doctor,\N I turned off that particular switch.
+Dialogue: 0,0:08:09.26,0:08:13.59,Default,Koyo,0,0,0,,To this day, I have no idea \Nhow to turn that switch back on.
+Dialogue: 0,0:08:13.99,0:08:16.72,Default,All,0,0,0,,{\i1}Honestly, that sounds worse.
+Dialogue: 0,0:08:17.04,0:08:18.75,Default,Koyo,0,0,0,,With that said, let's begin.
+Dialogue: 0,0:08:18.75,0:08:23.73,Default,Koyo,0,0,0,,We'll start with the easiest part: \Nrubbing your collarbone in to out.
+Dialogue: 0,0:08:24.39,0:08:27.12,Default,Koyo,0,0,0,,Your collarbones have \Nsupraclavicular lymph nodes.
+Dialogue: 0,0:08:27.12,0:08:30.30,Default,Koyo,0,0,0,,The collarbones are regarded as \Nthe trash bins of your upper body,
+Dialogue: 0,0:08:30.30,0:08:32.61,Default,Koyo,0,0,0,,so doing this flushes out \Nbuilt-up waste products.
+Dialogue: 0,0:08:33.17,0:08:37.99,Default,Koyo,0,0,0,,Once you've pushed the waste products outward, \Nkeep pushing them down toward your armpits.
+Dialogue: 0,0:08:38.60,0:08:41.96,Default,Koyo,0,0,0,,Your armpits act as the garbage trucks\N that dispose of the waste.
+Dialogue: 0,0:08:41.96,0:08:46.88,Default,Koyo,0,0,0,,Next, we'll get rid of all that waste \Nthat's been pushed out of your collarbone.
+Dialogue: 0,0:08:47.44,0:08:49.84,Default,Koyo,0,0,0,,You do that by massaging the armpits.
+Dialogue: 0,0:08:49.84,0:08:54.84,Default,Koyo,0,0,0,,You press here with four fingers\Nand pinch the muscle with your thumb.
+Dialogue: 0,0:08:55.54,0:08:58.76,Default,Koyo,0,0,0,,The armpits contain axillary lymph nodes,\N and by massaging them,
+Dialogue: 0,0:08:59.11,0:09:02.54,Default,Koyo,0,0,0,,you're able to smoothly get rid \Nof the waste from your collarbone.
+Dialogue: 0,0:09:05.20,0:09:07.02,Default,Aoba,0,0,0,,Doing this hurts.
+Dialogue: 0,0:09:08.09,0:09:09.02,Default,Izumi,0,0,0,,Ow.
+Dialogue: 0,0:09:09.63,0:09:14.19,Default,Koyo,0,0,0,,Improved blood and lymph flow \Nwill double the bust augmentation effect.
+Dialogue: 0,0:09:16.51,0:09:18.61,Default,Koyo,0,0,0,,We've now completed the first steps.
+Dialogue: 0,0:09:18.61,0:09:22.47,Default,Koyo,0,0,0,,Next, we'll redirect the body's \Nexcess fatty tissue toward the chest.
+Dialogue: 0,0:09:22.47,0:09:24.68,Default,Chiyo/Izumi,0,0,0,,W-We can do that?
+Dialogue: 0,0:09:24.68,0:09:25.66,Default,Koyo,0,0,0,,Of course.
+Dialogue: 0,0:09:26.26,0:09:28.79,Default,Koyo,0,0,0,,First, redirect the fatty tissue\N from the back.
+Dialogue: 0,0:09:28.79,0:09:32.67,Default,Koyo,0,0,0,,Firmly grab the adipose tissue \Nand move it toward your chest.
+Dialogue: 0,0:09:32.67,0:09:36.68,Default,Koyo,0,0,0,,Do that from your shoulders \Nand from your arms as well.
+Dialogue: 0,0:09:37.10,0:09:40.68,Default,Aroma,0,0,0,,Hey, are you sure \Nthis will make our busts bigger?
+Dialogue: 0,0:09:41.20,0:09:45.84,Default,Aroma,0,0,0,,All we've been doing is massaging \Na bunch of places other than our chests.
+Dialogue: 0,0:09:45.84,0:09:46.94,Default,Chiyo/Izumi,0,0,0,,Yeah.
+Dialogue: 0,0:09:47.20,0:09:48.69,Default,Koyo,0,0,0,,It'll be fine.
+Dialogue: 0,0:09:48.69,0:09:51.41,Default,Koyo,0,0,0,,We're about to do the final steps.
+Dialogue: 0,0:09:51.41,0:09:54.70,Default,Koyo,0,0,0,,First, pretend you're holding\N a large rice ball.
+Dialogue: 0,0:09:55.18,0:09:56.19,Default,Aoba,0,0,0,,Like this?
+Dialogue: 0,0:09:56.63,0:09:59.33,Default,Koyo,0,0,0,,Now, use those hands \Nto hold one of your breasts.
+Dialogue: 0,0:09:59.33,0:10:02.33,Default,All,0,0,0,,Huh? We have to grab our breasts like this?
+Dialogue: 0,0:10:02.79,0:10:07.93,Default,Koyo,0,0,0,,Now, gently massage the breast so that\N the fatty tissue you shifted settles there.
+Dialogue: 0,0:10:08.43,0:10:11.96,Default,Koyo,0,0,0,,Massage the breast both \Nclockwise and counterclockwise.
+Dialogue: 0,0:10:12.50,0:10:16.76,Default,Koyo,0,0,0,,Keep doing these circles to make sure \Nthe fatty tissue settles, then you're done.
+Dialogue: 0,0:10:17.47,0:10:20.77,Default,Koyo,0,0,0,,Keep performing that massage \Nfor at least six months.
+Dialogue: 0,0:10:20.77,0:10:23.35,Default,Koyo,0,0,0,,If you do, you will \Ngradually see the results.
+Dialogue: 0,0:10:23.35,0:10:24.47,Default,All,0,0,0,,Got it.
+Dialogue: 0,0:10:24.82,0:10:28.42,Default,Miyuki,0,0,0,,It looks like everyone's all sweaty \Nfrom the improved blood flow.
+Dialogue: 0,0:10:28.42,0:10:31.62,Default,Miyuki,0,0,0,,Why don't we all visit \Nthe neighborhood public baths?
+Dialogue: 0,0:10:31.62,0:10:33.23,Default,Aroma/Aoba,0,0,0,,I'm in!
+Dialogue: 0,0:10:37.79,0:10:41.11,Default,Aoba,0,0,0,,{\i1}Hopefully, that massage\N has made me hotter.
+Dialogue: 0,0:10:41.11,0:10:44.38,Default,Aoba,0,0,0,,{\i1}Next time, I'll be sure to titillate Koyo.
+Dialogue: 0,0:10:45.51,0:10:49.18,Default,Miyuki,0,0,0,,{\i1}Koyo-kun taught me yet another massage,
+Dialogue: 0,0:10:49.18,0:10:51.90,Default,Miyuki,0,0,0,,{\i1}but I would really like \Nto receive one from him.
+Dialogue: 0,0:10:52.67,0:10:55.43,Default,Chiyo,0,0,0,,{\i1}I know it's supposed to take months to work,
+Dialogue: 0,0:10:55.43,0:10:58.64,Default,Chiyo,0,0,0,,{\i1}but if I can get a little bigger\N by the Okinawa trip,
+Dialogue: 0,0:10:58.64,0:11:01.64,Default,Chiyo,0,0,0,,{\i1}then maybe I'll surprise Koyo-chin\N with a booty call.
+Dialogue: 0,0:11:01.90,0:11:06.52,Default,Izumi,0,0,0,,{\i1}That massage felt great, \Nbut I'd love another {\i0}shanzhong{\i1} massage.{\i0}
+Dialogue: 0,0:11:06.52,0:11:09.39,Default,Izumi,0,0,0,,{\i1}Maybe I can ask him for one in Okinawa.
+Dialogue: 0,0:11:09.72,0:11:14.21,Default,Aroma,0,0,0,,{\i1}Thanks to him, I can feel my body\N changing for the better.
+Dialogue: 0,0:11:14.21,0:11:18.76,Default,Aroma,0,0,0,,{\i1}At first, I thought he was\N a creep, but I don't now.
+Dialogue: 0,0:11:18.76,0:11:22.41,Default,Aroma,0,0,0,,{\i1}I want to live up to how he truly feels.
+Dialogue: 0,0:11:22.41,0:11:25.91,Default,CREDITS,0,0,0,,{\an8}TRANSLATION: GAD ONYENEHO\NTIMING: HENRY LIN
+Dialogue: 0,0:11:25.91,0:11:28.71,Default,CREDITS,0,0,0,,{\an8}EDITING: SMR\NQUALITY CONTROL: GABRIELLA RAMIREZ
+Dialogue: 0,0:11:28.71,0:11:31.04,Default,CREDITS,0,0,0,,{\an8}TRANSLATION CHECK: SRIRAM GURUNATHAN
+Dialogue: 0,0:11:44.30,0:11:45.39,Default,Kyoko,0,0,0,,Here we go!
+Dialogue: 0,0:11:45.39,0:11:46.68,Default,Aina,0,0,0,,You got it!
+Dialogue: 0,0:11:46.68,0:11:48.31,Default,Chiyo,0,0,0,,Take this!
+Dialogue: 0,0:11:52.25,0:11:54.44,Default,Koyo,0,0,0,,{\i1}What's the vice principal...
+Dialogue: 0,0:11:55.40,0:11:57.64,Default,Koyo,0,0,0,,{\i1}trying to pull with this trip?

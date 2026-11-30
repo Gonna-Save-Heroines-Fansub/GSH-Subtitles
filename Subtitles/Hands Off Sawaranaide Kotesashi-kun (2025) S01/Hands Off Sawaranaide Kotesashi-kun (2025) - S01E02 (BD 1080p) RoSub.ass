@@ -1,0 +1,201 @@
+﻿[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayDepth: 0
+PlayResX: 640
+PlayResY: 360
+Title: English (US)
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,28,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: TopLeft,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,7,20,20,23,1
+Style: TopCenter,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: TopRight,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,9,20,20,23,1
+Style: CenterLeft,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,4,20,20,23,1
+Style: CenterCenter,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,5,20,20,23,1
+Style: CenterRight,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,6,20,20,23,1
+Style: BottomLeft,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,1,20,20,23,1
+Style: BottomCenter,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: BottomRight,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,3,20,20,23,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.71,0:00:02.96,BottomCenter,,0,0,0,,{\i1}Well, at least my work{\i0}\N{\i1}assignments look normal.{\i0}
+Dialogue: 0,0:00:03.75,0:00:07.46,BottomCenter,,0,0,0,,{\i1}I know how to do housework{\i0}\N{\i1}since both my parents work.{\i0}
+Dialogue: 0,0:00:07.54,0:00:09.13,BottomCenter,,0,0,0,,{\i1}I think I can manage.{\i0}
+Dialogue: 0,0:00:10.33,0:00:13.04,BottomCenter,,0,0,0,,{\i1}All right. First, I'll get breakfast ready.{\i0}
+Dialogue: 0,0:01:11.88,0:01:15.00,TopCenter,,0,0,0,,HANDS OFF: SAWARANAIDE KOTESASHI-KUN
+Dialogue: 0,0:01:15.71,0:01:19.00,BottomCenter,,0,0,0,,{\i1}First job in the handbook:{\i0}\N{\i1}Prepare breakfast, lunch, and dinner.{\i0}
+Dialogue: 0,0:01:19.54,0:01:22.00,BottomCenter,,0,0,0,,{\i1}I'll have to get the bento boxes{\i0}\N{\i1}from the cafeteria.{\i0}
+Dialogue: 0,0:01:22.50,0:01:25.88,BottomCenter,,0,0,0,,Hold on. Why's this guy eating with us?
+Dialogue: 0,0:01:26.79,0:01:28.25,BottomCenter,,0,0,0,,I invited him.
+Dialogue: 0,0:01:28.54,0:01:32.63,BottomCenter,,0,0,0,,He goes to our school,\Nso I think it's best if we become friends.
+Dialogue: 0,0:01:32.71,0:01:35.13,BottomCenter,,0,0,0,,Eat breakfast with a peeper? No thanks!
+Dialogue: 0,0:01:35.21,0:01:37.21,BottomCenter,,0,0,0,,Wait, hold up. He's a peeper?
+Dialogue: 0,0:01:37.29,0:01:42.04,BottomCenter,,0,0,0,,That's right! He walked in on me undressing\Nwhen he showed up yesterday.
+Dialogue: 0,0:01:42.13,0:01:44.08,BottomCenter,,0,0,0,,Koyo-chin, you perv.
+Dialogue: 0,0:01:44.17,0:01:46.46,BottomCenter,,0,0,0,,You're mistaken. That was an accident.
+Dialogue: 0,0:01:46.54,0:01:51.29,BottomCenter,,0,0,0,,Aroma, don't be so harsh on him.\NHe's repeatedly said he didn't mean it.
+Dialogue: 0,0:01:51.38,0:01:53.71,BottomCenter,,0,0,0,,And it's not the end of the world\Nif he saw you naked.
+Dialogue: 0,0:01:53.79,0:01:55.75,BottomCenter,,0,0,0,,You're missing the point!
+Dialogue: 0,0:01:55.83,0:01:59.21,BottomCenter,,0,0,0,,S-Speaking of yesterday,\Nhe also felt me up all over!
+Dialogue: 0,0:01:59.29,0:02:03.71,BottomCenter,,0,0,0,,What? No, I didn't! I just helped treat her\Nafter she slipped on the staircase.
+Dialogue: 0,0:02:03.79,0:02:08.29,BottomCenter,,0,0,0,,It's fine, Izumi. The school's chairman\Nrecommended Koyo-kun to us.
+Dialogue: 0,0:02:08.71,0:02:13.46,BottomCenter,,0,0,0,,He's not just here as the caretaker.\NHe's also going to provide physical care.
+Dialogue: 0,0:02:13.54,0:02:18.71,BottomCenter,,0,0,0,,And didn't you say you felt nimbler\Nafter his massage, Aroma?
+Dialogue: 0,0:02:20.00,0:02:23.46,BottomCenter,,0,0,0,,Y-Yeah, I guess I did.
+Dialogue: 0,0:02:23.71,0:02:29.08,BottomCenter,,0,0,0,,I-If anyone needs anything from me, just ask.\NI'll help take care of your bodies.
+Dialogue: 0,0:02:30.00,0:02:33.21,BottomCenter,,0,0,0,,I... I {\i1}still{\i0} don't accept you being here.
+Dialogue: 0,0:02:33.71,0:02:36.17,BottomCenter,,0,0,0,,Man, you're so annoying, Aroma!
+Dialogue: 0,0:02:36.25,0:02:38.25,BottomCenter,,0,0,0,,You're so loud, it gives me a headache!
+Dialogue: 0,0:02:38.33,0:02:41.75,BottomCenter,,0,0,0,,What? I was only trying to warn you guys!
+Dialogue: 0,0:02:41.83,0:02:46.63,BottomCenter,,0,0,0,,Fine, whatever! If you despise him that much,\Nyou can do your own chores!
+Dialogue: 0,0:02:46.71,0:02:48.58,BottomCenter,,0,0,0,,I was going to do them, anyway!
+Dialogue: 0,0:02:51.83,0:02:54.96,BottomCenter,,0,0,0,,{\i1}Second job in the handbook:{\i0}\N{\i1}Do laundry for the dorm.{\i0}
+Dialogue: 0,0:02:55.08,0:02:56.88,BottomCenter,,0,0,0,,{\i1}Everything apart from underwear.{\i0}
+Dialogue: 0,0:02:56.96,0:03:00.42,BottomCenter,,0,0,0,,{\i1}The residents wash their own underwear, huh?{\i0}
+Dialogue: 0,0:03:01.96,0:03:04.75,BottomCenter,,0,0,0,,{\i1}This is a huge load,{\i0}\N{\i1}since they're all on sports teams.{\i0}
+Dialogue: 0,0:03:06.96,0:03:08.50,BottomCenter,,0,0,0,,Sorry about this morning.
+Dialogue: 0,0:03:08.83,0:03:12.29,BottomCenter,,0,0,0,,It's fine. Do those two not like each other?
+Dialogue: 0,0:03:12.38,0:03:16.67,BottomCenter,,0,0,0,,Since they're both first-years,\NI think they see each other as rivals.
+Dialogue: 0,0:03:16.75,0:03:21.08,BottomCenter,,0,0,0,,Also, Aoba was part of a club's\Nyouth team overseas till last month.
+Dialogue: 0,0:03:21.17,0:03:23.00,BottomCenter,,0,0,0,,She's a star of girls' soccer.
+Dialogue: 0,0:03:23.46,0:03:26.67,BottomCenter,,0,0,0,,But I'll admit she's a piece of work.
+Dialogue: 0,0:03:26.75,0:03:30.88,BottomCenter,,0,0,0,,{\i1}So Aoba-san's also talented, huh?{\i0}\N{\i1}She kinda scares me, though.{\i0}
+Dialogue: 0,0:03:30.96,0:03:35.00,BottomCenter,,0,0,0,,She spent a long time abroad,\Nso she might not be used to life here.
+Dialogue: 0,0:03:35.29,0:03:38.92,BottomCenter,,0,0,0,,Well, I know those girls are a handful,\Nbut I'm glad you're here.
+Dialogue: 0,0:03:39.17,0:03:41.96,BottomCenter,,0,0,0,,Thanks. I'm happy to be of service.
+Dialogue: 0,0:03:42.04,0:03:47.38,BottomCenter,,0,0,0,,Oh, I almost forgot. We're supposed to message\Nthe caretaker when we need something,
+Dialogue: 0,0:03:47.46,0:03:49.04,BottomCenter,,0,0,0,,so I'll set up a group chat.
+Dialogue: 0,0:03:49.13,0:03:50.83,BottomCenter,,0,0,0,,Thanks for doing that.
+Dialogue: 0,0:03:50.92,0:03:53.00,BottomCenter,,0,0,0,,{\i1}At least Miyuki-san's on my side.{\i0}
+Dialogue: 0,0:03:54.38,0:03:56.33,BottomCenter,,0,0,0,,{\i1}Wh-What are these?{\i0}
+Dialogue: 0,0:03:56.88,0:03:59.17,BottomCenter,,0,0,0,,Those are Aroma-chan's.
+Dialogue: 0,0:04:05.21,0:04:07.33,BottomCenter,,0,0,0,,Wait! Don't run away!
+Dialogue: 0,0:04:13.79,0:04:15.71,BottomCenter,,0,0,0,,What the heck are you holding?!
+Dialogue: 0,0:04:15.79,0:04:19.63,BottomCenter,,0,0,0,,A-Aroma-san? Please don't\Nget mad. I didn't, uh...
+Dialogue: 0,0:04:19.71,0:04:20.75,TopCenter,,0,0,0,,MAPLE LIE FLATS
+Dialogue: 0,0:04:20.83,0:04:22.46,BottomCenter,,0,0,0,,You worm!
+Dialogue: 0,0:04:23.54,0:04:26.63,BottomCenter,,0,0,0,,{\i1}Third job in the handbook:{\i0}\N{\i1}Cleaning the dorm.{\i0}
+Dialogue: 0,0:04:26.71,0:04:29.38,BottomCenter,,0,0,0,,{\i1}The communal area{\i0}\N{\i1}must be cleaned every day.{\i0}
+Dialogue: 0,0:04:29.92,0:04:31.83,BottomCenter,,0,0,0,,{\i1}I was telling the truth...{\i0}
+Dialogue: 0,0:04:31.92,0:04:35.58,BottomCenter,,0,0,0,,{\i1}If I mess up again, they might fire me.{\i0}
+Dialogue: 0,0:04:35.67,0:04:37.71,BottomCenter,,0,0,0,,{\i1}I'll have to take extra care with my work.{\i0}
+Dialogue: 0,0:04:41.17,0:04:42.83,BottomCenter,,0,0,0,,{\i1}It's coming from that room?{\i0}
+Dialogue: 0,0:04:44.04,0:04:45.58,BottomCenter,,0,0,0,,{\i1}Something smells.{\i0}
+Dialogue: 0,0:04:47.21,0:04:49.08,BottomCenter,,0,0,0,,I'm coming in.
+Dialogue: 0,0:04:51.38,0:04:53.67,BottomCenter,,0,0,0,,{\i1}What's this? An actual pigsty?{\i0}
+Dialogue: 0,0:05:03.29,0:05:04.96,BottomCenter,,0,0,0,,Ow.
+Dialogue: 0,0:05:05.08,0:05:06.50,BottomCenter,,0,0,0,,What's this?
+Dialogue: 0,0:05:06.58,0:05:08.13,BottomCenter,,0,0,0,,Mr. Caretaker?
+Dialogue: 0,0:05:09.13,0:05:12.13,BottomCenter,,0,0,0,,It's still a little too early\Nfor a one-night stand.
+Dialogue: 0,0:05:13.42,0:05:14.83,BottomCenter,,0,0,0,,No! It's not what you think!
+Dialogue: 0,0:05:14.92,0:05:17.08,BottomCenter,,0,0,0,,I heard a loud noise.
+Dialogue: 0,0:05:18.38,0:05:20.42,BottomCenter,,0,0,0,,Caught in the act!
+Dialogue: 0,0:05:20.50,0:05:22.04,BottomCenter,,0,0,0,,No, I was just...
+Dialogue: 0,0:05:22.13,0:05:24.13,BottomCenter,,0,0,0,,I've got you dead to rights now!
+Dialogue: 0,0:05:30.21,0:05:32.29,BottomCenter,,0,0,0,,Um, what's going on here?
+Dialogue: 0,0:05:32.38,0:05:33.88,BottomCenter,,0,0,0,,Silence!
+Dialogue: 0,0:05:34.54,0:05:36.88,BottomCenter,,0,0,0,,This court is now in session!
+Dialogue: 0,0:05:37.46,0:05:42.33,BottomCenter,,0,0,0,,Earlier today, the caretaker, Koyo Kotesashi,\Nwas caught trying to steal my underwear.
+Dialogue: 0,0:05:42.42,0:05:46.58,BottomCenter,,0,0,0,,So that's panty theft on top of yesterday's\Npeeping and sexual harassment incidents!
+Dialogue: 0,0:05:46.67,0:05:48.29,BottomCenter,,0,0,0,,Huh? Is this true?
+Dialogue: 0,0:05:48.38,0:05:51.42,BottomCenter,,0,0,0,,- It's all a mistake!\N- The court rejects that assertion.
+Dialogue: 0,0:05:51.75,0:05:53.96,BottomCenter,,0,0,0,,He even tried to creep on Chiyo-san.
+Dialogue: 0,0:05:54.08,0:05:55.83,BottomCenter,,0,0,0,,Yep. He assaulted me.
+Dialogue: 0,0:05:55.92,0:06:00.67,BottomCenter,,0,0,0,,Based on the evidence,\NI move that we throw out Koyo Kotesashi!
+Dialogue: 0,0:06:01.71,0:06:04.08,BottomCenter,,0,0,0,,{\i1}Does this mean I'm fired?{\i0}
+Dialogue: 0,0:06:04.67,0:06:06.08,BottomCenter,,0,0,0,,Hey now. Slow down.
+Dialogue: 0,0:06:06.17,0:06:08.13,BottomCenter,,0,0,0,,Those things can be explained.
+Dialogue: 0,0:06:08.21,0:06:10.33,BottomCenter,,0,0,0,,Excuse you? He had my panties!
+Dialogue: 0,0:06:10.42,0:06:14.17,BottomCenter,,0,0,0,,Only because you put them\Nin the washing machine by mistake.
+Dialogue: 0,0:06:15.21,0:06:16.67,BottomCenter,,0,0,0,,But he assaulted Chiyo-san!
+Dialogue: 0,0:06:16.75,0:06:19.63,BottomCenter,,0,0,0,,Anyone would trip over\Nin that mess of a room.
+Dialogue: 0,0:06:19.71,0:06:23.17,BottomCenter,,0,0,0,,And didn't he just happen\Nto fall on Chiyo-san?
+Dialogue: 0,0:06:24.42,0:06:25.71,BottomCenter,,0,0,0,,See? He's innocent.
+Dialogue: 0,0:06:27.96,0:06:30.46,BottomCenter,,0,0,0,,Then, it was all Aroma's mistake.
+Dialogue: 0,0:06:31.58,0:06:33.88,BottomCenter,,0,0,0,,{\i1}Aoba-san stood up for me?{\i0}
+Dialogue: 0,0:06:33.96,0:06:38.58,BottomCenter,,0,0,0,,Aroma, what you did was awful.\NYou should apologize to Koyo-kun.
+Dialogue: 0,0:06:43.38,0:06:45.33,BottomCenter,,0,0,0,,S-Sorry.
+Dialogue: 0,0:06:45.67,0:06:48.33,BottomCenter,,0,0,0,,W-We're good. As long as you believe me.
+Dialogue: 0,0:06:49.08,0:06:52.33,BottomCenter,,0,0,0,,Good. I believe that's all settled.
+Dialogue: 0,0:06:54.00,0:06:55.58,BottomCenter,,0,0,0,,Ah, I'm bushed.
+Dialogue: 0,0:06:56.00,0:06:58.58,BottomCenter,,0,0,0,,Can't believe I almost\Ngot fired on my first day.
+Dialogue: 0,0:06:59.13,0:07:02.33,BottomCenter,,0,0,0,,{\i1}But who would've thought Aoba-san{\i0}\N{\i1}would be the one to bail me out?{\i0}
+Dialogue: 0,0:07:02.88,0:07:06.88,BottomCenter,,0,0,0,,{\i1}They say she's a piece of work,{\i0}\N{\i1}but maybe she's actually nice.{\i0}
+Dialogue: 0,0:07:08.33,0:07:09.38,BottomCenter,,0,0,0,,A-Aoba-san?
+Dialogue: 0,0:07:10.50,0:07:11.75,BottomCenter,,0,0,0,,Howdy.
+Dialogue: 0,0:07:12.13,0:07:15.04,BottomCenter,,0,0,0,,What brings you here? Uh, I mean...
+Dialogue: 0,0:07:15.13,0:07:17.25,BottomCenter,,0,0,0,,Thank you for defending me today.
+Dialogue: 0,0:07:17.88,0:07:22.13,BottomCenter,,0,0,0,,Since I helped you out,\Nthat means you owe me.
+Dialogue: 0,0:07:22.79,0:07:25.50,BottomCenter,,0,0,0,,Are you going to do what I say?
+Dialogue: 0,0:07:25.83,0:07:27.25,BottomCenter,,0,0,0,,Do what you—
+Dialogue: 0,0:07:27.67,0:07:30.75,BottomCenter,,0,0,0,,So anyway, starting today, you belong to me.
+Dialogue: 0,0:07:31.38,0:07:32.71,BottomCenter,,0,0,0,,What does that mean?
+Dialogue: 0,0:07:32.79,0:07:34.75,BottomCenter,,0,0,0,,Exactly what it sounds like.
+Dialogue: 0,0:07:35.08,0:07:40.00,BottomCenter,,0,0,0,,You're gonna do whatever\NI tell you. Are we clear?
+Dialogue: 0,0:07:40.67,0:07:42.58,BottomCenter,,0,0,0,,{\i1}The handbook says this is my foremost duty!{\i0}
+Dialogue: 0,0:07:42.67,0:07:45.75,BottomCenter,,0,0,0,,{\i1}I must respond to any and{\i0}\N{\i1}all requests from the residents.{\i0}
+Dialogue: 0,0:07:46.54,0:07:50.38,BottomCenter,,0,0,0,,I'm not sure what exactly you want,\Nbut if it's within my scope as caretaker...
+Dialogue: 0,0:07:51.29,0:07:54.79,BottomCenter,,0,0,0,,Then, we're gonna hook up all night long.
+Dialogue: 0,0:07:55.21,0:07:58.63,BottomCenter,,0,0,0,,Brrr. Even though it's spring,\Nit's still pretty cold.
+Dialogue: 0,0:07:59.67,0:08:01.42,BottomCenter,,0,0,0,,I'm freezing now.
+Dialogue: 0,0:08:01.50,0:08:03.42,BottomCenter,,0,0,0,,Then, why did you undress?
+Dialogue: 0,0:08:03.96,0:08:07.17,BottomCenter,,0,0,0,,Put your shirt back on\Nbefore you catch a cold.
+Dialogue: 0,0:08:12.46,0:08:14.17,BottomCenter,,0,0,0,,H-Hey now.
+Dialogue: 0,0:08:16.79,0:08:18.17,BottomCenter,,0,0,0,,This is much warmer.
+Dialogue: 0,0:08:18.67,0:08:20.13,BottomCenter,,0,0,0,,What are you doing?
+Dialogue: 0,0:08:20.21,0:08:22.88,BottomCenter,,0,0,0,,Oh, just using you to warm myself up.
+Dialogue: 0,0:08:22.96,0:08:25.42,BottomCenter,,0,0,0,,You said you didn't want me\Nto catch a cold, right?
+Dialogue: 0,0:08:25.50,0:08:27.67,BottomCenter,,0,0,0,,Uh, yeah, I guess I did.
+Dialogue: 0,0:08:27.75,0:08:30.79,BottomCenter,,0,0,0,,Anyway, why'd you come in here\Nin the first place, Aoba-san?
+Dialogue: 0,0:08:32.71,0:08:39.08,BottomCenter,,0,0,0,,Well, practice was extra tough today,\Nso I wanted a massage before bed.
+Dialogue: 0,0:08:39.83,0:08:42.63,BottomCenter,,0,0,0,,Oh, that's why? Then, I should get ready—
+Dialogue: 0,0:08:42.71,0:08:45.83,BottomCenter,,0,0,0,,Now, now. No need to rush things.
+Dialogue: 0,0:08:45.92,0:08:49.33,BottomCenter,,0,0,0,,I was hoping we could be friends\Nsince we're in the same grade.
+Dialogue: 0,0:08:49.42,0:08:53.88,BottomCenter,,0,0,0,,I was in Spain up until last month,\Nso I don't have a lot of friends here.
+Dialogue: 0,0:08:53.96,0:08:55.96,BottomCenter,,0,0,0,,You can still make friends with a shirt on.
+Dialogue: 0,0:08:56.75,0:09:00.92,BottomCenter,,0,0,0,,Wow, I didn't know your hands\Nwere so big and beefy.
+Dialogue: 0,0:09:01.00,0:09:05.54,BottomCenter,,0,0,0,,{\i1}What's with her? All she's doing is{\i0}\N{\i1}pressing up against me half-naked.{\i0}
+Dialogue: 0,0:09:05.63,0:09:07.67,BottomCenter,,0,0,0,,{\i1}Was this normal where she was before?{\i0}
+Dialogue: 0,0:09:07.75,0:09:11.54,BottomCenter,,0,0,0,,I've been curious about my parents' work\Never since I was young.
+Dialogue: 0,0:09:11.63,0:09:14.63,BottomCenter,,0,0,0,,So I started practicing massage\Nback in middle school.
+Dialogue: 0,0:09:14.71,0:09:18.13,BottomCenter,,0,0,0,,That's probably why\Nmy hands are so muscular.
+Dialogue: 0,0:09:20.04,0:09:21.25,BottomCenter,,0,0,0,,Is something wrong?
+Dialogue: 0,0:09:21.58,0:09:23.58,BottomCenter,,0,0,0,,No, we're cool.
+Dialogue: 0,0:09:23.67,0:09:26.75,BottomCenter,,0,0,0,,Okay, let's see how good\Nyou {\i1}really{\i0} are at giving massages.
+Dialogue: 0,0:09:27.33,0:09:29.42,BottomCenter,,0,0,0,,Come on. Hurry it up.
+Dialogue: 0,0:09:30.29,0:09:31.88,BottomCenter,,0,0,0,,Uh, okay. You got it.
+Dialogue: 0,0:09:33.00,0:09:37.33,BottomCenter,,0,0,0,,So you played for a club on\Ntheir junior team? That's amazing.
+Dialogue: 0,0:09:37.42,0:09:41.21,BottomCenter,,0,0,0,,Well, I {\i1}am{\i0} amazing.\NI can even speak Spanish fluently.
+Dialogue: 0,0:09:41.29,0:09:43.04,BottomCenter,,0,0,0,,I'm book smart, you see.
+Dialogue: 0,0:09:43.13,0:09:44.42,BottomCenter,,0,0,0,,Incredible.
+Dialogue: 0,0:09:44.50,0:09:49.42,BottomCenter,,0,0,0,,But why play high school soccer in Japan?\NYou were at a famous Spanish club.
+Dialogue: 0,0:09:50.33,0:09:55.04,BottomCenter,,0,0,0,,Well, since I'm a prodigy,\Nit doesn't really matter where I play.
+Dialogue: 0,0:09:55.13,0:09:58.04,BottomCenter,,0,0,0,,I've always wanted to go to Harajuku, anyway.
+Dialogue: 0,0:09:58.13,0:10:00.79,BottomCenter,,0,0,0,,How about you? Do you have a talent?
+Dialogue: 0,0:10:01.17,0:10:05.71,BottomCenter,,0,0,0,,A talent? Well, I can tell a person's weight\Njust by looking at them.
+Dialogue: 0,0:10:05.79,0:10:06.96,BottomCenter,,0,0,0,,So what's mine?
+Dialogue: 0,0:10:07.08,0:10:10.63,BottomCenter,,0,0,0,,Hmm. You weigh 46 kilos.
+Dialogue: 0,0:10:10.71,0:10:12.33,BottomCenter,,0,0,0,,{\i1}No way. He guessed right?{\i0}
+Dialogue: 0,0:10:12.42,0:10:13.79,BottomCenter,,0,0,0,,You're underweight.
+Dialogue: 0,0:10:13.88,0:10:15.29,BottomCenter,,0,0,0,,I'm starting now.
+Dialogue: 0,0:10:15.92,0:10:18.42,BottomCenter,,0,0,0,,{\i1}Huh? What's with his hands?{\i0}
+Dialogue: 0,0:10:19.04,0:10:21.92,BottomCenter,,0,0,0,,Your muscles aren't very well-built\Nfor your height.
+Dialogue: 0,0:10:22.00,0:10:27.21,BottomCenter,,0,0,0,,You're quite slight all over, Aoba-san,\Nbut your lower body is especially lacking.
+Dialogue: 0,0:10:27.29,0:10:29.88,BottomCenter,,0,0,0,,{\i1}Oh, wow. This is amazing.{\i0}
+Dialogue: 0,0:10:29.96,0:10:32.29,BottomCenter,,0,0,0,,That explains all the stress\Nin your upper body.
+Dialogue: 0,0:10:33.83,0:10:35.29,BottomCenter,,0,0,0,,{\i1}H-He's...{\i0}
+Dialogue: 0,0:10:44.58,0:10:46.21,BottomCenter,,0,0,0,,That's it for your massage.
+Dialogue: 0,0:10:47.58,0:10:51.42,BottomCenter,,0,0,0,,We'll finish up with some light stretching.\NI'll go do the prep.
+Dialogue: 0,0:10:52.46,0:10:54.96,BottomCenter,,0,0,0,,Please get dressed before I return.
+Dialogue: 0,0:10:56.08,0:11:01.17,BottomCenter,,0,0,0,,{\i1}Wh-What's wrong with that guy?{\i0}\N{\i1}Why didn't he react to my extreme flirting?{\i0}
+Dialogue: 0,0:11:01.25,0:11:06.96,BottomCenter,,0,0,0,,{\i1}I was only trying to tease him for a laugh,{\i0}\N{\i1}but he wasn't interested in me at all.{\i0}
+Dialogue: 0,0:11:07.54,0:11:10.50,BottomCenter,,0,0,0,,{\i1}No way. I won't let this stand.{\i0}
+Dialogue: 0,0:11:10.58,0:11:14.96,BottomCenter,,0,0,0,,{\i1}I'll do whatever it takes{\i0}\N{\i1}to make Koyo fall for me.{\i0}
+Dialogue: 0,0:11:48.71,0:11:52.13,TopCenter,,0,0,0,,TRANSLATION: GAD ONYENEHO\NTIMING: HENRY LIN
+Dialogue: 0,0:11:52.21,0:11:54.88,TopCenter,,0,0,0,,EDITING: SMR\NQUALITY CONTROL: GABRIELLA RAMIREZ
+Dialogue: 0,0:11:54.96,0:11:57.29,TopCenter,,0,0,0,,TRANSLATION CHECK: SRIRAM GURUNATHAN

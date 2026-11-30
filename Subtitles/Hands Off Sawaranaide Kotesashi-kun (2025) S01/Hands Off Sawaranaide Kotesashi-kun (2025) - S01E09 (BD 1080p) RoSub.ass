@@ -1,0 +1,202 @@
+﻿[Script Info]
+Title: English (US)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 640
+PlayResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.27,0:00:05.28,Default,Miyuki,0,0,0,,Uh, Koyo-kun, am I doing this right?
+Dialogue: 0,0:00:05.28,0:00:08.35,Default,Koyo,0,0,0,,You sure are. Now, count to ten.
+Dialogue: 0,0:00:08.35,0:00:11.12,Default,Miyuki,0,0,0,,One, two, three...
+Dialogue: 0,0:00:11.12,0:00:13.83,Default,Koyo,0,0,0,,{\i1}I knew she was talented at volleyball,
+Dialogue: 0,0:00:13.83,0:00:16.57,Default,Koyo,0,0,0,,{\i1}but I didn't think she'd have \Na talent for this, too.
+Dialogue: 0,0:00:16.57,0:00:19.12,Default,Koyo,0,0,0,,{\i1}Proper stretching requires\N quite a bit of force.
+Dialogue: 0,0:00:19.50,0:00:22.29,Default,Koyo,0,0,0,,{\i1}But Miyuki-san is \Nstrong enough to do it.
+Dialogue: 0,0:00:22.29,0:00:26.13,Default,Koyo,0,0,0,,{\i1}And she's not just brute forcing it.\NShe knows how to control her strength.
+Dialogue: 0,0:00:26.89,0:00:31.38,Default,Koyo,0,0,0,,{\i1}If she can gain the expertise, \Nshe'll be a phenomenal masseuse.
+Dialogue: 0,0:00:31.38,0:00:32.76,Default,Miyuki,0,0,0,,H-How am I doing?
+Dialogue: 0,0:00:33.27,0:00:36.23,Default,Koyo,0,0,0,,Perfect! Let's stretch the next muscle group.
+Dialogue: 0,0:00:36.23,0:00:37.11,Default,Miyuki,0,0,0,,Right!
+Dialogue: 0,0:01:34.40,0:01:38.03,Default,Sign,0,0,0,,{\an8}HANDS OFF: SAWARANAIDE KOTESASHI-KUN
+Dialogue: 0,0:01:39.03,0:01:41.52,Default,Koyo,0,0,0,,Next, we'll loosen up \Nmy shoulder blade muscles.
+Dialogue: 0,0:01:42.11,0:01:45.15,Default,Koyo,0,0,0,,Grab my arms and maintain \Nthis position for ten seconds.
+Dialogue: 0,0:01:45.53,0:01:49.27,Default,Koyo,0,0,0,,If you also bring my arms together\N while in this position,
+Dialogue: 0,0:01:49.27,0:01:51.41,Default,Koyo,0,0,0,,we can stretch my pectorals.
+Dialogue: 0,0:01:51.41,0:01:52.67,Default,Miyuki,0,0,0,,Like this?
+Dialogue: 0,0:01:52.67,0:01:53.91,Default,Koyo,0,0,0,,Perfect again.
+Dialogue: 0,0:01:54.60,0:01:58.54,Default,Koyo,0,0,0,,{\i1}This amount of force is amazingly precise. \NBut this is where it gets complicated.
+Dialogue: 0,0:01:58.54,0:02:01.39,Default,Koyo,0,0,0,,Now, we'll keep bringing my arms together.
+Dialogue: 0,0:02:01.39,0:02:02.74,Default,Koyo,0,0,0,,Let's go for 20 reps.
+Dialogue: 0,0:02:02.74,0:02:06.75,Default,Koyo,0,0,0,,Doing that will give \Nmy shoulder blades more flexibility.
+Dialogue: 0,0:02:06.75,0:02:07.65,Default,Miyuki,0,0,0,,Got it.
+Dialogue: 0,0:02:08.67,0:02:10.20,Default,Koyo,0,0,0,,{\i1}She's got the touch.
+Dialogue: 0,0:02:10.20,0:02:14.65,Default,Koyo,0,0,0,,{\i1}These stretches were supposed to be tougher,\N but she's doing it all on instinct.
+Dialogue: 0,0:02:14.65,0:02:17.41,Default,Koyo,0,0,0,,{\i1}Just wow. Miyuki-san's truly gifted!
+Dialogue: 0,0:02:18.91,0:02:21.56,Default,Koyo,0,0,0,,These are the last stretches, \Nso let's make 'em count.
+Dialogue: 0,0:02:22.22,0:02:27.01,Default,Koyo,0,0,0,,I'll lace my fingers behind my head. Your job \Nis to pull my elbows back with your forearms.
+Dialogue: 0,0:02:27.01,0:02:29.06,Default,Miyuki,0,0,0,,Right. Like this?
+Dialogue: 0,0:02:30.51,0:02:31.89,Default,Koyo,0,0,0,,{\i1}This is perfect!
+Dialogue: 0,0:02:31.89,0:02:34.06,Default,Koyo,0,0,0,,{\i1}Of course, I've had more practice than her,
+Dialogue: 0,0:02:34.06,0:02:36.51,Default,Koyo,0,0,0,,{\i1}but this strength can only\N come from Miyuki-san.
+Dialogue: 0,0:02:36.51,0:02:38.33,Default,Koyo,0,0,0,,{\i1}I could never do this stretch like her.
+Dialogue: 0,0:02:38.99,0:02:42.00,Default,Koyo,0,0,0,,{\i1}I'm even starting to envy her strength.
+Dialogue: 0,0:02:42.00,0:02:45.88,Default,Koyo,0,0,0,,{\i1}It feels like my brain's getting \Npummeled by the pleasure.
+Dialogue: 0,0:02:46.38,0:02:49.10,Default,Koyo,0,0,0,,{\i1}It's making me want \Nto stay like this forever.
+Dialogue: 0,0:02:49.51,0:02:54.11,Default,Koyo,0,0,0,,{\i1}If I'm not careful, Miyuki-san \Nmay become a very powerful rival.
+Dialogue: 0,0:02:55.23,0:02:56.70,Default,Koyo,0,0,0,,That's it for stretching.
+Dialogue: 0,0:02:56.70,0:03:01.11,Default,Koyo,0,0,0,,Just doing those three sets after practice \Nwill get rid of most of the fatigue.
+Dialogue: 0,0:03:01.11,0:03:03.62,Default,Miyuki,0,0,0,,I think I'll be able to try them on my own.
+Dialogue: 0,0:03:03.92,0:03:08.37,Default,Koyo,0,0,0,,Next, we'll try a massage, \Nbut I'll need to lie down for that.
+Dialogue: 0,0:03:08.37,0:03:13.50,Default,Miyuki,0,0,0,,How about we place a towel on that bench \Nand turn it into a makeshift bed?
+Dialogue: 0,0:03:13.50,0:03:17.18,Default,Koyo,0,0,0,,{\i1}I don't really want to make \NMiyuki-san do too much.
+Dialogue: 0,0:03:17.18,0:03:19.90,Default,Koyo,0,0,0,,{\i1}But I do want to feel her massage technique.
+Dialogue: 0,0:03:20.80,0:03:22.37,Default,Koyo,0,0,0,,Yes, please.
+Dialogue: 0,0:03:22.81,0:03:26.20,Default,Koyo,0,0,0,,First, we'll do some simple massage work\Naround my shoulder blades.
+Dialogue: 0,0:03:26.20,0:03:30.81,Default,Koyo,0,0,0,,Press your palms about \N10 centimeters up my blades.
+Dialogue: 0,0:03:30.81,0:03:31.38,Default,Miyuki,0,0,0,,Okay.
+Dialogue: 0,0:03:35.95,0:03:39.04,Default,Koyo,0,0,0,,{\i1}Sh-She's pressing exactly \Non the pressure points!
+Dialogue: 0,0:03:39.04,0:03:42.14,Default,Koyo,0,0,0,,{\i1}She must really know \Nwhich spots feel the best!
+Dialogue: 0,0:03:42.64,0:03:46.02,Default,Koyo,0,0,0,,{\i1}I had that knack as a kid, \Nbut I'm not alone.
+Dialogue: 0,0:03:46.02,0:03:48.65,Default,Koyo,0,0,0,,{\i1}A few people can sense \Nwhere the pressure points are.
+Dialogue: 0,0:03:49.91,0:03:53.86,Default,Koyo,0,0,0,,{\i1}She decided to go up \Nto my neck muscles on her own?
+Dialogue: 0,0:03:53.86,0:03:56.08,Default,Koyo,0,0,0,,{\i1}She's so adaptable!
+Dialogue: 0,0:03:56.08,0:03:58.12,Default,Koyo,0,0,0,,Miyuki-san, let's switch to another method.
+Dialogue: 0,0:03:59.09,0:04:00.51,Default,Miyuki,0,0,0,,What do you mean?
+Dialogue: 0,0:04:00.51,0:04:03.00,Default,Koyo,0,0,0,,Instead of teaching you \None massage at a time,
+Dialogue: 0,0:04:03.00,0:04:04.81,Default,Koyo,0,0,0,,I'll teach you the general process.
+Dialogue: 0,0:04:05.55,0:04:09.37,Default,Koyo,0,0,0,,Then, you're free to do \Nwhatever you want with it.
+Dialogue: 0,0:04:09.37,0:04:11.55,Default,Koyo,0,0,0,,The massage will be up to you.
+Dialogue: 0,0:04:11.55,0:04:14.44,Default,Miyuki,0,0,0,,Uh, I don't know. \NThat sounds too advanced for me.
+Dialogue: 0,0:04:15.06,0:04:18.57,Default,Koyo,0,0,0,,No, you can do it. \NI think you have the instincts for it.
+Dialogue: 0,0:04:18.86,0:04:20.72,Default,Miyuki,0,0,0,,Y-You think so?
+Dialogue: 0,0:04:20.72,0:04:24.43,Default,Koyo,0,0,0,,I'll just teach you the very basics\N of this type of massage.
+Dialogue: 0,0:04:24.43,0:04:26.36,Default,Koyo,0,0,0,,It'll be like improvising in music.
+Dialogue: 0,0:04:26.36,0:04:31.44,Default,Koyo,0,0,0,,Instead of filling your head by rote,\NI'll let you express your innate flair.
+Dialogue: 0,0:04:31.44,0:04:33.66,Default,Koyo,0,0,0,,It'll empower you to do\N your best massage.
+Dialogue: 0,0:04:34.88,0:04:36.33,Default,Miyuki,0,0,0,,Okay, I'll try.
+Dialogue: 0,0:04:36.74,0:04:41.31,Default,Koyo,0,0,0,,In order to show you how the process broadly\N works, I'll ask you to lie down for me.
+Dialogue: 0,0:04:41.31,0:04:46.09,Default,Koyo,0,0,0,,These are simple massages teammates \Ncan do on each other after practice.
+Dialogue: 0,0:04:46.50,0:04:49.46,Default,Koyo,0,0,0,,Playing volleyball requires a flexible back.
+Dialogue: 0,0:04:49.46,0:04:52.80,Default,Koyo,0,0,0,,There are four types of massage\Nthat'll help with that.
+Dialogue: 0,0:04:53.24,0:04:59.11,Default,Koyo,0,0,0,,A flexible back promotes muscle coordination\N and better physical performance.
+Dialogue: 0,0:04:59.47,0:05:02.60,Default,Koyo,0,0,0,,Also, massaging the back \Nimproves blood flow,
+Dialogue: 0,0:05:02.60,0:05:05.49,Default,Koyo,0,0,0,,which speeds up recovery from fatigue.
+Dialogue: 0,0:05:05.95,0:05:09.19,Default,Koyo,0,0,0,,The first massage focuses on the \Nmultifidus muscle​s along the spine.
+Dialogue: 0,0:05:07.91,0:05:12.49,Default,Sign,0,0,0,,{\an8}MULTIFIDUS
+Dialogue: 0,0:05:09.19,0:05:11.23,Default,Koyo,0,0,0,,Here, you massage from the bottom up.
+Dialogue: 0,0:05:11.93,0:05:15.43,Default,Koyo,0,0,0,,Next, we massage the erector spinae \Nmuscles in a top-to-bottom motion.
+Dialogue: 0,0:05:12.49,0:05:22.38,Default,Sign,0,0,0,,{\an8}ERECTOR SPINAE
+Dialogue: 0,0:05:15.43,0:05:20.74,Default,Koyo,0,0,0,,Loosening the multifidus and erector spinae \Nmakes the back much more limber.
+Dialogue: 0,0:05:21.28,0:05:23.55,Default,Koyo,0,0,0,,The third massage is for \Nthe quadratus lumborum.
+Dialogue: 0,0:05:22.38,0:05:26.75,Default,Sign,0,0,0,,{\an8}QUADRATUS LUMBORUM
+Dialogue: 0,0:05:23.55,0:05:26.76,Default,Koyo,0,0,0,,This is the muscle you use \Nwhen you turn your hip.
+Dialogue: 0,0:05:26.76,0:05:30.76,Default,Koyo,0,0,0,,You massage the quadratus \Nfrom the inside out.
+Dialogue: 0,0:05:31.06,0:05:34.45,Default,Koyo,0,0,0,,Lastly, it's the levator scapulae, \Nwhich connect the neck to the scapulas.
+Dialogue: 0,0:05:34.55,0:05:39.26,Default,Sign,0,0,0,,{\an8}LEVATOR SCAPULAE
+Dialogue: 0,0:05:34.45,0:05:38.71,Default,Koyo,0,0,0,,The tops of the shoulder blades \Nare where you'll find these muscles.
+Dialogue: 0,0:05:38.71,0:05:43.15,Default,Koyo,0,0,0,,You massage them by moving your thumbs \Nalong paths slightly away from the blades.
+Dialogue: 0,0:05:43.15,0:05:47.28,Default,Koyo,0,0,0,,Massaging that spot helps improve\N neck and shoulder mobility.
+Dialogue: 0,0:05:48.00,0:05:52.09,Default,Koyo,0,0,0,,It's critical for a volleyball player to be able\N to move their neck and shoulders easily,
+Dialogue: 0,0:05:52.09,0:05:55.40,Default,Koyo,0,0,0,,so you need to be very thorough \Nwith the levator massage.
+Dialogue: 0,0:05:56.37,0:05:57.62,Default,Koyo,0,0,0,,That's it for now.
+Dialogue: 0,0:05:57.62,0:06:01.47,Default,Koyo,0,0,0,,I'll lie down again so you can try it on me.
+Dialogue: 0,0:06:01.47,0:06:02.54,Default,Miyuki,0,0,0,,Okay!
+Dialogue: 0,0:06:06.75,0:06:10.92,Default,Miyuki,0,0,0,,{\i1}This is my first time \Nseeing a boy's body up close.
+Dialogue: 0,0:06:11.37,0:06:16.55,Default,Miyuki,0,0,0,,{\i1}Koyo-kun doesn't even play any sports, \Nbut he's surprisingly fit.
+Dialogue: 0,0:06:16.55,0:06:18.02,Default,Miyuki,0,0,0,,{\i1}No, stop.
+Dialogue: 0,0:06:18.02,0:06:22.03,Default,Miyuki,0,0,0,,{\i1}Koyo-kun's trying to teach me here,\N so I have to focus.
+Dialogue: 0,0:06:22.03,0:06:27.68,Default,Miyuki,0,0,0,,{\i1}He worked all day for my team, \Nso I have to help him get rid of his fatigue.
+Dialogue: 0,0:06:29.01,0:06:30.69,Default,Miyuki,0,0,0,,{\i1}So this is his multifidus?
+Dialogue: 0,0:06:31.42,0:06:32.93,Default,Miyuki,0,0,0,,{\i1}It's so tight.
+Dialogue: 0,0:06:32.93,0:06:36.44,Default,Miyuki,0,0,0,,{\i1}He's been stooping all day to treat people,\N so his back must be sore.
+Dialogue: 0,0:06:36.94,0:06:38.69,Default,Miyuki,0,0,0,,{\i1}Okay. I'll give it all I've got.
+Dialogue: 0,0:06:39.31,0:06:41.70,Default,Miyuki,0,0,0,,{\i1}Massage from the bottom up...
+Dialogue: 0,0:06:42.90,0:06:45.99,Default,Miyuki,0,0,0,,{\i1}But I wonder if I'm doing it right.
+Dialogue: 0,0:06:46.59,0:06:49.38,Default,Miyuki,0,0,0,,{\i1}No, I have to try harder.
+Dialogue: 0,0:06:49.38,0:06:51.97,Default,Miyuki,0,0,0,,{\i1}This isn't going to satisfy Koyo-kun.
+Dialogue: 0,0:06:52.42,0:06:56.07,Default,Miyuki,0,0,0,,{\i1}The third massage is the quadratus, \Nwhere I go from the inside out.
+Dialogue: 0,0:06:57.72,0:07:01.23,Default,Miyuki,0,0,0,,{\i1}I must make Koyo-kun feel extra good.
+Dialogue: 0,0:07:04.13,0:07:06.47,Default,Miyuki,0,0,0,,{\i1}My thumbs are aching a bit.
+Dialogue: 0,0:07:06.47,0:07:08.60,Default,Koyo,0,0,0,,Miyuki-san, a bit of advice.
+Dialogue: 0,0:07:09.07,0:07:12.60,Default,Koyo,0,0,0,,Pressing down with just your thumbs \Nwill wear them out quickly.
+Dialogue: 0,0:07:12.60,0:07:17.78,Default,Koyo,0,0,0,,Instead of pressing down, try putting \Nyour body weight behind your thumbs.
+Dialogue: 0,0:07:23.55,0:07:24.75,Default,Miyuki,0,0,0,,{\i1}This is easier.
+Dialogue: 0,0:07:24.75,0:07:26.99,Default,Miyuki,0,0,0,,{\i1}It takes a lot of stress off my thumbs.
+Dialogue: 0,0:07:26.99,0:07:28.71,Default,Miyuki,0,0,0,,{\i1}And if I use my knees...
+Dialogue: 0,0:07:29.76,0:07:31.22,Default,Miyuki,0,0,0,,{\i1}This is going great!
+Dialogue: 0,0:07:31.22,0:07:33.75,Default,Miyuki,0,0,0,,{\i1}I can also massage \Nhis levator muscles like this.
+Dialogue: 0,0:07:34.26,0:07:37.63,Default,Miyuki,0,0,0,,{\i1}This should make Koyo-kun \Nfeel a whole lot better!
+Dialogue: 0,0:07:38.41,0:07:40.07,Default,Koyo,0,0,0,,{\i1}Wow. Holy cow.
+Dialogue: 0,0:07:40.07,0:07:43.01,Default,Koyo,0,0,0,,{\i1}She's able to perform this well on the fly?
+Dialogue: 0,0:07:43.71,0:07:48.25,Default,Koyo,0,0,0,,{\i1}Not only that, her treatment contains arguably \Nthe most important element of massage.
+Dialogue: 0,0:07:48.25,0:07:51.53,Default,Koyo,0,0,0,,{\i1}A second-rate masseuse relies solely\Non knowledge and talent.
+Dialogue: 0,0:07:51.53,0:07:55.02,Default,Koyo,0,0,0,,{\i1}But there's one more component \Nthat's crucial to a massage.
+Dialogue: 0,0:07:55.02,0:07:55.90,Default,Koyo,0,0,0,,{\i1}And that is...
+Dialogue: 0,0:07:56.56,0:07:58.10,Default,Koyo,0,0,0,,{\i1}Hospitality!
+Dialogue: 0,0:07:58.10,0:08:00.21,Default,Koyo,0,0,0,,{\i1}You must be considerate of your charge!
+Dialogue: 0,0:08:02.52,0:08:03.63,Default,Miyuki,0,0,0,,How was that?
+Dialogue: 0,0:08:03.63,0:08:06.21,Default,Koyo,0,0,0,,It was so perfect, \NI can't believe you're a beginner.
+Dialogue: 0,0:08:06.21,0:08:07.04,Default,Miyuki,0,0,0,,You mean it?
+Dialogue: 0,0:08:07.40,0:08:09.72,Default,Koyo,0,0,0,,But that must've worn you out, right?
+Dialogue: 0,0:08:09.72,0:08:12.18,Default,Miyuki,0,0,0,,Yeah, my arms, I think.
+Dialogue: 0,0:08:12.18,0:08:14.05,Default,Koyo,0,0,0,,You'll be fine.
+Dialogue: 0,0:08:14.05,0:08:16.68,Default,Koyo,0,0,0,,I won't let that fatigue last till tomorrow.
+Dialogue: 0,0:08:16.68,0:08:18.54,Default,Koyo,0,0,0,,Now it's my turn!
+Dialogue: 0,0:08:19.00,0:08:21.41,Default,Koyo,0,0,0,,I'll show you what I'm {\i1}really{\i0} made of!
+Dialogue: 0,0:08:21.93,0:08:24.19,Default,Miyuki,0,0,0,,{\i1}His {\i0}real{\i1} skills?
+Dialogue: 0,0:08:24.19,0:08:27.99,Default,Koyo,0,0,0,,I'll examine you to ascertain \Nthe areas where you're fatigued.
+Dialogue: 0,0:08:27.99,0:08:30.27,Default,Miyuki,0,0,0,,You can do that while blindfolded?
+Dialogue: 0,0:08:30.27,0:08:33.50,Default,Koyo,0,0,0,,Not an issue. Please sit on the bench.
+Dialogue: 0,0:08:37.95,0:08:39.41,Default,Koyo,0,0,0,,I will now begin.
+Dialogue: 0,0:08:39.41,0:08:40.95,Default,Miyuki,0,0,0,,O-Okay.
+Dialogue: 0,0:08:59.47,0:09:02.72,Default,Miyuki,0,0,0,,What's wrong, Koyo-kun? \NIs my fatigue that bad?
+Dialogue: 0,0:09:03.14,0:09:07.63,Default,Koyo,0,0,0,,No, strangely enough, I couldn't detect \Nany built-up fatigue anywhere.
+Dialogue: 0,0:09:07.63,0:09:09.75,Default,Miyuki,0,0,0,,Huh? Are you sure?
+Dialogue: 0,0:09:09.75,0:09:11.39,Default,Koyo,0,0,0,,{\i1}How is that possible?
+Dialogue: 0,0:09:11.39,0:09:15.44,Default,Koyo,0,0,0,,{\i1}She did all that hardcore training, \Nthen massaged me as well.
+Dialogue: 0,0:09:16.05,0:09:22.17,Default,Miyuki,0,0,0,,Actually, I don't think I've ever felt\Nworn out the day after a training session.
+Dialogue: 0,0:09:22.63,0:09:26.74,Default,Miyuki,0,0,0,,Maybe it's because I do intensive \Nstretching after practice?
+Dialogue: 0,0:09:27.57,0:09:29.02,Default,Koyo,0,0,0,,{\i1}Now I get it!
+Dialogue: 0,0:09:29.02,0:09:33.46,Default,Koyo,0,0,0,,{\i1}Her massage work proves she instinctively \Nknows her body really well.
+Dialogue: 0,0:09:33.46,0:09:36.51,Default,Koyo,0,0,0,,{\i1}That means her stretches \Nmust be highly effective!
+Dialogue: 0,0:09:36.99,0:09:41.01,Default,Koyo,0,0,0,,{\i1}Of course, her uniquely supple muscles\N make it all possible, too.
+Dialogue: 0,0:09:41.48,0:09:44.68,Default,Koyo,0,0,0,,In that case, you should\N just head to bed instead.
+Dialogue: 0,0:09:44.68,0:09:48.19,Default,Miyuki,0,0,0,,Huh? But I want a massage from you.
+Dialogue: 0,0:09:48.19,0:09:51.05,Default,Koyo,0,0,0,,Sorry, but if there's no muscle fatigue,
+Dialogue: 0,0:09:51.05,0:09:54.07,Default,Koyo,0,0,0,,getting extra sleep is \Na better use of your time.
+Dialogue: 0,0:09:54.74,0:09:57.03,Default,Miyuki,0,0,0,,Okay. Whatever you say.
+Dialogue: 0,0:09:57.49,0:10:00.24,Default,Miyuki,0,0,0,,Koyo-kun, thanks for everything.
+Dialogue: 0,0:10:00.24,0:10:03.04,Default,Koyo,0,0,0,,Sure thing. And thank you for the massage.
+Dialogue: 0,0:10:03.04,0:10:05.91,Default,Miyuki,0,0,0,,You're welcome. Good night.
+Dialogue: 0,0:10:05.91,0:10:06.99,Default,Koyo,0,0,0,,Miyuki-san.
+Dialogue: 0,0:10:07.67,0:10:10.29,Default,Koyo,0,0,0,,I'm sorry I couldn't give you\N a massage tonight.
+Dialogue: 0,0:10:10.59,0:10:14.80,Default,Koyo,0,0,0,,But I promise to help out in any way\N if you're ever in trouble.
+Dialogue: 0,0:10:20.29,0:10:23.56,Default,Miyuki,0,0,0,,{\an8}I'll hold you to that promise. I mean it.
+Dialogue: 0,0:10:24.03,0:10:26.06,Default,Koyo,0,0,0,,{\an8}Uh, right.
+Dialogue: 0,0:10:54.80,0:10:58.30,Default,CREDITS,0,0,0,,{\an8}TRANSLATION: GAD ONYENEHO\NTIMING: HENRY LIN
+Dialogue: 0,0:10:58.30,0:11:01.10,Default,CREDITS,0,0,0,,{\an8}EDITING: SMR\NQUALITY CONTROL: GABRIELLA RAMIREZ
+Dialogue: 0,0:11:01.10,0:11:03.43,Default,CREDITS,0,0,0,,{\an8}TRANSLATION CHECK: SRIRAM GURUNATHAN
+Dialogue: 0,0:11:08.15,0:11:11.31,Default,Koyo,0,0,0,,{\i1}We all managed to survive\N the training camp.
+Dialogue: 0,0:11:11.79,0:11:15.14,Default,Koyo,0,0,0,,{\i1}Everyone was able to complete \Nthe entire training program.
+Dialogue: 0,0:11:18.04,0:11:19.95,Default,Moeko,0,0,0,,Thank you, Kotesashi-kun.
+Dialogue: 0,0:11:19.95,0:11:24.56,Default,Moeko,0,0,0,,Thanks to you, none of us \Nwere injured during camp.
+Dialogue: 0,0:11:24.56,0:11:27.37,Default,Moeko,0,0,0,,As vice captain, I'm grateful for your help.
+Dialogue: 0,0:11:27.37,0:11:30.73,Default,Miyuki,0,0,0,,I want to thank you, too. \NYou were a real lifesaver.
+Dialogue: 0,0:11:30.73,0:11:34.96,Default,Koyo,0,0,0,,Oh, I'm just glad I was able to have \Nthis valuable experience. Thank you.
+Dialogue: 0,0:11:35.77,0:11:39.97,Default,Miyuki,0,0,0,,I learned a lot, too. Don't forget \Nthe promise you made at the hot spring.
+Dialogue: 0,0:11:40.44,0:11:42.10,Default,Koyo,0,0,0,,Uh, yeah.
+Dialogue: 0,0:11:43.65,0:11:45.53,Default,Koyo,0,0,0,,Aoba-san? What gives?
+Dialogue: 0,0:11:45.99,0:11:47.02,Default,Koyo,0,0,0,,Hello?
+Dialogue: 0,0:11:47.02,0:11:49.07,Default,Aoba,0,0,0,,{\i1}Koyo? Sorry to bother you.
+Dialogue: 0,0:11:49.07,0:11:50.35,Default,Koyo,0,0,0,,What's the matter?
+Dialogue: 0,0:11:51.47,0:11:52.35,Default,Aoba,0,0,0,,It's Aroma.
+Dialogue: 0,0:11:53.09,0:11:55.41,Default,Aoba,0,0,0,,She had an accident on her bike and got hurt.
+Dialogue: 0,0:11:57.63,0:11:59.37,Default,Koyo,0,0,0,,Sh-She's hurt?

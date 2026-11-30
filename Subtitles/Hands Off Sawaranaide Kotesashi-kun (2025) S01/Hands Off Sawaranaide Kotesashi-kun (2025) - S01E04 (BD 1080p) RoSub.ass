@@ -1,0 +1,220 @@
+﻿[Script Info]
+Title: English (US)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 640
+PlayResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.98,Default,Sign,0,0,0,,{\an8}MAPLE LIE FLATS
+Dialogue: 0,0:00:02.52,0:00:04.57,Default,Koyo,0,0,0,,{\i1}Izumi-san's ordering me over?
+Dialogue: 0,0:00:04.57,0:00:06.28,Default,Koyo,0,0,0,,{\i1}But what for?
+Dialogue: 0,0:00:06.28,0:00:09.60,Default,Koyo,0,0,0,,{\i1}I guess there was that big \Nmisunderstanding yesterday.
+Dialogue: 0,0:00:09.60,0:00:11.24,Default,Izumi,0,0,0,,Don't mind me.
+Dialogue: 0,0:00:11.24,0:00:12.40,Default,Izumi,0,0,0,,Keep having sex.
+Dialogue: 0,0:00:13.16,0:00:18.45,Default,Koyo,0,0,0,,{\i1}But if she's in this dorm, \Nshe must be a national-level swimmer.
+Dialogue: 0,0:00:20.12,0:00:21.15,Default,Izumi,0,0,0,,Come in.
+Dialogue: 0,0:00:21.15,0:00:22.56,Default,Koyo,0,0,0,,Excuse me.
+Dialogue: 0,0:00:24.33,0:00:27.00,Default,Izumi,0,0,0,,I've been waiting for you, Kotesashi-kun.
+Dialogue: 0,0:00:28.50,0:00:31.01,Default,Koyo,0,0,0,,{\i1}Sh-She's drawing manga?
+Dialogue: 0,0:00:31.51,0:00:36.02,Default,Sign,0,0,0,,{\an8}HANDS OFF: SAWARANAIDE KOTESASHI-KUN
+Dialogue: 0,0:00:36.74,0:00:39.56,Default,Izumi,0,0,0,,S-Sorry for calling you here out of the blue.
+Dialogue: 0,0:00:39.56,0:00:42.12,Default,Izumi,0,0,0,,I know you're busy doing caretaker stuff.
+Dialogue: 0,0:00:42.12,0:00:43.77,Default,Koyo,0,0,0,,It's perfectly fine.
+Dialogue: 0,0:00:44.81,0:00:47.77,Default,Koyo,0,0,0,,{\i1}She's being considerate about my job?
+Dialogue: 0,0:00:48.29,0:00:52.15,Default,Koyo,0,0,0,,{\i1}I guess she isn't trying to entrap me\N like Aoba-san was.
+Dialogue: 0,0:00:52.80,0:00:54.90,Default,Koyo,0,0,0,,So what did you want to ask me?
+Dialogue: 0,0:00:55.56,0:00:57.01,Default,Izumi,0,0,0,,Oh, um, right.
+Dialogue: 0,0:00:57.01,0:00:58.41,Default,Izumi,0,0,0,,Well...
+Dialogue: 0,0:00:59.06,0:01:02.54,Default,Izumi,0,0,0,,Kotesashi-kun, are you by chance a manwhore?
+Dialogue: 0,0:01:02.54,0:01:03.41,Default,Koyo,0,0,0,,A-A what?
+Dialogue: 0,0:01:03.84,0:01:08.44,Default,Izumi,0,0,0,,You've only been here for a couple of days,\N but you and Aoba-chan were, well...
+Dialogue: 0,0:01:09.10,0:01:10.67,Default,Izuki,0,0,0,,having sex.
+Dialogue: 0,0:01:10.67,0:01:14.30,Default,Koyo,0,0,0,,We weren't! She asked me \Nto help her stretch before bed!
+Dialogue: 0,0:01:15.54,0:01:16.89,Default,Koyo,0,0,0,,Honest!
+Dialogue: 0,0:01:17.66,0:01:20.47,Default,Izumi,0,0,0,,Well, I don't care either way.
+Dialogue: 0,0:01:20.47,0:01:24.42,Default,Izumi,0,0,0,,What I want to know is \Nhow did you connect with Aoba-chan
+Dialogue: 0,0:01:24.42,0:01:26.60,Default,Izumi,0,0,0,,to make her have sex with you?
+Dialogue: 0,0:01:27.19,0:01:31.16,Default,Izumi,0,0,0,,It's not normal to get naked for someone \Nyou've never spoken with before.
+Dialogue: 0,0:01:31.16,0:01:35.32,Default,Izumi,0,0,0,,So I think you must have a gift \Nfor seducing girls, Kotesashi-kun.
+Dialogue: 0,0:01:35.32,0:01:38.45,Default,Izumi,0,0,0,,I want to know the secret to your gift!
+Dialogue: 0,0:01:38.45,0:01:40.96,Default,Koyo,0,0,0,,I, uh, don't know what to tell you.
+Dialogue: 0,0:01:40.96,0:01:42.58,Default,Koyo,0,0,0,,I just gave her a massage.
+Dialogue: 0,0:01:43.02,0:01:46.96,Default,Izumi,0,0,0,,Huh? So your secret to seducing girls\N is giving them massages?
+Dialogue: 0,0:01:47.69,0:01:51.72,Default,Koyo,0,0,0,,{\i1}I don't want her getting the wrong idea\N again, so I'll have to prove it.
+Dialogue: 0,0:01:52.34,0:01:55.68,Default,Koyo,0,0,0,,No, look. It's just a simple massage.
+Dialogue: 0,0:01:55.68,0:02:00.09,Default,Koyo,0,0,0,,Your shoulders must be stiff from sitting \Nat a desk all day. How about a shoulder rub?
+Dialogue: 0,0:02:00.40,0:02:02.37,Default,Izumi,0,0,0,,N-N-N-No way.
+Dialogue: 0,0:02:02.37,0:02:05.10,Default,Izumi,0,0,0,,I won't be some manwhore's conquest.
+Dialogue: 0,0:02:05.69,0:02:07.85,Default,Koyo,0,0,0,,That wasn't my intent.
+Dialogue: 0,0:02:08.16,0:02:10.86,Default,Koyo,0,0,0,,Anyway, what's with all these questions?
+Dialogue: 0,0:02:10.86,0:02:14.48,Default,Izumi,0,0,0,,I'm trying to get material \Nfor my rom-com manga.
+Dialogue: 0,0:02:14.76,0:02:16.49,Default,Koyo,0,0,0,,{\i1}A rom-com manga?
+Dialogue: 0,0:02:16.49,0:02:18.49,Default,Koyo,0,0,0,,{\i1}Is that what she's drawing?
+Dialogue: 0,0:02:18.79,0:02:21.36,Default,Koyo,0,0,0,,So I guess drawing manga is your hobby?
+Dialogue: 0,0:02:21.36,0:02:22.90,Default,Izumi,0,0,0,,It's not a hobby.
+Dialogue: 0,0:02:23.37,0:02:27.87,Default,Izumi,0,0,0,,I plan to quit the swim team and \Nbecome a professional manga artist.
+Dialogue: 0,0:02:28.17,0:02:30.75,Default,Koyo,0,0,0,,{\i1}Huh? She's quitting the swim team?
+Dialogue: 0,0:02:31.11,0:02:33.63,Default,Koyo,0,0,0,,{\i1}Wait, no. If she does that...
+Dialogue: 0,0:02:33.97,0:02:37.01,Default,Chairman,0,0,0,,They must all graduate in top condition.
+Dialogue: 0,0:02:39.43,0:02:43.01,Default,Koyo,0,0,0,,{\i1}If she quits, my scholarship\N will be rescinded!
+Dialogue: 0,0:02:43.01,0:02:46.27,Default,Koyo,0,0,0,,Wh-Why do you want to quit swimming?
+Dialogue: 0,0:02:48.32,0:02:52.69,Default,Izumi,0,0,0,,I'm not cut out for competitive\N swimming with my personality.
+Dialogue: 0,0:02:53.37,0:02:57.05,Default,Izumi,0,0,0,,Everyone living in this dorm\N is an elite athlete...
+Dialogue: 0,0:02:57.05,0:02:59.23,Default,Izumi,0,0,0,,apart from me.
+Dialogue: 0,0:03:00.52,0:03:05.38,Default,Izumi,0,0,0,,The chairman scouted me in middle school\N and invited me to come here.
+Dialogue: 0,0:03:05.38,0:03:09.00,Default,Sign,0,0,0,,{\an8}HIGH SCHOOL FIRST-YEAR GIRLS' 100M FREESTYLE
+Dialogue: 0,0:03:09.00,0:03:11.92,Default,Sign,0,0,0,,{\an8}6TH: IZUMI SUMIYOSHI
+Dialogue: 0,0:03:05.38,0:03:09.67,Default,Izumi,0,0,0,,But in my first year of high school, \NI didn't win a single swim meet.
+Dialogue: 0,0:03:10.24,0:03:13.41,Default,Izumi,0,0,0,,I posted good times in practice,
+Dialogue: 0,0:03:13.41,0:03:19.42,Default,Izumi,0,0,0,,but whenever I competed at a meet, \NI'd get nervous and my mind would go blank.
+Dialogue: 0,0:03:22.68,0:03:26.43,Default,Izumi,0,0,0,,I'm just not cut out for competition.
+Dialogue: 0,0:03:27.19,0:03:30.81,Default,Koyo,0,0,0,,{\i1}Sounds like she has trouble \Ngetting into the right headspace.
+Dialogue: 0,0:03:31.53,0:03:35.84,Default,Koyo,0,0,0,,{\i1}And if she quits, I might as well\Nkiss my scholarship goodbye.
+Dialogue: 0,0:03:35.84,0:03:38.48,Default,Koyo,0,0,0,,{\i1}But I can't exactly browbeat her \Ninto {\i0}not{\i1} quitting.
+Dialogue: 0,0:03:39.39,0:03:42.13,Default,Koyo,0,0,0,,Um, can I ask you something?
+Dialogue: 0,0:03:42.95,0:03:46.35,Default,Koyo,0,0,0,,Izumi-san, have you come to hate swimming?
+Dialogue: 0,0:03:51.08,0:03:54.08,Default,Izumi,0,0,0,,No, I love swimming.
+Dialogue: 0,0:03:55.08,0:04:00.84,Default,Izumi,0,0,0,,But I've decided I'm going to quit \Nif I don't win tomorrow's meet.
+Dialogue: 0,0:04:00.84,0:04:06.22,Default,Izumi,0,0,0,,My coach told me to enter a small meet \Nto build up my confidence with a win.
+Dialogue: 0,0:04:06.22,0:04:08.84,Default,Izumi,0,0,0,,So I'm competing tomorrow.
+Dialogue: 0,0:04:08.84,0:04:12.28,Default,Izumi,0,0,0,,I figured it would be the right time\N to retire if I don't win.
+Dialogue: 0,0:04:12.28,0:04:15.60,Default,Izumi,0,0,0,,Ah, s-sorry for being so chatty.
+Dialogue: 0,0:04:15.60,0:04:21.02,Default,Izumi,0,0,0,,We've only just met, but I feel comfortable \Ntalking to you for some reason.
+Dialogue: 0,0:04:21.02,0:04:24.77,Default,Izumi,0,0,0,,You really do have the makings \Nof a rom-com character.
+Dialogue: 0,0:04:24.77,0:04:26.67,Default,Izumi,0,0,0,,{\an8}Probably even the main character.
+Dialogue: 0,0:04:26.67,0:04:30.39,Default,Izumi,0,0,0,,{\an8}I mean, that's the vibe you give off.
+Dialogue: 0,0:04:25.84,0:04:30.39,Default,Koyo,0,0,0,,{\i1}Okay, so it's not because\N she hates swimming.
+Dialogue: 0,0:04:30.83,0:04:32.25,Default,Koyo,0,0,0,,{\i1}In that case...
+Dialogue: 0,0:04:40.93,0:04:42.76,Default,Miyuki,0,0,0,,Izumi-chan?
+Dialogue: 0,0:04:42.76,0:04:46.51,Default,Miyuki,0,0,0,,It's true she didn't win \Na single meet last year.
+Dialogue: 0,0:04:47.76,0:04:50.81,Default,Miyuki,0,0,0,,But she's got the makings\Nof a world-class swimmer.
+Dialogue: 0,0:04:51.28,0:04:53.18,Default,Miyuki,0,0,0,,She hasn't won a tournament,
+Dialogue: 0,0:04:53.18,0:04:56.50,Default,Miyuki,0,0,0,,but she's always breaking \Nhigh-school records in practice.
+Dialogue: 0,0:04:56.50,0:04:59.28,Default,Coach,0,0,0,,Okay! You're doing great!
+Dialogue: 0,0:04:59.28,0:05:02.28,Default,Coach,0,0,0,,You're a shoo-in to bag\Nfirst place at this meet.
+Dialogue: 0,0:05:03.84,0:05:06.03,Default,Koyo,0,0,0,,{\i1}Now that I've seen her \Nfor myself, I'm convinced.
+Dialogue: 0,0:05:06.51,0:05:08.95,Default,Miyuki,0,0,0,,{\i1}This dorm is filled with sports prodigies,
+Dialogue: 0,0:05:08.95,0:05:11.87,Default,Miyuki,0,0,0,,{\i1}but out of everyone,\NIzumi-chan has the highest potential.
+Dialogue: 0,0:05:11.87,0:05:14.79,Default,Miyuki,0,0,0,,{\i1}Even Olympic gold isn't out of the question.
+Dialogue: 0,0:05:14.79,0:05:19.77,Default,Koyo,0,0,0,,{\i1}She said she wasn't cut out \Nfor swimming, but she's amazing.
+Dialogue: 0,0:05:20.29,0:05:24.55,Default,Coach,0,0,0,,Yup! Just conquer this minor local meet\N and get yourself used to winning.
+Dialogue: 0,0:05:24.98,0:05:26.20,Default,Izumi,0,0,0,,Y-Yes, sir.
+Dialogue: 0,0:05:26.71,0:05:29.82,Default,Coach,0,0,0,,I'll go speak with the tournament officials.
+Dialogue: 0,0:05:32.87,0:05:35.27,Default,Izumi,0,0,0,,{\i1}So if I don't win, I'll quit.
+Dialogue: 0,0:05:36.31,0:05:40.81,Default,Izumi,0,0,0,,{\i1}If I stay on the team, I'll just disappoint \Neveryone who's counting on me.
+Dialogue: 0,0:05:41.16,0:05:43.07,Default,Izumi,0,0,0,,{\i1}There's no other way.
+Dialogue: 0,0:05:43.50,0:05:47.08,Default,Koyo,0,0,0,,{\i1}I don't think Izumi-san \Nwants things to end this way.
+Dialogue: 0,0:05:48.07,0:05:49.32,Default,Koyo,0,0,0,,{\i1}I'll do it.
+Dialogue: 0,0:05:50.89,0:05:51.70,Default,Koyo,0,0,0,,Izumi-san!
+Dialogue: 0,0:05:53.20,0:05:54.99,Default,Izumi,0,0,0,,Kotesashi-kun?
+Dialogue: 0,0:05:54.99,0:05:58.96,Default,Koyo,0,0,0,,Izumi-san, you don't need \Nto think about quitting just yet.
+Dialogue: 0,0:05:59.59,0:06:01.11,Default,Koyo,0,0,0,,I brought something to help.
+Dialogue: 0,0:06:02.17,0:06:04.59,Default,Koyo,0,0,0,,This will help you unwind mentally.
+Dialogue: 0,0:06:04.59,0:06:07.31,Default,Izumi,0,0,0,,{\i1}L-L-L-Lotion?
+Dialogue: 0,0:06:07.31,0:06:10.09,Default,Izumi,0,0,0,,{\i1}What are you going to use \N{\i0}that{\i1} for, Kotesashi-kun?!
+Dialogue: 0,0:06:12.54,0:06:14.72,Default,Izumi,0,0,0,,P-Paper underwear?
+Dialogue: 0,0:06:15.42,0:06:17.74,Default,Izumi,0,0,0,,{\i1}I can't put these on.
+Dialogue: 0,0:06:19.70,0:06:20.85,Default,Koyo,0,0,0,,I'm back.
+Dialogue: 0,0:06:23.72,0:06:24.73,Default,Koyo,0,0,0,,Izumi-san?
+Dialogue: 0,0:06:25.84,0:06:28.14,Default,Koyo,0,0,0,,Why are you still in your swimsuit?
+Dialogue: 0,0:06:28.14,0:06:29.90,Default,Koyo,0,0,0,,I thought I told you to change.
+Dialogue: 0,0:06:29.90,0:06:34.37,Default,Izumi,0,0,0,,I-I brought some clothes with me, \Nand I can just shower afterward.
+Dialogue: 0,0:06:34.37,0:06:37.62,Default,Izumi,0,0,0,,{\i1}And these things are \Ntoo embarrassing to wear.
+Dialogue: 0,0:06:37.62,0:06:41.41,Default,Koyo,0,0,0,,Uh, well, as long as you're okay with that.
+Dialogue: 0,0:06:41.41,0:06:44.59,Default,Koyo,0,0,0,,I'll massage you to loosen up\N your nerves for the meet.
+Dialogue: 0,0:06:44.59,0:06:45.86,Default,Izumi,0,0,0,,Um, sure.
+Dialogue: 0,0:06:45.86,0:06:50.19,Default,Izumi,0,0,0,,But I want to make one thing clear\N before you start.
+Dialogue: 0,0:06:51.39,0:06:55.89,Default,Izumi,0,0,0,,I'm not going to fall for a manwhore\N like Aoba-chan did.
+Dialogue: 0,0:06:56.41,0:06:58.64,Default,Koyo,0,0,0,,I'm really not who you think I am.
+Dialogue: 0,0:06:59.27,0:07:01.31,Default,Koyo,0,0,0,,{\i1}She still has the wrong idea.
+Dialogue: 0,0:07:01.31,0:07:03.90,Default,Koyo,0,0,0,,{\i1}I guess she must be \Nvery unwilling to do this.
+Dialogue: 0,0:07:04.58,0:07:06.81,Default,Koyo,0,0,0,,{\i1}But this swim meet may be her last.
+Dialogue: 0,0:07:06.81,0:07:09.01,Default,Koyo,0,0,0,,{\i1}Deep down, Izumi-san must want to change.
+Dialogue: 0,0:07:09.85,0:07:11.91,Default,Koyo,0,0,0,,All right then. Please lie on your back.
+Dialogue: 0,0:07:12.60,0:07:13.91,Default,Izumi,0,0,0,,O-Okay.
+Dialogue: 0,0:07:14.67,0:07:16.91,Default,Koyo,0,0,0,,I'll begin the massage.
+Dialogue: 0,0:07:17.28,0:07:20.38,Default,Izumi,0,0,0,,Um, I forgot to ask something.
+Dialogue: 0,0:07:20.91,0:07:23.94,Default,Izumi,0,0,0,,Why do we need to use lotion?
+Dialogue: 0,0:07:23.94,0:07:25.12,Default,Koyo,0,0,0,,Lotion?
+Dialogue: 0,0:07:25.12,0:07:26.92,Default,Koyo,0,0,0,,Oh, this is actually aroma oil.
+Dialogue: 0,0:07:27.67,0:07:29.28,Default,Izumi,0,0,0,,Aroma oil?
+Dialogue: 0,0:07:29.28,0:07:30.17,Default,Koyo,0,0,0,,Yes.
+Dialogue: 0,0:07:30.89,0:07:34.18,Default,Koyo,0,0,0,,It has a lavender scent to regulate \Nthe autonomic nervous system.
+Dialogue: 0,0:07:34.64,0:07:39.06,Default,Koyo,0,0,0,,It's good for relieving stress \Nand mitigating anxiety.
+Dialogue: 0,0:07:41.94,0:07:43.31,Default,Koyo,0,0,0,,Doesn't it smell nice?
+Dialogue: 0,0:07:43.63,0:07:45.31,Default,Izumi,0,0,0,,I-I guess it does.
+Dialogue: 0,0:07:45.78,0:07:48.07,Default,Koyo,0,0,0,,All right. I'll begin the oil massage.
+Dialogue: 0,0:07:48.60,0:07:50.57,Default,Koyo,0,0,0,,Please relax as I proceed.
+Dialogue: 0,0:07:52.42,0:07:55.80,Default,Izumi,0,0,0,,{\i1}Oh gosh! I-I-It's so greasy.
+Dialogue: 0,0:07:55.80,0:07:57.83,Default,Izumi,0,0,0,,{\i1}But it does feel nice.
+Dialogue: 0,0:07:58.26,0:08:02.33,Default,Izumi,0,0,0,,{\i1}Will this really relax my nerves?
+Dialogue: 0,0:08:03.00,0:08:05.57,Default,Izumi,0,0,0,,{\i1}If anything, my heart's beating faster.
+Dialogue: 0,0:08:07.34,0:08:09.24,Default,Koyo,0,0,0,,I'll focus on your palms.
+Dialogue: 0,0:08:09.24,0:08:11.84,Default,Koyo,0,0,0,,Your hands and feet go cold\N when you're stressed,
+Dialogue: 0,0:08:11.84,0:08:14.47,Default,Koyo,0,0,0,,and warm up when you relax.
+Dialogue: 0,0:08:14.84,0:08:19.60,Default,Koyo,0,0,0,,In other words, the temperatures of \Nyour hands and feet mirror your mental state.
+Dialogue: 0,0:08:20.40,0:08:22.18,Default,Koyo,0,0,0,,If you turn that on its head,
+Dialogue: 0,0:08:22.18,0:08:28.72,Default,Koyo,0,0,0,,intentionally warming up your hands and feet\N can trick your brain into feeling relaxed.
+Dialogue: 0,0:08:28.72,0:08:31.36,Default,Izumi,0,0,0,,I-I guess that makes sense?
+Dialogue: 0,0:08:32.07,0:08:34.43,Default,Izumi,0,0,0,,{\i1}A locker room massage.
+Dialogue: 0,0:08:34.43,0:08:36.45,Default,Izumi,0,0,0,,{\i1}This is pretty kinky,
+Dialogue: 0,0:08:36.45,0:08:39.37,Default,Izumi,0,0,0,,{\i1}and I don't get what he's saying at all.
+Dialogue: 0,0:08:39.92,0:08:41.87,Default,Koyo,0,0,0,,Next, I'll do your legs.
+Dialogue: 0,0:08:43.60,0:08:46.75,Default,Izumi,0,0,0,,{\i1}Th-That tickles!
+Dialogue: 0,0:08:47.82,0:08:51.00,Default,Izumi,0,0,0,,{\i1}H-Huh? Where did he go?
+Dialogue: 0,0:08:51.58,0:08:53.10,Default,Koyo,0,0,0,,I'm above your head.
+Dialogue: 0,0:08:54.25,0:08:55.88,Default,Koyo,0,0,0,,Sorry if I startled you.
+Dialogue: 0,0:08:56.34,0:09:00.54,Default,Koyo,0,0,0,,I'll loosen up your head and neck next. \NLet me know if anything hurts.
+Dialogue: 0,0:09:01.33,0:09:04.00,Default,Koyo,0,0,0,,Relax your shoulders and try to unwind.
+Dialogue: 0,0:09:04.00,0:09:05.64,Default,Izumi,0,0,0,,{\i1}Th-This feels so good!
+Dialogue: 0,0:09:06.24,0:09:08.15,Default,Koyo,0,0,0,,Your neck muscles are stiff.
+Dialogue: 0,0:09:09.06,0:09:13.27,Default,Izumi,0,0,0,,{\i1}It's like my whole body \Nis lying in lavender.
+Dialogue: 0,0:09:13.93,0:09:17.03,Default,Izumi,0,0,0,,{\i1}Kotesashi-kun's fingers feel incredible.
+Dialogue: 0,0:09:17.92,0:09:18.91,Default,Isumi,0,0,0,,{\i1}Oh no!
+Dialogue: 0,0:09:19.31,0:09:20.70,Default,Izumi,0,0,0,,{\i1}If he keeps going...
+Dialogue: 0,0:09:24.00,0:09:24.99,Default,Koyo,0,0,0,,Are you okay?
+Dialogue: 0,0:09:24.99,0:09:26.05,Default,Izumi,0,0,0,,Um, yeah.
+Dialogue: 0,0:09:26.71,0:09:32.11,Default,Koyo,0,0,0,,So I've stimulated pressure points \Nin your hands, legs, and head in that order.
+Dialogue: 0,0:09:32.11,0:09:33.21,Default,Izumi,0,0,0,,Pressure points?
+Dialogue: 0,0:09:33.22,0:09:36.01,Default,Signs,0,0,0,,{\an8} (DALING | LAOGONG)
+Dialogue: 0,0:09:33.22,0:09:36.00,Default,Koyo,0,0,0,,{\an8}Your hands have the {\i1}laogong{\i0} and {\i1}daling{\i0} points.
+Dialogue: 0,0:09:36.00,0:09:37.22,Default,Sign,0,0,0,,{\an8}GUANGMING
+Dialogue: 0,0:09:36.00,0:09:40.64,Default,Koyo,0,0,0,,Your legs have the {\i1}guangming{\i0} points,\N and your head has the {\i1}shangxing{\i0} point.
+Dialogue: 0,0:09:37.22,0:09:46.48,Default,Sign,0,0,0,,{\an8}SHANGXING
+Dialogue: 0,0:09:40.64,0:09:44.57,Default,Koyo,0,0,0,,Stimulating those pressure points\N helps you to relax.
+Dialogue: 0,0:09:44.57,0:09:46.48,Default,Izumi,0,0,0,,I-I think I get it.
+Dialogue: 0,0:09:46.88,0:09:52.66,Default,Koyo,0,0,0,,However, I don't think those will \Nbe enough to rid you of your anxiety.
+Dialogue: 0,0:09:52.66,0:09:53.73,Default,Izumi,0,0,0,,Why not?
+Dialogue: 0,0:09:54.12,0:09:55.88,Default,Koyo,0,0,0,,This is just a hunch,
+Dialogue: 0,0:09:55.88,0:09:59.49,Default,Koyo,0,0,0,,but what do you think about\N in swimming practice, Izumi-san?
+Dialogue: 0,0:09:59.49,0:10:02.34,Default,Izumi,0,0,0,,Huh? Well, a bunch of things.
+Dialogue: 0,0:10:02.34,0:10:04.83,Default,Izumi,0,0,0,,Like how nice the water feels,
+Dialogue: 0,0:10:04.83,0:10:07.25,Default,Izumi,0,0,0,,and how fun swimming is.
+Dialogue: 0,0:10:07.25,0:10:10.25,Default,Koyo,0,0,0,,My hunch is that, just before a race,
+Dialogue: 0,0:10:10.25,0:10:14.50,Default,Koyo,0,0,0,,you give too much thought to how you need \Nto do well for the school and your coach.
+Dialogue: 0,0:10:14.88,0:10:18.28,Default,Koyo,0,0,0,,I think it's best if you clear your mind\N of those kinds of thoughts.
+Dialogue: 0,0:10:18.89,0:10:22.01,Default,Izumi,0,0,0,,But those thoughts are always there.
+Dialogue: 0,0:10:22.55,0:10:24.28,Default,Koyo,0,0,0,,Well, in that case,
+Dialogue: 0,0:10:24.28,0:10:28.02,Default,Koyo,0,0,0,,there's one more pressure point \Nthat will completely empty your mind.
+Dialogue: 0,0:10:28.02,0:10:29.91,Default,Koyo,0,0,0,,The {\i1}shanzhong{\i0} point.
+Dialogue: 0,0:10:31.15,0:10:34.52,Default,Koyo,0,0,0,,But honestly, I'm not sure \Nif we should take it that far.
+Dialogue: 0,0:10:35.29,0:10:36.83,Default,Koyo,0,0,0,,Should we try it?
+Dialogue: 0,0:10:36.83,0:10:38.52,Default,Izumi,0,0,0,,{\i1}Should I?
+Dialogue: 0,0:10:38.52,0:10:42.28,Default,Izumi,0,0,0,,{\i1}Well, today's supposed to be\N my last day swimming, anyway.
+Dialogue: 0,0:10:44.34,0:10:45.29,Default,Izumi,0,0,0,,Do it.
+Dialogue: 0,0:10:45.79,0:10:47.54,Default,Izumi,0,0,0,,Rub my {\i1}shanzhong{\i0}.
+Dialogue: 0,0:10:47.95,0:10:51.34,Default,Izumi,0,0,0,,But where is that pressure point on my body?
+Dialogue: 0,0:10:52.09,0:10:53.17,Default,Koyo,0,0,0,,I'm afraid...
+Dialogue: 0,0:10:54.04,0:10:55.05,Default,Koyo,0,0,0,,it's right here!
+Dialogue: 0,0:10:57.46,0:11:00.05,Default,Izumi,0,0,0,,{\i1}My... My chest?!
+Dialogue: 0,0:11:48.69,0:11:52.19,Default,CREDITS,0,0,0,,{\an8}TRANSLATION: GAD ONYENEHO\NTIMING: HENRY LIN
+Dialogue: 0,0:11:52.19,0:11:54.99,Default,CREDITS,0,0,0,,{\an8}EDITING: SMR\NQUALITY CONTROL: GABRIELLA RAMIREZ
+Dialogue: 0,0:11:54.99,0:11:57.32,Default,CREDITS,0,0,0,,{\an8}TRANSLATION CHECK: SRIRAM GURUNATHAN
