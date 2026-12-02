@@ -30,7 +30,7 @@ Style: DedzuyaSigns,Arial,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,0,0,0,0
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 99,0:00:00.48,0:00:05.53,Dialogue,KANATA,0,0,0,,{\i1}Într-o zi, am căpătat brusc abilitatea de \Na vedea afecțiunea fetelor față de mine.
-Dialogue: 99,0:00:05.53,0:00:08.49,Dialogue,KANATA,0,0,0,,{\i1}Și doar eu pot vedea aceste \Ntermometre ale afecțiunii...
+Dialogue: 99,0:00:05.53,0:00:08.49,Dialogue,KANATA,0,0,0,,{\i1}Și doar eu pot vedea aceste \Ntermometre de afecțiune...
 Dialogue: 99,0:00:08.49,0:00:10.11,Dialogue,KANATA,0,0,0,,{\i1}La următoarea noastră întâlnire,
 Dialogue: 99,0:00:10.11,0:00:13.87,Dialogue,KANATA,0,0,0,,{\i1}sunt sigur că afecțiunea iubitei \Nmele Marika față de mine va crește!
 Dialogue: 99,0:00:18.62,0:00:20.75,Dialogue,SUMO,850,0,0,,Următoarea zi liberă!
