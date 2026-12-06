@@ -15,11 +15,10 @@ LayoutResY: 1080
 Last Style Storage: Default
 Audio File: ../../../../Anime/[H-Enc] Marika-chan no Koukando wa Bukkowareteiru (BDRip 1080p HEVC FLAC)/Marika-chan no Koukando wa Bukkowareteiru - 04.mkv
 Video File: ../../../../Anime/[H-Enc] Marika-chan no Koukando wa Bukkowareteiru (BDRip 1080p HEVC FLAC)/Marika-chan no Koukando wa Bukkowareteiru - 04.mkv
-Keyframes File: ../../../../Fansubbing/kf-gen/keyframes/Marika-chan no Koukando wa Bukkowareteiru - 04_keyframes.log
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.750000
-Scroll Position: 77
+Scroll Position: 78
 Active Line: 82
 Video Position: 1514
 
@@ -106,18 +105,18 @@ Dialogue: 0,0:00:00.77,0:00:01.44,DedzuyaSigns,,0,0,0,,{\an2\pos(1093,190)\fscx5
 Dialogue: 0,0:00:01.44,0:00:01.48,DedzuyaSigns,,0,0,0,,{\an2\pos(1093,190)\fscx50\fscy50\fnIQE Ecouson\c&H093B63&\blur0.7\clip(m 632.33 104 l 1128.33 220 1121.67 272.67 598.33 228.67)}Termometrul afecțiunii lui Marika este defect
 Dialogue: 0,0:00:01.48,0:00:01.52,DedzuyaSigns,,0,0,0,,{\an2\pos(1093,190)\fscx50\fscy50\fnIQE Ecouson\c&H093B63&\blur0.7\clip(m 560.09 74.91 l 755.73 106.18 724.45 239.27)}Termometrul afecțiunii lui Marika este defect
 Dialogue: 0,0:00:01.52,0:00:03.98,DedzuyaSigns,,0,0,0,,{\an2\pos(1093,190)\fscx50\fscy50\fnIQE Ecouson\c&H093B63&\blur0.7}Termometrul afecțiunii lui Marika este defect
-Dialogue: 0,0:00:04.11,0:00:08.91,DedzuyaSigns,,0,0,0,,{\an1\pos(213,973)\fscx70\fscy70\fnFira Sans\b1\bord3\c&H000000&\blur0.5\fad(1000,1000)\1a&HFF&\t(955,1000,\1a&H00&)\t(3800,3845,\1a&HFF&)}„Nivelul afecțiunii scade?”
+Dialogue: 0,0:00:04.11,0:00:08.91,DedzuyaSigns,,0,0,0,,{\an1\pos(213,973)\fscx70\fscy70\fnFira Sans\b1\bord3\c&H000000&\1a&HFF&\blur0.5\fad(1000,1000)\t(955,1000,\1a&H00&)\t(3800,3845,\1a&HFF&)}„Nivelul afecțiunii scade?”
 Dialogue: 1,0:00:04.11,0:00:08.91,DedzuyaSigns,,0,0,0,,{\an1\pos(213,973)\fscx70\fscy70\fnFira Sans\b1\blur0.7\fad(1000,1000)}„{\c&HFF44DB&}Nivelul afecțiunii scade?{\c&HFFFFFF&}”
-Dialogue: 0,0:00:18.16,0:00:20.67,DedzuyaSigns,,0,0,0,,{=17}{\c&H392928&\blur1.1\fnNoto Serif\b1\fax0.000880\fscx79.92\fscy80.02\frz-19.5757\frx0.0787\fry0.0950\org(918.72,111.85)\pos(918.7,111.85)}S{*\c&H382828&}fa{*\c&H372828&}tu{*\c&H362828&}l n{*\c&H352828&}r. {*\c&H342828&}2 {*\c&H332829&}în {*\c&H322829&}d{*\c&H312829&}rag{*\c&H302829&}os{*\c&H2F2829&}te{\c&H2F282A&}:
-Dialogue: 0,0:00:18.16,0:00:20.67,DedzuyaSigns,,0,0,0,,{=16}{\c&H342728&\blur1.1\fnNoto Serif\b1\fax0.000185\fscx79.98\fscy80.07\frz-19.5734\frx0.0785\fry0.0948\org(624.72,397.15)\pos(624.71,397.15)}Î{*\c&H332627&}nc{*\c&H322627&}ear{*\c&H312627&}că {*\c&H302526&}să {*\c&H2F2526&}fo{*\c&H2E2526&}lo{*\c&H2D2425&}seș{*\c&H2C2425&}ti {*\c&H2B2425&}ps{*\c&H2A2324&}iho{*\c&H292324&}lo{*\c&H282324&}gia {*\c&H272223&}i{*\c&H262223&}nve{*\c&H252223&}rs{\c&H252223&}ă
-Dialogue: 0,0:00:34.01,0:00:35.27,DedzuyaSigns,,0,0,0,,{\an4\pos(160,75)\c&HE4EBE3&\blur0.8\bord3\3c&HE4EBE3&\fnOpen Sans SemiBold\b0\fscx160\fscy160}Folosește psihologia inversă
-Dialogue: 1,0:00:34.01,0:00:35.27,DedzuyaSigns,,0,0,0,,{\an4\pos(160,75)\c&H090808&\blur1\fnOpen Sans SemiBold\b0\fscx160\fscy160}Folosește psihologia inversă
-Dialogue: 0,0:01:03.13,0:01:04.88,DedzuyaSigns,,0,0,0,TODO,{\c&H857C71&\an2\pos(1472,514.67)\frz2.823}Privire \Ngoală...
-Dialogue: 0,0:01:12.76,0:01:14.76,DedzuyaSigns,,0,0,0,,{\c&H241918&\fscx330\fscy280\blur1.5\pos(320,140)\fnMerriweather Sans SemiBold\b0}Ochi de
-Dialogue: 0,0:01:12.76,0:01:14.76,DedzuyaSigns,,0,0,0,,{\c&H261A18&\fscx210\fscy280\blur1.5\pos(1620,140)\fnMerriweather Sans SemiBold\b0}pește mort
-Dialogue: 0,0:01:20.27,0:01:22.77,DedzuyaSigns,,0,0,0,,{\c&H131212&\blur1\fscx75\fscy75\pos(1225,738)\alpha&HF0&\t(0,900,0.5,\alpha&H00&)\t(1900,0,1.5,\alpha&HF0&)\fnOpen Sans SemiBold\b0}Încă folosește psihologia inversă
-Dialogue: 0,0:01:47.00,0:01:50.01,DedzuyaSigns,,0,0,0,,{\pos(935,70)\c&HEBEDEA&\blur1\bord4\3c&HEBEDEA&\fnOpen Sans SemiBold\b0\fscx140\fscy140}Continuă să folosească psihologia inversă și astăzi
-Dialogue: 1,0:01:47.00,0:01:50.01,DedzuyaSigns,,0,0,0,,{\pos(935,70)\c&H000000&\blur1\fnOpen Sans SemiBold\b0\fscx140\fscy140}Continuă să folosească psihologia inversă și astăzi
+Dialogue: 0,0:00:18.16,0:00:20.67,DedzuyaSigns,,0,0,0,,{=17}{\pos(918.7,111.85)\org(918.72,111.85)\fscx79.92\fscy80.02\frz-19.576\fry0.095\frx0.079\fax0.001\fnNoto Serif\b1\c&H392928&\blur1.1}S{\c&H382828&}fa{\c&H372828&}tu{\c&H362828&}l n{\c&H352828&}r. {\c&H342828&}2 {\c&H332829&}în {\c&H322829&}d{\c&H312829&}rag{\c&H302829&}os{\c&H2F2829&}te{\c&H2F282A&}:
+Dialogue: 0,0:00:18.16,0:00:20.67,DedzuyaSigns,,0,0,0,,{=16}{\pos(624.71,397.15)\org(624.72,397.15)\fscx79.98\fscy80.07\frz-19.573\fry0.095\frx0.079\fax0\fnNoto Serif\b1\c&H342728&\blur1.1}Î{\c&H332627&}nc{\c&H322627&}ear{\c&H312627&}că {\c&H302526&}să {\c&H2F2526&}fo{\c&H2E2526&}lo{\c&H2D2425&}seș{\c&H2C2425&}ti {\c&H2B2425&}ps{\c&H2A2324&}iho{\c&H292324&}lo{\c&H282324&}gia {\c&H272223&}i{\c&H262223&}nve{\c&H252223&}rsă
+Dialogue: 0,0:00:34.01,0:00:35.27,DedzuyaSigns,,0,0,0,,{\an4\pos(160,75)\fscx160\fscy160\fnOpen Sans SemiBold\bord3\c&HE4EBE3&\3c&HE4EBE3&\blur0.8}Folosește psihologia inversă
+Dialogue: 1,0:00:34.01,0:00:35.27,DedzuyaSigns,,0,0,0,,{\an4\pos(160,75)\fscx160\fscy160\fnOpen Sans SemiBold\c&H090808&\blur1}Folosește psihologia inversă
+Dialogue: 0,0:01:03.13,0:01:04.88,DedzuyaSigns,,0,0,0,,{=21}{\an2\move(1470,518,1457.47,452.34,16,1726)\fscx120\fscy120\frz2.823\fnStacys Hand\fsp3\c&H887E75&\blur0.9}Privire \Ngoală...
+Dialogue: 0,0:01:12.76,0:01:14.76,DedzuyaSigns,,0,0,0,,{\pos(320,140)\fscx330\fscy280\fnMerriweather Sans SemiBold\c&H241918&\blur1.5}Ochi de
+Dialogue: 0,0:01:12.76,0:01:14.76,DedzuyaSigns,,0,0,0,,{\pos(1620,140)\fscx210\fscy280\fnMerriweather Sans SemiBold\c&H261A18&\blur1.5}pește mort
+Dialogue: 0,0:01:20.27,0:01:22.77,DedzuyaSigns,,0,0,0,,{\pos(1225,738)\fscx75\fscy75\fnOpen Sans SemiBold\c&H131212&\alpha&HF0&\blur1\t(0,900,0.5,\alpha&H00&)\t(1900,0,1.5,\alpha&HF0&)}Încă folosește psihologia inversă
+Dialogue: 0,0:01:47.00,0:01:50.01,DedzuyaSigns,,0,0,0,,{\pos(935,70)\fscx140\fscy140\fnOpen Sans SemiBold\bord4\c&HEBEDEA&\3c&HEBEDEA&\blur1}Continuă să folosească psihologia inversă și astăzi
+Dialogue: 1,0:01:47.00,0:01:50.01,DedzuyaSigns,,0,0,0,,{\pos(935,70)\fscx140\fscy140\fnOpen Sans SemiBold\c&H000000&\blur1}Continuă să folosească psihologia inversă și astăzi
 Dialogue: 0,0:02:14.49,0:02:14.53,DedzuyaSigns,,0,0,0,,{=20}{\an2\pos(3999.43,379.78)\fscx315\fscy315\fnSora ExtraBold\alpha&H50&\blur14\q2}„Operațiunea: Psihologia inversă” a mers de minune
 Dialogue: 0,0:02:14.53,0:02:14.57,DedzuyaSigns,,0,0,0,,{=20}{\an2\pos(3942.97,379.79)\fscx315\fscy315\fnSora ExtraBold\alpha&H50&\blur14\q2}„Operațiunea: Psihologia inversă” a mers de minune
 Dialogue: 0,0:02:14.57,0:02:14.61,DedzuyaSigns,,0,0,0,,{=20}{\an2\pos(3886.49,379.79)\fscx315\fscy315\fnSora ExtraBold\alpha&H50&\blur14\q2}„Operațiunea: Psihologia inversă” a mers de minune
@@ -438,10 +437,3 @@ Dialogue: 2,0:02:18.79,0:02:18.83,DedzuyaSigns,,0,0,0,,{=18}{\an2\pos(-1852.57,3
 Dialogue: 2,0:02:18.83,0:02:18.87,DedzuyaSigns,,0,0,0,,{=18}{\an2\pos(-1909.45,379.86)\fscx315\fscy315\fnSora ExtraBold\blur1.4\q2}„Operațiunea: Psihologia inversă” a mers de minune
 Dialogue: 2,0:02:18.87,0:02:18.91,DedzuyaSigns,,0,0,0,,{=18}{\an2\pos(-1966.34,379.86)\fscx315\fscy315\fnSora ExtraBold\blur1.4\q2}„Operațiunea: Psihologia inversă” a mers de minune
 Dialogue: 2,0:02:18.91,0:02:18.95,DedzuyaSigns,,0,0,0,,{=18}{\an2\pos(-2023.22,379.85)\fscx315\fscy315\fnSora ExtraBold\blur1.4\q2}„Operațiunea: Psihologia inversă” a mers de minune
-
-[Aegisub Extradata]
-Data: 16,_aegi_perspective_ambient_plane,e294.18;-146.01#7C1231.20;188.64#7C1078.73;621.78#7C138.62;287.73
-Data: 17,_aegi_perspective_ambient_plane,e294.08;-145.75#7C1231.56;187.75#7C1077.43;625.02#7C136.82;292.14
-Data: 18,a-mo,e{"uuid"#3A"6727d807-9c1e-4dba-9c75-c516f7a0c788"#2C"originalText"#3A"{\\fnSora ExtraBold\\q2\\an2\\b0\\fscx220\\fscy220\\pos(1020#2C380)\\blur1.1}„Operațiunea#3A Psihologia inversă” a mers de minune"}
-Data: 19,a-mo,e{"uuid"#3A"d7ca0df8-04d9-452f-b263-b2e16b1bde76"#2C"originalText"#3A"{\\fnSora ExtraBold\\q2\\an2\\b0\\fscx220\\fscy220\\pos(1020#2C380)\\blur0.7\\bord4.5\\c&H000000&\\3c&H000000&\\alpha&H80&}„Operațiunea#3A Psihologia inversă” a mers de minune"}
-Data: 20,a-mo,e{"uuid"#3A"8b68b86a-9a0c-4b65-8a54-3301b85f69f0"#2C"originalText"#3A"{\\fnSora ExtraBold\\q2\\an2\\b0\\fscx220\\fscy220\\pos(1020#2C380)\\blur12\\c&HFFFFFF&\\alpha&H50&}„Operațiunea#3A Psihologia inversă” a mers de minune"}

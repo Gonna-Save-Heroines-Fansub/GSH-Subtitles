@@ -12,22 +12,24 @@ LayoutResY: 1080
 YCbCr Matrix: TV.709
 
 [Aegisub Project Garbage]
+Last Style Storage: Default
 Audio File: ../../../../Anime/[H-Enc] Marika-chan no Koukando wa Bukkowareteiru (BDRip 1080p HEVC FLAC)/Marika-chan no Koukando wa Bukkowareteiru - 08.mkv
 Video File: ../../../../Anime/[H-Enc] Marika-chan no Koukando wa Bukkowareteiru (BDRip 1080p HEVC FLAC)/Marika-chan no Koukando wa Bukkowareteiru - 08.mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.500000
+Video Zoom Percent: 0.375000
+Scroll Position: 76
+Active Line: 82
 Video Position: 247
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Dialogue,Gandhi Sans,72,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,60,60,60,0
-Style: Signs,Gandhi Sans,72,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,20,0
-Style: Credits,Calibri,30,&H00FFFFFF,&H000000FF,&H00101418,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,200,0,60,0
+Style: Dialogue,Gandhi Sans,72,&H00FFFFFF,&H000000FF,&H0019002A,&HB4000000,-1,0,0,0,100,100,0,0,1,3.6,1.6,2,150,150,60,0
+Style: DedzuyaSigns,Arial,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,20,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 99,0:00:10.28,0:00:12.95,Dialogue,KANATA,0,0,0,,Acum termometrele \Nlor sunt {\i1}toate{\i0} stricate?!
+Dialogue: 99,0:00:10.28,0:00:12.95,Dialogue,KANATA,0,0,0,,Acum termometrele \Nlor sunt {\i1}toate{\i0} defecte?!
 Dialogue: 99,0:00:12.95,0:00:14.87,Dialogue,KANATA,0,0,0,,Uite! O stea căzătoare!
 Dialogue: 99,0:00:14.87,0:00:18.96,Dialogue,KANATA,0,0,0,,{\i1}Îmi doresc să pot vedea afecțiunea celorlalte \Npersoane, exact ca într-un joc cu întâlniri!
 Dialogue: 99,0:00:18.96,0:00:22.92,Dialogue,KANATA,0,0,0,,Trebuia să specific că vreau \Nsă-l văd doar pe cel al lui Marika!
@@ -106,85 +108,11 @@ Dialogue: 99,0:04:26.83,0:04:28.79,Dialogue,MARIKA,0,0,0,,Uite, încă o stea c�
 Dialogue: 99,0:04:31.71,0:04:33.79,Dialogue,KANATA,0,0,0,,Stai. Marika, chestia aia...
 Dialogue: 99,0:04:33.79,0:04:35.67,Dialogue,MARIKA,0,0,0,,Ai văzut ceva, Kanata?
 Dialogue: 99,0:04:38.05,0:04:39.26,Dialogue,KANATA,0,0,0,,{\i1}De ce naiba se termină astfel?!
-Dialogue: 0,0:00:01.56,0:00:03.98,Signs,,0,0,0,,{\fnComfortaa\b1\c&H002C52&\bord0.4\3c&H002C52&\shad0\fs55\t(0,450,\fs50)\fsp3\move(950,980,950,964,0,450)}Marika's Love Meter Malfunction
-Dialogue: 0,0:00:04.11,0:00:09.91,Signs,,0,0,0,,{\fad(935,970)\c&HFFFFFF&\an1\fnCalibri\b1\fs75\pos(70,979)\bord3.4\3c&H101418&\shad0\fsp0.3}#{\c&H7BCFE7&}08\h {\c&HFFFFFF&}"{\c&HFF41D6&}{好感度はぶっ壊れている}The Love Meters Malfunctioned{\c&HFFFFFF&}"
-Dialogue: 99,0:00:10.28,0:00:12.95,Dialogue,KANATA,0,0,0,,All their love meters are broken?!
-Dialogue: 99,0:00:12.95,0:00:14.87,Dialogue,KANATA,0,0,0,,{\i1}Ah, look! A shooting star!
-Dialogue: 99,0:00:14.87,0:00:18.96,Dialogue,KANATA,0,0,0,,{\i1}I wish I could tell other people's\Naffection, just like in a dating sim!
-Dialogue: 99,0:00:18.96,0:00:22.92,Dialogue,KANATA,0,0,0,,I should have specified that\NI only needed to see Marika's!
-Dialogue: 99,0:00:25.38,0:00:26.84,Dialogue,TOYOTOMI,0,0,0,,Fire!
-Dialogue: 99,0:00:27.17,0:00:28.59,Dialogue,MIKASA,0,0,0,,Beam!
-Dialogue: 99,0:00:28.97,0:00:30.26,Dialogue,NIINO,0,0,0,,Trumpet!
-Dialogue: 99,0:00:30.59,0:00:32.26,Dialogue,MARIKA,0,0,0,,Womanizer!
-Dialogue: 99,0:00:32.93,0:00:34.72,Dialogue,KANATA,0,0,0,,{\i1}What should I do?
-Dialogue: 99,0:00:37.39,0:00:40.35,Dialogue,KANATA,0,0,0,,Hey! Lunchtime is over!
-Dialogue: 99,0:00:45.32,0:00:47.90,Dialogue,KANATA,0,0,0,,{\i1}Oh, I didn't think\Nthey'd actually leave…
-Dialogue: 99,0:00:49.11,0:00:50.86,Dialogue,SUMO,0,0,0,,Final round.
-Dialogue: 99,0:00:51.41,0:00:52.53,Dialogue,KANATA,0,0,0,,Fight!
-Dialogue: 99,0:00:52.95,0:00:54.78,Dialogue,MARIKA / TOYOTOMI / MIKASA / NIINO,0,0,0,,Like hell we'd back down now!
-Dialogue: 99,0:01:02.63,0:01:05.17,Dialogue,TOYOTOMI,0,0,0,,Hey, Kanata!\NWhat did just happen?!
-Dialogue: 99,0:01:05.17,0:01:07.26,Dialogue,MIKASA,0,0,0,,What was with that bang\Nall of a sudden?
-Dialogue: 99,0:01:07.26,0:01:09.17,Dialogue,NIINO,0,0,0,,Are you okay, Kanata?
-Dialogue: 99,0:01:09.17,0:01:10.59,Dialogue,MARIKA,0,0,0,,Kanata!
-Dialogue: 99,0:01:10.93,0:01:13.26,Dialogue,KANATA,0,0,0,,{\i1}Since they can't see\Nthe love meters,
-Dialogue: 99,0:01:13.26,0:01:16.93,Dialogue,KANATA,0,0,0,,{\i1}they have no idea\Nwhat just happened, right?
-Dialogue: 99,0:01:16.93,0:01:19.02,Dialogue,KANATA,0,0,0,,I don't even know either.
-Dialogue: 99,0:01:19.02,0:01:22.02,Dialogue,MARIKA,0,0,0,,Kanata, no!\NPlease, don't die!
-Dialogue: 99,0:01:24.36,0:01:25.48,Dialogue,KANATA,0,0,0,,Marika?
-Dialogue: 99,0:01:25.90,0:01:26.94,Dialogue,MARIKA,0,0,0,,Kanata!
-Dialogue: 99,0:01:28.19,0:01:29.36,Dialogue,KANATA,0,0,0,,I am…
-Dialogue: 99,0:01:29.36,0:01:31.49,Dialogue,HANNYA,0,0,0,,Womanizer…
-Dialogue: 99,0:01:31.49,0:01:34.78,Dialogue,KANATA,0,0,0,,{\i1}Maybe Marika hates me.
-Dialogue: 99,0:01:35.24,0:01:37.41,Dialogue,KANATA,0,0,0,,{\i1}But that doesn't change…
-Dialogue: 99,0:01:37.41,0:01:40.20,Dialogue,KANATA,0,0,0,,You've always been\Nthe only one for me, Marika!
-Dialogue: 99,0:01:41.46,0:01:42.79,Dialogue,MARIKA,0,0,0,,Kanata!
-Dialogue: 99,0:01:45.21,0:01:48.09,Dialogue,HANNYA,0,0,0,,Womanizer! Womanizer!\NWomanizer! Womanizer…
-Dialogue: 99,0:01:52.76,0:01:54.64,Dialogue,MARIKA,0,0,0,,{\fad(0,1300)}Kanata!
-Dialogue: 99,0:01:57.10,0:01:58.22,Dialogue,KANATA,0,0,0,,Where am I?
-Dialogue: 99,0:01:58.22,0:02:00.60,Dialogue,KANATA,0,0,0,,Is this… a deserted island?
-Dialogue: 99,0:02:01.35,0:02:02.77,Dialogue,MARIKA / TOYOTOMI / MIKASA / NIINO,0,0,0,,Kanata!
-Dialogue: 99,0:02:10.19,0:02:14.82,Dialogue,KANATA,0,0,0,,It's a good thing our school's\Nhaka club had this survival kit.
-Dialogue: 99,0:02:15.32,0:02:17.08,Dialogue,KANATA,0,0,0,,Now, let's all put aside\Nour differences
-Dialogue: 99,0:02:17.08,0:02:19.20,Dialogue,KANATA,0,0,0,,and work together\Nuntil help arrives.
-Dialogue: 99,0:02:23.08,0:02:25.29,Dialogue,NIINO,0,0,0,,What's the matter, Kanata?
-Dialogue: 99,0:02:25.29,0:02:27.29,Dialogue,KANATA,0,0,0,,Nino, cover up your chest!
-Dialogue: 99,0:02:27.29,0:02:30.30,Dialogue,NIINO,0,0,0,,Huh? But I don't mind.
-Dialogue: 99,0:02:30.30,0:02:31.92,Dialogue,KANATA,0,0,0,,That's not the point.
-Dialogue: 99,0:02:31.92,0:02:34.51,Dialogue,MARIKA,0,0,0,,You probably don't need to.
-Dialogue: 99,0:02:34.51,0:02:37.43,Dialogue,NIINO,0,0,0,,Marika,\Nwe're on a deserted island
-Dialogue: 99,0:02:37.43,0:02:39.89,Dialogue,NIINO,0,0,0,,Let yourself be more free!
-Dialogue: 99,0:02:39.89,0:02:42.31,Dialogue,MARIKA,0,0,0,,I'm not letting you outdo me!
-Dialogue: 99,0:02:48.19,0:02:50.40,Dialogue,TOYOTOMI,0,0,0,,What are you doing, Chitose?
-Dialogue: 99,0:02:50.98,0:02:54.36,Dialogue,MIKASA,0,0,0,,I see how we're doing things now!\NI'm not losing, either!
-Dialogue: 99,0:02:54.82,0:02:56.20,Dialogue,TOYOTOMI,0,0,0,,You too, Mikasa?!
-Dialogue: 99,0:02:56.74,0:02:59.66,Dialogue,TOYOTOMI,0,0,0,,Well, I'm not rolling over, either!
-Dialogue: 99,0:02:59.99,0:03:03.12,Dialogue,MARIKA,0,0,0,,You're going to pick me,\Nright, Kanata?
-Dialogue: 99,0:03:04.87,0:03:06.17,Dialogue,TOYOTOMI,0,0,0,,No, it'll be me.
-Dialogue: 99,0:03:06.17,0:03:08.38,Dialogue,MIKASA,0,0,0,,You'll pick me, won't you?
-Dialogue: 99,0:03:08.38,0:03:11.30,Dialogue,NIINO,0,0,0,,I want to be your favorite, Kanata.
-Dialogue: 99,0:03:11.30,0:03:13.09,Dialogue,KANATA,0,0,0,,I-I… um…
-Dialogue: 99,0:03:13.09,0:03:15.68,Dialogue,MARIKA / TOYOTOMI / MIKASA / NIINO,0,0,0,,Kanata's mine!
-Dialogue: 99,0:03:19.64,0:03:21.10,Dialogue,SUMO,0,0,0,,Overtime!
-Dialogue: 99,0:03:24.48,0:03:27.19,Dialogue,TOYOTOMI,0,0,0,,Kanata, I'll take care of you, okay?
-Dialogue: 99,0:03:27.19,0:03:31.57,Dialogue,MIKASA,0,0,0,,I want to nurse you like\Nnursing the wounded hero in shojo manga!{translated from DE subs cuz OV sub means hella different}
-Dialogue: 99,0:03:31.57,0:03:34.90,Dialogue,NIINO,0,0,0,,Kanata, I'll take you\Nto the nurse's office!
-Dialogue: 99,0:03:34.90,0:03:39.28,Dialogue,MARIKA,0,0,0,,You can't have him!\NYou homewreckers can't have my Kanata!
-Dialogue: 99,0:03:39.49,0:03:40.95,Dialogue,MARIKA / TOYOTOMI / MIKASA / NIINO,0,0,0,,Kanata!
-Dialogue: 99,0:03:40.95,0:03:42.24,Dialogue,KANATA,0,0,0,,Owowowowow!
-Dialogue: 99,0:03:42.24,0:03:45.96,Dialogue,KANATA,0,0,0,,Please, y'all,\Nstop fighting over me!
-Dialogue: 99,0:03:49.92,0:03:52.13,Dialogue,KANATA,0,0,0,,P-Please stop!
-Dialogue: 99,0:03:52.13,0:03:53.71,Dialogue,KANATA,0,0,0,,Knock it off!
-Dialogue: 99,0:03:54.30,0:03:57.47,Dialogue,MARIKA,0,0,0,,I was there when Kanata made\Nhis wish on that shooting star,
-Dialogue: 99,0:03:57.47,0:03:59.51,Dialogue,MARIKA,0,0,0,,so I'm the only one who…
-Dialogue: 99,0:03:59.93,0:04:01.97,Dialogue,KANATA,0,0,0,,Marika! What did you just say?
-Dialogue: 99,0:04:01.97,0:04:05.02,Dialogue,HANNYA,0,0,0,,You damn womanizer!
-Dialogue: 99,0:04:07.69,0:04:10.40,Dialogue,KANATA,0,0,0,,{\i1}M-Marika's love meter…
-Dialogue: 99,0:04:10.40,0:04:11.40,Dialogue,SUMO,0,0,0,,Disperse!
-Dialogue: 99,0:04:13.40,0:04:16.11,Dialogue,KANATA,0,0,0,,is brokennnnn!
-Dialogue: 99,0:04:19.61,0:04:22.49,Dialogue,KANATA,0,0,0,,{\i1}Oh, it was all just a dream.
-Dialogue: 99,0:04:23.16,0:04:26.29,Dialogue,KANATA,0,0,0,,{\i1}Of course there's no such thing\Nas a love meter!
-Dialogue: 99,0:04:26.83,0:04:28.79,Dialogue,MARIKA,0,0,0,,Look, another shooting star!
-Dialogue: 99,0:04:31.71,0:04:33.79,Dialogue,KANATA,0,0,0,,Uh, Marika, that…
-Dialogue: 99,0:04:33.79,0:04:35.67,Dialogue,MARIKA,0,0,0,,Did you see something,\NKanata?
-Dialogue: 99,0:04:38.05,0:04:39.80,Dialogue,KANATA,0,0,0,,{\i1}The fuck is this ending?!
-Dialogue: 0,0:00:09.91,0:00:10.28,Signs,,0,0,0,,
+Dialogue: 0,0:00:00.69,0:00:00.73,DedzuyaSigns,,0,0,0,,{\an2\pos(714.93,74.89)\fscx74.96\fscy74.96\fnIQE Ecouson\c&H093B63&\blur1}Termometrul afecțiunii lui Marika este defect
+Dialogue: 0,0:00:00.73,0:00:00.77,DedzuyaSigns,,0,0,0,,{\an2\pos(1016.71,166.77)\fscx55.04\fscy55.04\fnIQE Ecouson\c&H093B63&\blur0.8}Termometrul afecțiunii lui Marika este defect
+Dialogue: 0,0:00:00.77,0:00:01.44,DedzuyaSigns,,0,0,0,,{\an2\pos(1093,190)\fscx50\fscy50\fnIQE Ecouson\c&H093B63&\blur0.7}Termometrul afecțiunii lui Marika este defect
+Dialogue: 0,0:00:01.44,0:00:01.48,DedzuyaSigns,,0,0,0,,{\an2\pos(1093,190)\fscx50\fscy50\fnIQE Ecouson\c&H093B63&\blur0.7\clip(m 632.33 104 l 1128.33 220 1121.67 272.67 598.33 228.67)}Termometrul afecțiunii lui Marika este defect
+Dialogue: 0,0:00:01.48,0:00:01.52,DedzuyaSigns,,0,0,0,,{\an2\pos(1093,190)\fscx50\fscy50\fnIQE Ecouson\c&H093B63&\blur0.7\clip(m 560.09 74.91 l 755.73 106.18 724.45 239.27)}Termometrul afecțiunii lui Marika este defect
+Dialogue: 0,0:00:01.52,0:00:03.98,DedzuyaSigns,,0,0,0,,{\an2\pos(1093,190)\fscx50\fscy50\fnIQE Ecouson\c&H093B63&\blur0.7}Termometrul afecțiunii lui Marika este defect
+Dialogue: 0,0:00:04.11,0:00:09.95,DedzuyaSigns,,0,0,0,,{\an1\pos(205,973)\fscx70\fscy70\fnFira Sans\b1\bord3\c&H000000&\blur0.5\fad(1000,1000)\1a&HFF&\t(955,1000,\1a&H00&)\t(4840,4885,\1a&HFF&)}„Termometrele afecțiunii s-au defectat”
+Dialogue: 1,0:00:04.11,0:00:09.95,DedzuyaSigns,,0,0,0,,{\an1\pos(205,973)\fscx70\fscy70\fnFira Sans\b1\blur0.7\fad(1000,1000)}„{\c&HFF44DB&}Termometrele afecțiunii s-au defectat{\c&HFFFFFF&}”
