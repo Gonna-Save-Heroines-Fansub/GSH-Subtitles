@@ -69,18 +69,18 @@ Dialogue: 99,0:04:16.94,0:04:20.45,Dialogue,DOLAN,0,0,0,,dar, acum, toți copiii
 Dialogue: 99,0:04:20.45,0:04:22.07,Dialogue,FIO,0,0,0,,A fost o poveste foarte interesantă.
 Dialogue: 99,0:04:22.07,0:04:24.99,Dialogue,FIO,0,0,0,,Mi-a dat senzația că ai fost acolo și că ai văzut dragonii cu proprii ochi.
 Dialogue: 99,0:04:25.33,0:04:27.91,Dialogue,DOLAN,0,0,0,,Mă bucur că ți-a plăcut.
-Dialogue: 99,0:04:35.59,0:04:38.55,Dialogue,CHRISTINA,0,0,0,,Satul pare să meargă \Nmai bine ca niciodată.
+Dialogue: 99,0:04:35.59,0:04:38.55,Dialogue,CRISTINA,0,0,0,,Satul pare să meargă \Nmai bine ca niciodată.
 Dialogue: 99,0:04:38.88,0:04:43.05,Dialogue,DOLAN,0,0,0,,Totul se datorează faptului că locuitorii Pădurii Ente au început să ne viziteze.
 Dialogue: 99,0:04:43.51,0:04:48.10,Dialogue,FIO,0,0,0,,Vă suntem foarte recunoscători că ne-ați oferit șansa de a socializa și a face negoț.
 Dialogue: 99,0:04:48.10,0:04:52.56,Dialogue,DIADORA,0,0,0,,Și sunteți eroii care i-ați eliminat pe cei Patru Cavaleri Demonici.
 Dialogue: 99,0:04:52.86,0:04:55.90,Dialogue,DIADORA,0,0,0,,Așa că nu-i pot învinui pe locuitorii pădurii că vor să vină să vă vadă.
 Dialogue: 99,0:05:00.61,0:05:02.62,Dialogue,ELF1,0,0,0,,Am putea da mâna?
 Dialogue: 99,0:05:02.62,0:05:04.70,Dialogue,DOLAN,0,0,0,,Ei bine, sigur.
-Dialogue: 99,0:05:04.70,0:05:06.74,Dialogue,ELF2,0,0,0,,Tu ești Christina, nu-i așa?
-Dialogue: 99,0:05:07.62,0:05:11.37,Dialogue,DIADORA,0,0,0,,Scuze, Christina e puțin \Nocupată cu noi acum.
+Dialogue: 99,0:05:04.70,0:05:06.74,Dialogue,ELF2,0,0,0,,Tu ești Cristina, nu-i așa?
+Dialogue: 99,0:05:07.62,0:05:11.37,Dialogue,DIADORA,0,0,0,,Scuze, Cristina e puțin \Nocupată cu noi acum.
 Dialogue: 99,0:05:16.63,0:05:20.09,Dialogue,DIADORA,0,0,0,,Ai fost personificarea eleganței în luptă,
 Dialogue: 99,0:05:20.09,0:05:22.30,Dialogue,DIADORA,0,0,0,,dar uită-te la tine acum. \NEști așa drăguță.
-Dialogue: 99,0:05:22.64,0:05:25.60,Dialogue,CHRISTINA,0,0,0,,Faci cumva mișto \Nde mine, Diadora?
+Dialogue: 99,0:05:22.64,0:05:25.60,Dialogue,CRISTINA,0,0,0,,Faci cumva mișto \Nde mine, Diadora?
 Dialogue: 99,0:05:25.85,0:05:29.48,Dialogue,CELINA,0,0,0,,Gata. O poți lăsa în \Npace acum pe Chris.
 Dialogue: 99,0:05:29.48,0:05:31.10,Dialogue,DIADORA,0,0,0,,Da?
 Dialogue: 99,0:05:33.94,0:05:36.77,Dialogue,DIADORA,0,0,0,,Știu că ești o lamie puternică,
@@ -181,9 +181,9 @@ Dialogue: 99,0:11:50.98,0:11:55.11,Dialogue,ARSENA,0,0,0,,Știm deja că nu vorb
 Dialogue: 99,0:11:55.36,0:11:56.90,Dialogue,DOLAN,0,0,0,,Ba da.
 Dialogue: 99,0:11:59.49,0:12:01.87,Dialogue,ARSENA,0,0,0,,Ești special, la urma urmei.
 Dialogue: 99,0:12:01.87,0:12:03.87,Dialogue,ARSENA,0,0,0,,Vei fi bine pe cont propriu.
-Dialogue: 99,0:12:15.76,0:12:19.76,Dialogue,CHRISTINA,0,0,0,,Continui să te ții tare chiar și după ce toată lumea a plecat, nu?
+Dialogue: 99,0:12:15.76,0:12:19.76,Dialogue,CRISTINA,0,0,0,,Continui să te ții tare chiar și după ce toată lumea a plecat, nu?
 Dialogue: 99,0:12:19.76,0:12:20.93,Dialogue,DOLAN,0,0,0,,Chris?
-Dialogue: 99,0:12:20.93,0:12:24.77,Dialogue,CHRISTINA,0,0,0,,Ești singurul care nu \Npoate să renunțe. Patetic.
+Dialogue: 99,0:12:20.93,0:12:24.77,Dialogue,CRISTINA,0,0,0,,Ești singurul care nu \Npoate să renunțe. Patetic.
 Dialogue: 99,0:12:25.18,0:12:27.73,Dialogue,DOLAN,0,0,0,,De ce vorbești astfel cu mine?
 Dialogue: 99,0:12:48.58,0:12:49.87,Dialogue,CELINA,0,0,0,,Dolan!
 Dialogue: 99,0:12:50.42,0:12:52.38,Dialogue,CELINA,0,0,0,,Pari obosit.
@@ -206,17 +206,17 @@ Dialogue: 99,0:13:54.10,0:13:55.06,Dialogue,CELINA,0,0,0,,Acolo este...
 Dialogue: 99,0:13:55.06,0:13:56.94,Dialogue,CELINA,0,0,0,,casa ta?!
 Dialogue: 99,0:14:06.20,0:14:07.33,Dialogue,CELINA,0,0,0,,Chris!
 Dialogue: 99,0:14:07.33,0:14:08.91,Dialogue,CELINA,0,0,0,,Ai grijă!
-Dialogue: 99,0:14:10.08,0:14:14.71,Dialogue,CHRISTINA,0,0,0,,Voi fi bine. Doar privesc cum arde.
+Dialogue: 99,0:14:10.08,0:14:14.71,Dialogue,CRISTINA,0,0,0,,Voi fi bine. Doar privesc cum arde.
 Dialogue: 99,0:14:15.13,0:14:18.80,Dialogue,DOLAN,0,0,0,,Stai puțin... \NTu mi-ai dat foc la casă?
-Dialogue: 99,0:14:19.17,0:14:22.97,Dialogue,CHRISTINA,0,0,0,,Da, așa e. Și toți ceilalți m-au ajutat.
-Dialogue: 99,0:14:25.80,0:14:28.76,Dialogue,CHRISTINA,0,0,0,,Ești atașat de acest loc \Ndoar pentru că ai o casă.
-Dialogue: 99,0:14:28.76,0:14:30.85,Dialogue,CHRISTINA,0,0,0,,Așa că am făcut-o să dispară.
+Dialogue: 99,0:14:19.17,0:14:22.97,Dialogue,CRISTINA,0,0,0,,Da, așa e. Și toți ceilalți m-au ajutat.
+Dialogue: 99,0:14:25.80,0:14:28.76,Dialogue,CRISTINA,0,0,0,,Ești atașat de acest loc \Ndoar pentru că ai o casă.
+Dialogue: 99,0:14:28.76,0:14:30.85,Dialogue,CRISTINA,0,0,0,,Așa că am făcut-o să dispară.
 Dialogue: 99,0:14:31.10,0:14:35.23,Dialogue,DOLAN,0,0,0,,Nu voi părăsi acest sat! \NNici măcar dacă nu mai am o casă.
-Dialogue: 99,0:14:35.94,0:14:38.36,Dialogue,CHRISTINA,0,0,0,,Oh, așa este.
-Dialogue: 99,0:14:42.99,0:14:46.78,Dialogue,CHRISTINA,0,0,0,,Și aceste câmpuri sunt \Nimportante pentru tine, nu?
+Dialogue: 99,0:14:35.94,0:14:38.36,Dialogue,CRISTINA,0,0,0,,Oh, așa este.
+Dialogue: 99,0:14:42.99,0:14:46.78,Dialogue,CRISTINA,0,0,0,,Și aceste câmpuri sunt \Nimportante pentru tine, nu?
 Dialogue: 99,0:14:49.54,0:14:50.62,Dialogue,DOLAN,0,0,0,,Oprește-te!
 Dialogue: 99,0:14:50.62,0:14:52.12,Dialogue,DOLAN,0,0,0,,Ce te-a apucat?!
-Dialogue: 99,0:14:52.83,0:14:56.88,Dialogue,CHRISTINA,0,0,0,,Nu va mai fi nevoie de aceste câmpuri după ce vei părăsi satul.
+Dialogue: 99,0:14:52.83,0:14:56.88,Dialogue,CRISTINA,0,0,0,,Nu va mai fi nevoie de aceste câmpuri după ce vei părăsi satul.
 Dialogue: 99,0:14:57.50,0:14:58.79,Dialogue,DOLAN,0,0,0,,Chris...
 Dialogue: 99,0:14:59.46,0:15:01.34,Dialogue,DOLAN,0,0,0,,Celina, ajută-mă \Ns-o fac să înțeleagă!
 Dialogue: 99,0:15:01.34,0:15:03.26,Dialogue,CELINA,0,0,0,,Îmi pare rău, Dolan.
@@ -228,13 +228,13 @@ Dialogue: 99,0:15:13.39,0:15:18.65,Dialogue,DOLAN,0,0,0,,De ce? Ne-am străduit 
 Dialogue: 99,0:15:21.40,0:15:25.20,Dialogue,DOLAN,0,0,0,,Și împreună ne putem ocupa de orice monstru care și-ar face apariția!
 Dialogue: 99,0:15:25.20,0:15:26.66,Dialogue,CELINA,0,0,0,,Da, dar...
 Dialogue: 99,0:15:26.99,0:15:28.78,Dialogue,DOLAN,0,0,0,,Te rog, rămâi aici cu mine!
-Dialogue: 99,0:15:28.78,0:15:30.83,Dialogue,CHRISTINA,0,0,0,,Destul cu văicărelile tale jalnice.
-Dialogue: 99,0:15:31.29,0:15:36.00,Dialogue,CHRISTINA,0,0,0,,Bagă asta bine la cap. \NNimeni nu vrea să locuiască cu tine.
-Dialogue: 99,0:15:39.13,0:15:43.09,Dialogue,CHRISTINA,0,0,0,,Micuța ta joacă de-a omul \Na fost mult prea evidentă.
-Dialogue: 99,0:15:43.09,0:15:46.09,Dialogue,CHRISTINA,0,0,0,,Toată lumea știe ce ești.
+Dialogue: 99,0:15:28.78,0:15:30.83,Dialogue,CRISTINA,0,0,0,,Destul cu văicărelile tale jalnice.
+Dialogue: 99,0:15:31.29,0:15:36.00,Dialogue,CRISTINA,0,0,0,,Bagă asta bine la cap. \NNimeni nu vrea să locuiască cu tine.
+Dialogue: 99,0:15:39.13,0:15:43.09,Dialogue,CRISTINA,0,0,0,,Micuța ta joacă de-a omul \Na fost mult prea evidentă.
+Dialogue: 99,0:15:43.09,0:15:46.09,Dialogue,CRISTINA,0,0,0,,Toată lumea știe ce ești.
 Dialogue: 99,0:15:46.76,0:15:48.30,Dialogue,DOLAN,0,0,0,,Nu...
-Dialogue: 99,0:15:48.30,0:15:51.22,Dialogue,CHRISTINA,0,0,0,,Cred că ești conștient \Nde efectele negative
-Dialogue: 99,0:15:51.22,0:15:54.60,Dialogue,CHRISTINA,0,0,0,,abătute asupra oamenilor \Ncare au luat contact cu tine.
+Dialogue: 99,0:15:48.30,0:15:51.22,Dialogue,CRISTINA,0,0,0,,Cred că ești conștient \Nde efectele negative
+Dialogue: 99,0:15:51.22,0:15:54.60,Dialogue,CRISTINA,0,0,0,,abătute asupra oamenilor \Ncare au luat contact cu tine.
 Dialogue: 99,0:15:58.02,0:15:59.98,Dialogue,DOLAN,0,0,0,,{\i1}De ce?
 Dialogue: 99,0:16:00.40,0:16:02.11,Dialogue,DOLAN,0,0,0,,{\i1}Unde am greșit?
 Dialogue: 99,0:16:13.70,0:16:19.50,Dialogue,DOLAN,0,0,0,,{\i1}Timp de 16 ani, am crezut că am făcut tot ce am putut ca să ajut acest sat.

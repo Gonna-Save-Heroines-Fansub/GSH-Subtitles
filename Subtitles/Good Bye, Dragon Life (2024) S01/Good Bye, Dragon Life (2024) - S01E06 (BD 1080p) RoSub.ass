@@ -58,18 +58,18 @@ Dialogue: 99,0:03:01.79,0:03:03.91,Dialogue,DOLAN,0,0,0,,Te referi cumva la trup
 Dialogue: 99,0:03:06.00,0:03:09.75,Dialogue,DOLAN,0,0,0,,Înțeleg. Deci au apărut \Nși în satul vostru, nu?
 Dialogue: 99,0:03:10.63,0:03:14.26,Dialogue,GIO,0,0,0,,„Apărut” e puțin spus.
 Dialogue: 99,0:03:14.63,0:03:19.22,Dialogue,GIO,0,0,0,,În prezent, ducem un război \Ncontra armatei demonice.
-Dialogue: 99,0:03:20.43,0:03:24.18,Dialogue,CHRISTINA,0,0,0,,Așteaptă! Cum vă descurcați, mai exact?
-Dialogue: 99,0:03:24.39,0:03:26.35,Dialogue,CHRISTINA,0,0,0,,Aveți destui oameni?
-Dialogue: 99,0:03:26.69,0:03:29.56,Dialogue,CHRISTINA,0,0,0,,Ați raportat regatului \Naceastă situație gravă?
-Dialogue: 99,0:03:29.94,0:03:32.53,Dialogue,CHRISTINA,0,0,0,,Ești sigur că satul \Nvostru e în siguranță?!
-Dialogue: 99,0:03:33.82,0:03:35.61,Dialogue,CELINA,0,0,0,,Christina!
+Dialogue: 99,0:03:20.43,0:03:24.18,Dialogue,CRISTINA,0,0,0,,Așteaptă! Cum vă descurcați, mai exact?
+Dialogue: 99,0:03:24.39,0:03:26.35,Dialogue,CRISTINA,0,0,0,,Aveți destui oameni?
+Dialogue: 99,0:03:26.69,0:03:29.56,Dialogue,CRISTINA,0,0,0,,Ați raportat regatului \Naceastă situație gravă?
+Dialogue: 99,0:03:29.94,0:03:32.53,Dialogue,CRISTINA,0,0,0,,Ești sigur că satul \Nvostru e în siguranță?!
+Dialogue: 99,0:03:33.82,0:03:35.61,Dialogue,CELINA,0,0,0,,Cristina!
 Dialogue: 99,0:03:35.61,0:03:37.24,Dialogue,CELINA,0,0,0,,Liniștește-te!
 Dialogue: 99,0:03:37.24,0:03:40.16,Dialogue,CELINA,0,0,0,,Privește, elfii nu par să fie \Nprea încântați de acțiunile tale.
-Dialogue: 99,0:03:40.16,0:03:42.58,Dialogue,CHRISTINA,0,0,0,,Chiar și una din acele \Ncreaturi ciudate e periculoasă,
-Dialogue: 99,0:03:42.58,0:03:45.54,Dialogue,CHRISTINA,0,0,0,,dar noi vorbim aici de \No întreagă armată, nu?
-Dialogue: 99,0:03:46.46,0:03:51.34,Dialogue,CHRISTINA,0,0,0,,Satul vostru nu se află într-un pericol extrem de mare în acest moment?
-Dialogue: 99,0:03:51.34,0:03:54.84,Dialogue,CHRISTINA,0,0,0,,Dacă vă putem ajuta, \Ndoar spune-ne!
-Dialogue: 99,0:04:05.14,0:04:07.98,Dialogue,CHRISTINA,0,0,0,,Îmi cer scuze. \NM-am pierdut cu firea.
+Dialogue: 99,0:03:40.16,0:03:42.58,Dialogue,CRISTINA,0,0,0,,Chiar și una din acele \Ncreaturi ciudate e periculoasă,
+Dialogue: 99,0:03:42.58,0:03:45.54,Dialogue,CRISTINA,0,0,0,,dar noi vorbim aici de \No întreagă armată, nu?
+Dialogue: 99,0:03:46.46,0:03:51.34,Dialogue,CRISTINA,0,0,0,,Satul vostru nu se află într-un pericol extrem de mare în acest moment?
+Dialogue: 99,0:03:51.34,0:03:54.84,Dialogue,CRISTINA,0,0,0,,Dacă vă putem ajuta, \Ndoar spune-ne!
+Dialogue: 99,0:04:05.14,0:04:07.98,Dialogue,CRISTINA,0,0,0,,Îmi cer scuze. \NM-am pierdut cu firea.
 Dialogue: 99,0:04:09.31,0:04:11.11,Dialogue,CELINA,0,0,0,,Nu e ceva rău.
 Dialogue: 99,0:04:11.11,0:04:14.86,Dialogue,CELINA,0,0,0,,Îți faci griji pentru elfi, nu-i așa?
 Dialogue: 99,0:04:15.49,0:04:19.24,Dialogue,FIO,0,0,0,,Acei oameni par foarte drăguți, Merl.
@@ -168,17 +168,17 @@ Dialogue: 99,0:12:20.43,0:12:24.14,Dialogue,DOLAN,0,0,0,,Oferiți-mi o infinitat
 Dialogue: 99,0:12:24.81,0:12:26.10,Dialogue,DOLAN,0,0,0,,Ploaie de Energie!
 Dialogue: 99,0:12:49.62,0:12:51.08,Dialogue,GIO,0,0,0,,Intrați repede!
 Dialogue: 99,0:12:55.55,0:12:58.55,Dialogue,DOLAN,0,0,0,,Ar trebui să le câștigăm niște timp.
-Dialogue: 99,0:12:58.55,0:13:00.30,Dialogue,CHRISTINA,0,0,0,,Și eu mă gândeam la același lucru.
+Dialogue: 99,0:12:58.55,0:13:00.30,Dialogue,CRISTINA,0,0,0,,Și eu mă gândeam la același lucru.
 Dialogue: 99,0:13:00.30,0:13:01.55,Dialogue,CELINA,0,0,0,,Și eu!
-Dialogue: 99,0:13:01.80,0:13:06.56,Dialogue,DOLAN,0,0,0,,Christina, Celina, haideți să folosim astea ca să ne facem vrăjile mai puternice.
-Dialogue: 99,0:13:06.77,0:13:10.56,Dialogue,CHRISTINA,0,0,0,,Cristale magice? \NȘi unele chiar foarte pure.
+Dialogue: 99,0:13:01.80,0:13:06.56,Dialogue,DOLAN,0,0,0,,Cristina, Celina, haideți să folosim astea ca să ne facem vrăjile mai puternice.
+Dialogue: 99,0:13:06.77,0:13:10.56,Dialogue,CRISTINA,0,0,0,,Cristale magice? \NȘi unele chiar foarte pure.
 Dialogue: 99,0:13:10.56,0:13:13.06,Dialogue,CELINA,0,0,0,,Sunt cele pe care le-am găsit în mlaștină?
 Dialogue: 99,0:13:14.90,0:13:16.23,Dialogue,DOLAN,0,0,0,,Exact.
 Dialogue: 99,0:13:16.78,0:13:18.32,Dialogue,DOLAN,0,0,0,,{\t(1310,0,1,\3c&HFFFFFF&\4c&HFFFFFF&)}Folosiți-le la nevoie.
-Dialogue: 99,0:13:19.45,0:13:22.53,Dialogue,CHRISTINA,0,0,0,,Legi ale vântului, ascultați-mă.
-Dialogue: 99,0:13:22.53,0:13:27.12,Dialogue,CHRISTINA,0,0,0,,Permiteți-mi să vă unesc și \Nsă vă transform în sabia mea!
-Dialogue: 99,0:13:27.12,0:13:28.45,Dialogue,CHRISTINA,0,0,0,,Dezlănțuie-te!
-Dialogue: 99,0:13:28.45,0:13:29.96,Dialogue,CHRISTINA,0,0,0,,Tornadă!
+Dialogue: 99,0:13:19.45,0:13:22.53,Dialogue,CRISTINA,0,0,0,,Legi ale vântului, ascultați-mă.
+Dialogue: 99,0:13:22.53,0:13:27.12,Dialogue,CRISTINA,0,0,0,,Permiteți-mi să vă unesc și \Nsă vă transform în sabia mea!
+Dialogue: 99,0:13:27.12,0:13:28.45,Dialogue,CRISTINA,0,0,0,,Dezlănțuie-te!
+Dialogue: 99,0:13:28.45,0:13:29.96,Dialogue,CRISTINA,0,0,0,,Tornadă!
 Dialogue: 99,0:13:37.00,0:13:41.05,Dialogue,CELINA,0,0,0,,Spirite ale pământului, \Ninamicii mei sunt și inamicii voștri.
 Dialogue: 99,0:13:41.05,0:13:44.01,Dialogue,CELINA,0,0,0,,Ascuțiți-vă și deveniți lancea mea!
 Dialogue: 99,0:13:49.77,0:13:52.23,Dialogue,DOLAN,0,0,0,,Nu le pot lăsa să mi-o ia înainte.
@@ -210,7 +210,7 @@ Dialogue: 99,0:15:47.38,0:15:49.60,Dialogue,RAFLASIA,0,0,0,,Mă bucur să te cun
 Dialogue: 99,0:15:49.60,0:15:54.18,Dialogue,RAFLASIA,0,0,0,,Eu sunt una din cei Patru \NCavaleri Demonici, Raflasia.
 Dialogue: 99,0:15:54.47,0:15:57.56,Dialogue,RAFLASIA,0,0,0,,Haide să ne jucăm, domniță.
 Dialogue: 99,0:16:03.28,0:16:04.61,Dialogue,DOLAN,0,0,0,,Oh...
-Dialogue: 99,0:16:04.61,0:16:05.86,Dialogue,CHRISTINA,0,0,0,,Uimitor.
+Dialogue: 99,0:16:04.61,0:16:05.86,Dialogue,CRISTINA,0,0,0,,Uimitor.
 Dialogue: 99,0:16:09.07,0:16:11.16,Dialogue,GIO,0,0,0,,Acesta e satul nostru.
 Dialogue: 99,0:16:11.16,0:16:13.70,Dialogue,GIO,0,0,0,,Dar nu avem timp de vizitat acum.
 Dialogue: 99,0:16:14.24,0:16:15.04,Dialogue,DOLAN,0,0,0,,Da.

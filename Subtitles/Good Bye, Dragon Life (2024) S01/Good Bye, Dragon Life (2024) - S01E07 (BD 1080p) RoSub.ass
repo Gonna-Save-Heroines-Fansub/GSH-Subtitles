@@ -52,7 +52,7 @@ Dialogue: 99,0:01:27.98,0:01:29.11,Dialogue,DOLAN,0,0,0,,Ce e asta?
 Dialogue: 99,0:01:34.82,0:01:37.49,Dialogue,RAFLASIA,0,0,0,,A venit, în sfârșit.
 Dialogue: 99,0:03:38.24,0:03:44.25,Dialogue,GEOLUDE,0,0,0,,Hmpf! Voi zdrobi acești oameni neînsemnați înainte să ajungă el aici!
 Dialogue: 99,0:03:49.75,0:03:51.46,Dialogue,DIADORA,0,0,0,,Această mană...
-Dialogue: 99,0:03:52.34,0:03:54.46,Dialogue,CHRISTINA,0,0,0,,Se pare că a ajuns și ea.
+Dialogue: 99,0:03:52.34,0:03:54.46,Dialogue,CRISTINA,0,0,0,,Se pare că a ajuns și ea.
 Dialogue: 99,0:03:55.63,0:03:58.34,Dialogue,CELINA,0,0,0,,Șarpe malefic dinăuntrul meu...
 Dialogue: 99,0:03:59.59,0:04:03.60,Dialogue,CELINA,0,0,0,,Hrănește-te cu ura mea, \Nîmbibă-te cu suferința mea
 Dialogue: 99,0:04:04.06,0:04:08.02,Dialogue,CELINA,0,0,0,,și transformă-te într-un vestitor al dezastrului, cu șapte capete.
@@ -76,7 +76,7 @@ Dialogue: 99,0:05:09.41,0:05:13.21,Dialogue,DOLAN,0,0,0,,Legi ale pământului �
 Dialogue: 99,0:05:14.25,0:05:18.21,Dialogue,DOLAN,0,0,0,,Adunați-vă focul iadului și deveniți lancea mea a judecății!
 Dialogue: 99,0:05:21.30,0:05:23.05,Dialogue,DOLAN,0,0,0,,Ignite Pilam!
 Dialogue: 99,0:05:27.64,0:05:30.60,Dialogue,DOLAN,0,0,0,,{\i1}Nu mă va lăsa să-i elimin prietenii, nu?
-Dialogue: 99,0:05:33.31,0:05:34.15,Dialogue,CHRISTINA,0,0,0,,Celina!
+Dialogue: 99,0:05:33.31,0:05:34.15,Dialogue,CRISTINA,0,0,0,,Celina!
 Dialogue: 99,0:05:35.11,0:05:38.32,Dialogue,GELLEN,0,0,0,,Arăți jalnic, Geolude.
 Dialogue: 99,0:05:39.94,0:05:41.90,Dialogue,GELLEN,0,0,0,,Eu sunt Gellen.
 Dialogue: 99,0:05:42.28,0:05:46.66,Dialogue,GELLEN,0,0,0,,Vreau să mă lupt cu tine, \Ndomnișoară lamie.
@@ -86,19 +86,19 @@ Dialogue: 99,0:05:51.79,0:05:56.38,Dialogue,DOLAN,0,0,0,,{\i1}Un nou inamic. Dar
 Dialogue: 99,0:06:05.26,0:06:09.31,Dialogue,GEOLUDE,0,0,0,,Gellen! Ea e prada mea!
 Dialogue: 99,0:06:17.90,0:06:18.94,Dialogue,DOLAN,0,0,0,,Celina!
 Dialogue: 99,0:06:25.28,0:06:27.37,Dialogue,GEOLUDE,0,0,0,,Cum e posibil așa ceva?
-Dialogue: 99,0:06:30.29,0:06:31.79,Dialogue,CELINA,0,0,0,,Christina!
+Dialogue: 99,0:06:30.29,0:06:31.79,Dialogue,CELINA,0,0,0,,Cristina!
 Dialogue: 99,0:06:34.25,0:06:35.96,Dialogue,GEOLUDE,0,0,0,,Înțeleg.
 Dialogue: 99,0:06:35.96,0:06:40.30,Dialogue,GEOLUDE,0,0,0,,Puterea ta sugerează că ești un supraom.
-Dialogue: 99,0:06:41.80,0:06:43.42,Dialogue,CHRISTINA,0,0,0,,Supraom?
+Dialogue: 99,0:06:41.80,0:06:43.42,Dialogue,CRISTINA,0,0,0,,Supraom?
 Dialogue: 99,0:06:43.42,0:06:45.76,Dialogue,GEOLUDE,0,0,0,,Lucrurile devin interesante!
 Dialogue: 99,0:06:45.76,0:06:48.93,Dialogue,GEOLUDE,0,0,0,,Ești un adversar demn de doborât!
-Dialogue: 99,0:06:49.68,0:06:54.31,Dialogue,CHRISTINA,0,0,0,,Nu prea înțeleg ce spui, \Ndar mă bucur că te distrezi.
-Dialogue: 99,0:06:54.77,0:06:57.65,Dialogue,CHRISTINA,0,0,0,,Trezește-te, El Spada.
+Dialogue: 99,0:06:49.68,0:06:54.31,Dialogue,CRISTINA,0,0,0,,Nu prea înțeleg ce spui, \Ndar mă bucur că te distrezi.
+Dialogue: 99,0:06:54.77,0:06:57.65,Dialogue,CRISTINA,0,0,0,,Trezește-te, El Spada.
 Dialogue: 99,0:07:10.03,0:07:12.79,Dialogue,GEOLUDE,0,0,0,,Lucrurile devin și mai interesante!
-Dialogue: 99,0:07:20.21,0:07:21.80,Dialogue,CHRISTINA,0,0,0,,Ești neașteptat de încet.
+Dialogue: 99,0:07:20.21,0:07:21.80,Dialogue,CRISTINA,0,0,0,,Ești neașteptat de încet.
 Dialogue: 99,0:07:26.84,0:07:30.14,Dialogue,GEOLUDE,0,0,0,,Ai reușit să-mi produci \No asemenea rană?
 Dialogue: 99,0:07:30.14,0:07:34.10,Dialogue,GEOLUDE,0,0,0,,Te voi face bucăți-bucățele!
-Dialogue: 99,0:07:36.19,0:07:37.94,Dialogue,CHRISTINA,0,0,0,,Să te văd, nemernicule!
+Dialogue: 99,0:07:36.19,0:07:37.94,Dialogue,CRISTINA,0,0,0,,Să te văd, nemernicule!
 Dialogue: 99,0:07:40.82,0:07:45.03,Dialogue,CELINA,0,0,0,,Spirite ale pământului, \Nțineți-mi inamicii pe loc!
 Dialogue: 99,0:07:50.16,0:07:53.16,Dialogue,CELINA,0,0,0,,Dolan, mă voi ocupa eu de el.
 Dialogue: 99,0:07:53.62,0:07:56.08,Dialogue,CELINA,0,0,0,,Explozia Blestemată!
@@ -148,7 +148,7 @@ Dialogue: 99,0:12:09.21,0:12:11.34,Dialogue,DOLAN,0,0,0,,Nu e momentul să te la
 Dialogue: 99,0:12:26.10,0:12:27.94,Dialogue,DOLAN,0,0,0,,Explozie!
 Dialogue: 99,0:12:40.53,0:12:42.07,Dialogue,DOLAN,0,0,0,,{\i1}S-a descurcat bine.
 Dialogue: 99,0:12:42.07,0:12:49.50,Dialogue,DOLAN,0,0,0,,{\i1}Mi-a blocat vraja cu scutul \Nși cele trei săbii ale sale.
-Dialogue: 99,0:12:49.71,0:12:53.88,Dialogue,CHRISTINA,0,0,0,,Uimitor. L-a pus pe acel \Ndemon în defensivă.
+Dialogue: 99,0:12:49.71,0:12:53.88,Dialogue,CRISTINA,0,0,0,,Uimitor. L-a pus pe acel \Ndemon în defensivă.
 Dialogue: 99,0:12:53.88,0:12:55.50,Dialogue,CELINA,0,0,0,,Dolan!
 Dialogue: 99,0:12:56.88,0:12:59.13,Dialogue,DIADORA,0,0,0,,Cine e acest băiat?
 Dialogue: 99,0:13:02.30,0:13:03.51,Dialogue,GEORG,0,0,0,,Bun.
@@ -175,7 +175,7 @@ Dialogue: 99,0:14:31.52,0:14:35.94,Dialogue,GEORG,0,0,0,,Cât de norocos sunt! N
 Dialogue: 99,0:14:41.11,0:14:43.20,Dialogue,DOLAN,0,0,0,,{\i1}Își acumulează cumva mana?
 Dialogue: 99,0:14:46.70,0:14:49.95,Dialogue,RAFLASIA,0,0,0,,Georg nu e singurul tău adversar!
 Dialogue: 99,0:14:49.95,0:14:52.20,Dialogue,GEOLUDE,0,0,0,,Pregătește-te să mori, omule!
-Dialogue: 99,0:14:53.41,0:14:55.04,Dialogue,CHRISTINACELINA,0,0,0,,Dolan!
+Dialogue: 99,0:14:53.41,0:14:55.04,Dialogue,CRISTINACELINA,0,0,0,,Dolan!
 Dialogue: 99,0:14:56.92,0:15:01.67,Dialogue,GELLEN,0,0,0,,Va trebui să treceți de mine, \Nmai întâi, fetelor!
 Dialogue: 99,0:15:10.35,0:15:13.43,Dialogue,RAFLASIAGEOLUDE,0,0,0,,Mori!
 Dialogue: 99,0:15:13.81,0:15:18.02,Dialogue,DOLAN,0,0,0,,Nu mă voi lăsa învins așa de ușor,
@@ -215,7 +215,7 @@ Dialogue: 99,0:18:53.95,0:18:59.03,Dialogue,GEORG,0,0,0,,Geolude, Gellen, Raflas
 Dialogue: 99,0:18:59.53,0:19:02.04,Dialogue,GELLEN,0,0,0,,Lamie slabă, ascultă-mă bine.
 Dialogue: 99,0:19:02.04,0:19:06.12,Dialogue,GELLEN,0,0,0,,Să arăți compasiune inamicilor tăi e un păcat mai mare decât înfrângerea.
 Dialogue: 99,0:19:08.63,0:19:13.63,Dialogue,GEOLUDE,0,0,0,,Nu voi uita umilința \Nsuferită astăzi, supraomule!
-Dialogue: 99,0:19:13.63,0:19:17.26,Dialogue,CHRISTINA,0,0,0,,Din nefericire, eu nu stau la \Nfel de bine cu memoria.
+Dialogue: 99,0:19:13.63,0:19:17.26,Dialogue,CRISTINA,0,0,0,,Din nefericire, eu nu stau la \Nfel de bine cu memoria.
 Dialogue: 99,0:19:22.27,0:19:25.85,Dialogue,RAFLASIA,0,0,0,,Tu vei muri de mâinile mele.
 Dialogue: 99,0:19:25.85,0:19:31.78,Dialogue,RAFLASIA,0,0,0,,Te voi tortura până mă vei implora să-ți sfârșesc suferința.
 Dialogue: 99,0:19:32.23,0:19:35.36,Dialogue,DIADORA,0,0,0,,Eu te voi ucide și-mi voi \Nrăzbuna prietenii și familia,
@@ -233,9 +233,9 @@ Dialogue: 99,0:20:27.75,0:20:29.37,Dialogue,DOLAN,0,0,0,,Sunt bine.
 Dialogue: 99,0:20:29.37,0:20:32.54,Dialogue,DOLAN,0,0,0,,Nu am nici măcar o zgârietură, \Ndupă cum poți vedea.
 Dialogue: 99,0:20:32.96,0:20:35.84,Dialogue,DOLAN,0,0,0,,Voi două sunteți bine?
 Dialogue: 99,0:20:36.09,0:20:38.84,Dialogue,CELINA,0,0,0,,Eu sunt bine...
-Dialogue: 99,0:20:41.68,0:20:43.47,Dialogue,CHRISTINA,0,0,0,,Și eu.
-Dialogue: 99,0:20:43.85,0:20:46.22,Dialogue,CHRISTINA,0,0,0,,Am multe întrebări pentru tine.
-Dialogue: 99,0:20:46.22,0:20:48.06,Dialogue,CHRISTINA,0,0,0,,Dar bănuiesc că nu e \Nun moment bun acum.
+Dialogue: 99,0:20:41.68,0:20:43.47,Dialogue,CRISTINA,0,0,0,,Și eu.
+Dialogue: 99,0:20:43.85,0:20:46.22,Dialogue,CRISTINA,0,0,0,,Am multe întrebări pentru tine.
+Dialogue: 99,0:20:46.22,0:20:48.06,Dialogue,CRISTINA,0,0,0,,Dar bănuiesc că nu e \Nun moment bun acum.
 Dialogue: 99,0:20:48.89,0:20:50.94,Dialogue,DOLAN,0,0,0,,Apreciez.
 Dialogue: 99,0:20:51.31,0:20:56.03,Dialogue,DOLAN,0,0,0,,Pe lângă asta, se pare că Gio și ceilalți elfi vor să vorbească cu mine.
 Dialogue: 99,0:21:01.11,0:21:04.74,Dialogue,CELINA,0,0,0,,Nu e cea mai caldă primire.
@@ -254,7 +254,7 @@ Dialogue: 99,0:21:51.67,0:21:52.92,Dialogue,CELINA,0,0,0,,Dolan...
 Dialogue: 99,0:21:53.25,0:21:58.21,Dialogue,DOLAN,0,0,0,,Ei sunt liderii unor triburi \Ndiferite din această pădure.
 Dialogue: 99,0:21:58.80,0:22:02.47,Dialogue,DIO,0,0,0,,Am auzit că deții puteri care le depășesc pe cele ale unui om obișnuit.
 Dialogue: 99,0:22:02.47,0:22:08.56,Dialogue,DIO,0,0,0,,În acest caz, trebuie să cerem și părerea unei persoane care trăiește alături de oameni.
-Dialogue: 99,0:22:15.56,0:22:17.73,Dialogue,CHRISTINA,0,0,0,,Doamnă directoare Olivia?!
+Dialogue: 99,0:22:15.56,0:22:17.73,Dialogue,CRISTINA,0,0,0,,Doamnă directoare Olivia?!
 Dialogue: 99,0:22:18.94,0:22:21.82,Dialogue,OLIVIA,0,0,0,,Nu ne-am văzut de ceva timp.
 Dialogue: 99,0:24:04.80,0:24:07.80,Dialogue,AIRI,0,0,0,,Obiectul norocos din această \Nsăptămână este El Spada!
 Dialogue: 99,0:24:07.80,0:24:09.72,Dialogue,AIRI,0,0,0,,Ne vedem săptămâna viitoare!

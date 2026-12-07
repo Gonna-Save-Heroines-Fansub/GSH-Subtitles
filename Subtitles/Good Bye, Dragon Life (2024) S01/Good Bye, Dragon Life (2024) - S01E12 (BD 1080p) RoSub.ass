@@ -93,35 +93,35 @@ Dialogue: 99,0:04:12.23,0:04:15.23,Dialogue,CELINA,0,0,0,,O luptă nu ne-ar ajut
 Dialogue: 99,0:04:20.45,0:04:23.99,Dialogue,CELINA,0,0,0,,Ce este? De ce râzi?
 Dialogue: 99,0:04:25.29,0:04:26.75,Dialogue,MIU,0,0,0,,Bine ați venit!
 Dialogue: 99,0:04:27.87,0:04:30.00,Dialogue,DOLAN,0,0,0,,Chris, pot să te întreb ceva?
-Dialogue: 99,0:04:30.00,0:04:31.92,Dialogue,CHRISTINA,0,0,0,,Sigur. Ce este?
+Dialogue: 99,0:04:30.00,0:04:31.92,Dialogue,CRISTINA,0,0,0,,Sigur. Ce este?
 Dialogue: 99,0:04:31.92,0:04:35.76,Dialogue,DOLAN,0,0,0,,M-am decis să mă alătur \NAcademiei de Magie din Galoa.
-Dialogue: 99,0:04:37.51,0:04:39.13,Dialogue,CHRISTINA,0,0,0,,Oh?
-Dialogue: 99,0:04:39.13,0:04:42.93,Dialogue,CHRISTINA,0,0,0,,Ce te-a făcut să iei această decizie?
+Dialogue: 99,0:04:37.51,0:04:39.13,Dialogue,CRISTINA,0,0,0,,Oh?
+Dialogue: 99,0:04:39.13,0:04:42.93,Dialogue,CRISTINA,0,0,0,,Ce te-a făcut să iei această decizie?
 Dialogue: 99,0:04:44.68,0:04:46.27,Dialogue,DOLAN,0,0,0,,Am avut un vis.
 Dialogue: 99,0:04:46.85,0:04:50.14,Dialogue,DOLAN,0,0,0,,Un vis despre sfârșitul satului Verun.
-Dialogue: 99,0:04:50.14,0:04:51.35,Dialogue,CHRISTINA,0,0,0,,Un vis?
+Dialogue: 99,0:04:50.14,0:04:51.35,Dialogue,CRISTINA,0,0,0,,Un vis?
 Dialogue: 99,0:04:51.77,0:04:54.44,Dialogue,DOLAN,0,0,0,,A fost ciudat de realist.
 Dialogue: 99,0:04:55.32,0:04:59.82,Dialogue,DOLAN,0,0,0,,Nu vreau ca acest sat să dispară. Am atâția oameni dragi aici.
 Dialogue: 99,0:05:01.24,0:05:05.33,Dialogue,DOLAN,0,0,0,,Iar acest gând mi-a adus \Naminte de ce mi-a spus Denzel.
 Dialogue: 99,0:05:05.66,0:05:12.04,Dialogue,DENZEL,0,0,0,ep4 20:26,Dacă vrei să-ți protejezi mult iubitul sat, \Nsă pleci din el ar putea fi una dintre metode.
-Dialogue: 99,0:05:13.54,0:05:14.75,Dialogue,CHRISTINA,0,0,0,,Ah.
+Dialogue: 99,0:05:13.54,0:05:14.75,Dialogue,CRISTINA,0,0,0,,Ah.
 Dialogue: 99,0:05:15.17,0:05:19.30,Dialogue,DOLAN,0,0,0,,Vreau să dobândesc cunoștințe noi la Academia de Magie
 Dialogue: 99,0:05:19.30,0:05:22.05,Dialogue,DOLAN,0,0,0,,și să ajut satul să evolueze.
 Dialogue: 99,0:05:22.72,0:05:26.81,Dialogue,DOLAN,0,0,0,,Cred că pot ajuta astfel ca acest loc să devină și mai plăcut.
 Dialogue: 99,0:05:27.35,0:05:29.02,Dialogue,DOLAN,0,0,0,,Tu ce părere ai?
-Dialogue: 99,0:05:31.39,0:05:33.15,Dialogue,CHRISTINA,0,0,0,,Sună grozav.
-Dialogue: 99,0:05:33.15,0:05:37.32,Dialogue,CHRISTINA,0,0,0,,Mi-ar plăcea să am un prieten ca tine alături de care să învăț.
+Dialogue: 99,0:05:31.39,0:05:33.15,Dialogue,CRISTINA,0,0,0,,Sună grozav.
+Dialogue: 99,0:05:33.15,0:05:37.32,Dialogue,CRISTINA,0,0,0,,Mi-ar plăcea să am un prieten ca tine alături de care să învăț.
 Dialogue: 99,0:05:37.53,0:05:40.07,Dialogue,DOLAN,0,0,0,,Mă bucur că spui asta.
-Dialogue: 99,0:05:40.07,0:05:44.70,Dialogue,CHRISTINA,0,0,0,,Voi vorbi cu dna directoare în legătură cu documentele necesare pentru a putea da examenul.
-Dialogue: 99,0:05:44.70,0:05:47.03,Dialogue,CHRISTINA,0,0,0,,Haideți să ținem un toast.
-Dialogue: 99,0:05:48.16,0:05:50.41,Dialogue,CHRISTINA,0,0,0,,Miu! Încă o halbă cu lapte, te rog!
+Dialogue: 99,0:05:40.07,0:05:44.70,Dialogue,CRISTINA,0,0,0,,Voi vorbi cu dna directoare în legătură cu documentele necesare pentru a putea da examenul.
+Dialogue: 99,0:05:44.70,0:05:47.03,Dialogue,CRISTINA,0,0,0,,Haideți să ținem un toast.
+Dialogue: 99,0:05:48.16,0:05:50.41,Dialogue,CRISTINA,0,0,0,,Miu! Încă o halbă cu lapte, te rog!
 Dialogue: 99,0:05:50.41,0:05:53.33,Dialogue,MIU,0,0,0,,Desigur! Vine imediat!
 Dialogue: 99,0:05:53.33,0:05:57.34,Dialogue,CELINA,0,0,0,,{\i1}Dolan va părăsi satul?
 Dialogue: 99,0:05:59.63,0:06:02.72,Dialogue,MAGURU,0,0,0,,Te-ai decis, în cele din urmă, nu?
 Dialogue: 99,0:06:02.72,0:06:04.22,Dialogue,ARSENA,0,0,0,,Să ai grijă, te rog.
 Dialogue: 99,0:06:04.22,0:06:06.22,Dialogue,DOLAN,0,0,0,,Doar voi merge să dau examenul.
 Dialogue: 99,0:06:06.60,0:06:07.89,Dialogue,DOLAN,0,0,0,,Mă voi întoarce repede.
-Dialogue: 99,0:06:07.89,0:06:09.56,Dialogue,CHRISTINA,0,0,0,,Mult noroc.
+Dialogue: 99,0:06:07.89,0:06:09.56,Dialogue,CRISTINA,0,0,0,,Mult noroc.
 Dialogue: 99,0:06:10.52,0:06:12.10,Dialogue,DOLAN,0,0,0,,Am plecat.
 Dialogue: 99,0:06:25.78,0:06:29.83,Dialogue,KALAVITH,0,0,0,,{\i1}Răspunsul e cunoscut \Nde câteva generații.
 Dialogue: 99,0:06:29.83,0:06:32.87,Dialogue,KALAVITH,0,0,0,,{\i1}Ești sigur de asta, Doli?
@@ -274,9 +274,9 @@ Dialogue: 99,0:19:08.00,0:19:11.25,Dialogue,MAGURU,0,0,0,,În numele Zeului \NCo
 Dialogue: 99,0:19:11.25,0:19:16.13,Dialogue,MAGURU,0,0,0,,declar pactul dintre \Nvoi doi ca fiind format.
 Dialogue: 99,0:19:19.22,0:19:23.27,Dialogue,MAGURU,0,0,0,,Acel semn simbolizează \Npactul făcut cu un companion.
 Dialogue: 99,0:19:24.52,0:19:29.61,Dialogue,CELINA,0,0,0,,Uau... Deci acesta e \Nsimbolul legăturii noastre.
-Dialogue: 99,0:19:38.45,0:19:39.99,Dialogue,CHIEF,0,0,0,,Christina.
+Dialogue: 99,0:19:38.45,0:19:39.99,Dialogue,CHIEF,0,0,0,,Cristina.
 Dialogue: 99,0:19:40.49,0:19:43.62,Dialogue,CHIEF,0,0,0,,Îi lăsăm pe Dolan și \NCelina în mâinile tale.
-Dialogue: 99,0:19:44.00,0:19:45.12,Dialogue,CHRISTINA,0,0,0,,Desigur.
+Dialogue: 99,0:19:44.00,0:19:45.12,Dialogue,CRISTINA,0,0,0,,Desigur.
 Dialogue: 99,0:19:45.41,0:19:48.00,Dialogue,ARSENA,0,0,0,,Să nu te iei după străini.
 Dialogue: 99,0:19:48.00,0:19:49.21,Dialogue,DOLAN,0,0,0,,Voi ține minte asta.
 Dialogue: 99,0:19:49.75,0:19:52.13,Dialogue,MARCO,0,0,0,,Voi avea eu grijă de casa ta, \Nfrate mai mare!
@@ -294,12 +294,12 @@ Dialogue: 99,0:20:28.29,0:20:33.17,Dialogue,DOLAN,0,0,0,,Dacă se va întâmpla 
 Dialogue: 99,0:20:35.01,0:20:37.13,Dialogue,DOLAN,0,0,0,,Încercați să nu vă \Nrăniți sau îmbolnăviți!
 Dialogue: 99,0:20:37.13,0:20:40.18,Dialogue,DOLAN,0,0,0,,Aveți grijă de voi \Npână mă voi întoarce!
 Dialogue: 99,0:20:42.14,0:20:43.51,Dialogue,DOLAN,0,0,0,,Rămâneți cu bine!
-Dialogue: 99,0:20:57.11,0:21:00.53,Dialogue,CHRISTINA,0,0,0,,Odată ce ajungem în Galoa, \Nvei fi ocupat cu procedurile de înscriere.
-Dialogue: 99,0:21:00.53,0:21:02.66,Dialogue,CHRISTINA,0,0,0,,Nu vei avea timp să fii trist.
+Dialogue: 99,0:20:57.11,0:21:00.53,Dialogue,CRISTINA,0,0,0,,Odată ce ajungem în Galoa, \Nvei fi ocupat cu procedurile de înscriere.
+Dialogue: 99,0:21:00.53,0:21:02.66,Dialogue,CRISTINA,0,0,0,,Nu vei avea timp să fii trist.
 Dialogue: 99,0:21:02.66,0:21:03.83,Dialogue,DOLAN,0,0,0,,Așa este.
 Dialogue: 99,0:21:04.37,0:21:06.83,Dialogue,CELINA,0,0,0,,Elevii de acolo sunt prietenoși?
 Dialogue: 99,0:21:06.83,0:21:09.33,Dialogue,CELINA,0,0,0,,Vom avea de a face cu \Ncolegi mai mari înfricoșători?
-Dialogue: 99,0:21:09.58,0:21:14.54,Dialogue,CHRISTINA,0,0,0,,Nu vă faceți griji. Dacă se ia cineva de voi, voi avea eu grijă de ei.
+Dialogue: 99,0:21:09.58,0:21:14.54,Dialogue,CRISTINA,0,0,0,,Nu vă faceți griji. Dacă se ia cineva de voi, voi avea eu grijă de ei.
 Dialogue: 99,0:21:16.55,0:21:21.05,Dialogue,CELINA,0,0,0,,{\i1}Noua mea viață alături de \NDolan e pe cale să înceapă.
 Dialogue: 99,0:21:23.14,0:21:27.60,Dialogue,CELINA,0,0,0,,{\i1}Voi fi mereu alături de el. \NParcă ar fi un vis devenit realitate.
 Dialogue: 99,0:21:28.23,0:21:31.06,Dialogue,CELINA,0,0,0,,{\i1}Acum putem fi un cuplu și...

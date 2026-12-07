@@ -126,7 +126,7 @@ Dialogue: 99,0:08:55.60,0:08:57.35,Dialogue,DIADORA,0,0,0,,Scuze.
 Dialogue: 99,0:08:57.35,0:09:01.48,Dialogue,DIADORA,0,0,0,,Aveam ceva de rezolvat \Ncu unul dintre demoni.
 Dialogue: 99,0:09:01.48,0:09:02.94,Dialogue,GIO,0,0,0,,Doamne...
 Dialogue: 99,0:09:03.27,0:09:05.23,Dialogue,GIO,0,0,0,,Oricum, unde este Dolan?
-Dialogue: 99,0:09:05.52,0:09:08.11,Dialogue,CHRISTINA,0,0,0,,A mers înainte spre portal.
+Dialogue: 99,0:09:05.52,0:09:08.11,Dialogue,CRISTINA,0,0,0,,A mers înainte spre portal.
 Dialogue: 99,0:09:08.49,0:09:10.49,Dialogue,DIADORA,0,0,0,,Și noi ar trebui să ne grăbim la el.
 Dialogue: 99,0:09:18.50,0:09:23.42,Dialogue,OLIVIA,0,0,0,,Înțeleg. Deci au mers în \Ntărâmul demonic ca să se lupte.
 Dialogue: 99,0:09:30.42,0:09:32.01,Dialogue,OLIVIA,0,0,0,,Ce e asta?
@@ -145,7 +145,7 @@ Dialogue: 99,0:10:16.22,0:10:17.64,Dialogue,VLAIC,0,0,0,,Vorbești serios?
 Dialogue: 99,0:10:51.42,0:10:53.42,Dialogue,GEORG,0,0,0,,Încă nu am terminat.
 Dialogue: 99,0:10:54.68,0:11:00.18,Dialogue,GEORG,0,0,0,,Privește-mi tehnicile pe care le-am perfecționat în tot acest timp.
 Dialogue: 99,0:11:01.22,0:11:04.85,Dialogue,CELINA,0,0,0,,Ce? Vreți să distrugeți portalul?
-Dialogue: 99,0:11:05.23,0:11:08.73,Dialogue,CHRISTINA,0,0,0,,Știți că Dolan e acolo jos \Nluptând pentru voi, nu?
+Dialogue: 99,0:11:05.23,0:11:08.73,Dialogue,CRISTINA,0,0,0,,Știți că Dolan e acolo jos \Nluptând pentru voi, nu?
 Dialogue: 99,0:11:08.73,0:11:14.03,Dialogue,ALSIENNE,0,0,0,,Prioritatea acestei operațiuni era restaurarea liniștii în pădure.
 Dialogue: 99,0:11:14.03,0:11:16.45,Dialogue,ALSIENNE,0,0,0,,Nu vom avea o șansă \Nmai bună ca asta.
 Dialogue: 99,0:11:16.45,0:11:19.78,Dialogue,GIO,0,0,0,,Nu sunt de acord să-l \Nlăsăm acolo să moară.
@@ -158,9 +158,9 @@ Dialogue: 99,0:11:38.01,0:11:41.51,Dialogue,CELINA,0,0,0,,D-Dolan nu va pierde, 
 Dialogue: 99,0:11:41.72,0:11:44.35,Dialogue,ALSIENNE,0,0,0,,Înțeleg că vrei să-ți \Npui încrederea în el,
 Dialogue: 99,0:11:44.35,0:11:46.02,Dialogue,ALSIENNE,0,0,0,,dar avem cumva vreo garanție?
 Dialogue: 99,0:11:46.02,0:11:48.27,Dialogue,CELINA,0,0,0,,E-Ei bine...
-Dialogue: 99,0:11:48.27,0:11:50.94,Dialogue,CHRISTINA,0,0,0,,Și eu sunt de acord cu \Nfaptul că Dolan nu va pierde.
+Dialogue: 99,0:11:48.27,0:11:50.94,Dialogue,CRISTINA,0,0,0,,Și eu sunt de acord cu \Nfaptul că Dolan nu va pierde.
 Dialogue: 99,0:11:50.94,0:11:52.15,Dialogue,VLAIC,0,0,0,,Ce te face să spui asta?
-Dialogue: 99,0:11:52.15,0:11:53.11,Dialogue,CHRISTINA,0,0,0,,O simplă bănuială.
+Dialogue: 99,0:11:52.15,0:11:53.11,Dialogue,CRISTINA,0,0,0,,O simplă bănuială.
 Dialogue: 99,0:11:53.90,0:11:55.19,Dialogue,ALSIENNE,0,0,0,,O simplă bănuială?
 Dialogue: 99,0:11:55.19,0:12:00.16,Dialogue,DIO,0,0,0,,Îmi pare rău, dar asta nu \Nsună foarte convingător.
 Dialogue: 99,0:12:00.16,0:12:05.37,Dialogue,CELINA,0,0,0,,Își riscă viața luptând pentru voi!
@@ -207,14 +207,14 @@ Dialogue: 99,0:16:35.77,0:16:39.48,Dialogue,DIADORA,0,0,0,,Nu sunt mari pagube, 
 Dialogue: 99,0:16:39.48,0:16:40.94,Dialogue,FIO,0,0,0,,Pam-pam!
 Dialogue: 99,0:16:42.40,0:16:45.36,Dialogue,FIO,0,0,0,,Nu-i așa că arată extraordinar?
 Dialogue: 99,0:16:45.36,0:16:48.28,Dialogue,FIO,0,0,0,,Costume tradiționale \Nale dansatoarelor elfi!
-Dialogue: 99,0:16:50.53,0:16:53.91,Dialogue,CHRISTINA,0,0,0,,T-Te rog să nu te holbezi.
+Dialogue: 99,0:16:50.53,0:16:53.91,Dialogue,CRISTINA,0,0,0,,T-Te rog să nu te holbezi.
 Dialogue: 99,0:16:53.91,0:16:57.16,Dialogue,CELINA,0,0,0,,Ei bine... C-Ce părere ai?
 Dialogue: 99,0:16:57.16,0:17:03.42,Dialogue,DOLAN,0,0,0,,E o adevărată recompensă că pot vedea două fete frumoase în costumații atât de atractive.
 Dialogue: 99,0:17:03.84,0:17:06.55,Dialogue,FIO,0,0,0,,Văd că nu ești deloc subtil, Dolan.
 Dialogue: 99,0:17:06.55,0:17:10.22,Dialogue,DOLAN,0,0,0,,Ce? Doar mi-am spus părerea.
-Dialogue: 99,0:17:11.26,0:17:12.80,Dialogue,FELF1,0,0,0,,Christina.
+Dialogue: 99,0:17:11.26,0:17:12.80,Dialogue,FELF1,0,0,0,,Cristina.
 Dialogue: 99,0:17:12.80,0:17:14.97,Dialogue,FELF2,0,0,0,,Putem vorbi puțin?
-Dialogue: 99,0:17:14.97,0:17:16.64,Dialogue,CHRISTINA,0,0,0,,E-Ei bine...
+Dialogue: 99,0:17:14.97,0:17:16.64,Dialogue,CRISTINA,0,0,0,,E-Ei bine...
 Dialogue: 99,0:17:19.31,0:17:23.15,Dialogue,FIO,0,0,0,,Dolan, știi ce trebuie \Nsă faci acum, nu?
 Dialogue: 99,0:17:32.78,0:17:36.79,Dialogue,DOLAN,0,0,0,,Celina, ai dori să dansăm?
 Dialogue: 99,0:17:38.37,0:17:40.04,Dialogue,CELINA,0,0,0,,Desigur!
@@ -234,38 +234,38 @@ Dialogue: 99,0:18:32.92,0:18:35.97,Dialogue,CELINA,0,0,0,,Vai, continui să fii 
 Dialogue: 99,0:18:36.64,0:18:38.93,Dialogue,CELINA,0,0,0,,Văd că nu te-ai prins deloc.
 Dialogue: 99,0:18:44.02,0:18:47.27,Dialogue,CELINA,0,0,0,,{\i1}Sinceră să fiu, nici eu.
 Dialogue: 99,0:18:55.99,0:18:59.83,Dialogue,CELINA,0,0,0,,Dolan, mai bea...
-Dialogue: 99,0:19:03.87,0:19:12.05,Dialogue,CHRISTINA,0,0,0,,{\i1}Acel băiat era mai blând
-Dialogue: 99,0:19:12.05,0:19:20.56,Dialogue,CHRISTINA,0,0,0,,{\i1}Și mai puternic decât oricine
-Dialogue: 99,0:19:20.56,0:19:27.94,Dialogue,CHRISTINA,0,0,0,,{\i1}Iar o dată cu trecerea zilelor,
-Dialogue: 99,0:19:27.94,0:19:36.45,Dialogue,CHRISTINA,0,0,0,,{\i1}A devenit un tânăr erou
-Dialogue: 99,0:19:36.45,0:19:45.83,Dialogue,CHRISTINA,0,0,0,,{\i1}Și, alături de dragonul alb,
-Dialogue: 99,0:19:45.83,0:19:52.84,Dialogue,CHRISTINA,0,0,0,,{\i1}L-a învins pe dragonul malefic
-Dialogue: 99,0:19:52.84,0:20:01.22,Dialogue,CHRISTINA,0,0,0,,{\i1}Lumea, care i-a aplaudat pe cei doi,
-Dialogue: 99,0:20:01.22,0:20:11.06,Dialogue,CHRISTINA,0,0,0,,{\i1}A fost salvată de legătura formată între un erou și un dragon
-Dialogue: 99,0:20:15.86,0:20:18.36,Dialogue,CHRISTINA,0,0,0,,Trăgeai cu urechea, Dolan?
+Dialogue: 99,0:19:03.87,0:19:12.05,Dialogue,CRISTINA,0,0,0,,{\i1}Acel băiat era mai blând
+Dialogue: 99,0:19:12.05,0:19:20.56,Dialogue,CRISTINA,0,0,0,,{\i1}Și mai puternic decât oricine
+Dialogue: 99,0:19:20.56,0:19:27.94,Dialogue,CRISTINA,0,0,0,,{\i1}Iar o dată cu trecerea zilelor,
+Dialogue: 99,0:19:27.94,0:19:36.45,Dialogue,CRISTINA,0,0,0,,{\i1}A devenit un tânăr erou
+Dialogue: 99,0:19:36.45,0:19:45.83,Dialogue,CRISTINA,0,0,0,,{\i1}Și, alături de dragonul alb,
+Dialogue: 99,0:19:45.83,0:19:52.84,Dialogue,CRISTINA,0,0,0,,{\i1}L-a învins pe dragonul malefic
+Dialogue: 99,0:19:52.84,0:20:01.22,Dialogue,CRISTINA,0,0,0,,{\i1}Lumea, care i-a aplaudat pe cei doi,
+Dialogue: 99,0:20:01.22,0:20:11.06,Dialogue,CRISTINA,0,0,0,,{\i1}A fost salvată de legătura formată între un erou și un dragon
+Dialogue: 99,0:20:15.86,0:20:18.36,Dialogue,CRISTINA,0,0,0,,Trăgeai cu urechea, Dolan?
 Dialogue: 99,0:20:18.36,0:20:21.78,Dialogue,DOLAN,0,0,0,,Asta era balada unui erou, nu-i așa?
-Dialogue: 99,0:20:23.58,0:20:27.66,Dialogue,CHRISTINA,0,0,0,,Da, așa este. Scuze că a trebuit \Nsă-mi auzi cântatul oribil.
+Dialogue: 99,0:20:23.58,0:20:27.66,Dialogue,CRISTINA,0,0,0,,Da, așa este. Scuze că a trebuit \Nsă-mi auzi cântatul oribil.
 Dialogue: 99,0:20:27.66,0:20:30.42,Dialogue,DOLAN,0,0,0,,Chiar deloc. \NA fost fermecător.
 Dialogue: 99,0:20:30.79,0:20:33.42,Dialogue,DOLAN,0,0,0,,Unde ai auzit această baladă?
-Dialogue: 99,0:20:33.67,0:20:37.42,Dialogue,CHRISTINA,0,0,0,,E transmisă din generație \Nîn generație în familia mea.
+Dialogue: 99,0:20:33.67,0:20:37.42,Dialogue,CRISTINA,0,0,0,,E transmisă din generație \Nîn generație în familia mea.
 Dialogue: 99,0:20:38.01,0:20:39.30,Dialogue,DOLAN,0,0,0,,În familia ta?
 Dialogue: 99,0:20:41.09,0:20:42.22,Dialogue,DOLAN,0,0,0,,Înțeleg...
-Dialogue: 99,0:20:44.51,0:20:46.60,Dialogue,CHRISTINA,0,0,0,,Nu a fost pe placul tău?
+Dialogue: 99,0:20:44.51,0:20:46.60,Dialogue,CRISTINA,0,0,0,,Nu a fost pe placul tău?
 Dialogue: 99,0:20:46.60,0:20:48.89,Dialogue,DOLAN,0,0,0,,Ba da, chiar mi-a plăcut.
 Dialogue: 99,0:20:48.89,0:20:53.73,Dialogue,DOLAN,0,0,0,,Dar mă întrebam ce s-a întâmplat după ce l-au învins pe dragonul malefic.
-Dialogue: 99,0:20:54.98,0:20:57.61,Dialogue,CHRISTINA,0,0,0,,Oh, ce s-a întâmplat după asta?
+Dialogue: 99,0:20:54.98,0:20:57.61,Dialogue,CRISTINA,0,0,0,,Oh, ce s-a întâmplat după asta?
 Dialogue: 99,0:20:57.61,0:21:00.28,Dialogue,DOLAN,0,0,0,,Mi-ar plăcea să aud continuarea.
-Dialogue: 99,0:21:00.86,0:21:04.12,Dialogue,CHRISTINA,0,0,0,,Îmi pare rău, \Ndar balada se sfârșește aici.
-Dialogue: 99,0:21:04.74,0:21:09.00,Dialogue,CHRISTINA,0,0,0,,Eroul și grupul său, alături de dragonul alb, \Nîl înving pe dragonul malefic.
-Dialogue: 99,0:21:09.41,0:21:11.17,Dialogue,CHRISTINA,0,0,0,,Sfârșit.
+Dialogue: 99,0:21:00.86,0:21:04.12,Dialogue,CRISTINA,0,0,0,,Îmi pare rău, \Ndar balada se sfârșește aici.
+Dialogue: 99,0:21:04.74,0:21:09.00,Dialogue,CRISTINA,0,0,0,,Eroul și grupul său, alături de dragonul alb, \Nîl înving pe dragonul malefic.
+Dialogue: 99,0:21:09.41,0:21:11.17,Dialogue,CRISTINA,0,0,0,,Sfârșit.
 Dialogue: 99,0:21:13.42,0:21:16.42,Dialogue,DOLAN,0,0,0,,Înțeleg. Mare păcat.
-Dialogue: 99,0:21:17.34,0:21:18.88,Dialogue,CHRISTINA,0,0,0,,Hei, Dolan.
-Dialogue: 99,0:21:18.88,0:21:23.30,Dialogue,CHRISTINA,0,0,0,,Ce crezi că s-a întâmplat cu \Neroul și dragonul alb apoi?
+Dialogue: 99,0:21:17.34,0:21:18.88,Dialogue,CRISTINA,0,0,0,,Hei, Dolan.
+Dialogue: 99,0:21:18.88,0:21:23.30,Dialogue,CRISTINA,0,0,0,,Ce crezi că s-a întâmplat cu \Neroul și dragonul alb apoi?
 Dialogue: 99,0:21:23.30,0:21:24.80,Dialogue,DOLAN,0,0,0,,Ei bine...
 Dialogue: 99,0:21:26.01,0:21:28.77,Dialogue,DOLAN,0,0,0,,Orice ar fi urmat,
 Dialogue: 99,0:21:28.77,0:21:34.15,Dialogue,DOLAN,0,0,0,,dragonul alb a prețuit cu \Nsiguranță prietenia cu eroul.
 Dialogue: 99,0:21:34.56,0:21:37.61,Dialogue,DOLAN,0,0,0,,Sunt destul de sigur de asta.
-Dialogue: 99,0:21:38.99,0:21:40.24,Dialogue,CHRISTINA,0,0,0,,Serios?
+Dialogue: 99,0:21:38.99,0:21:40.24,Dialogue,CRISTINA,0,0,0,,Serios?
 Dialogue: 99,0:21:49.08,0:21:51.04,Dialogue,OLIVIA,0,0,0,,Mai întâi, incidentul din \NGaloa și, acum, cel de aici.
 Dialogue: 99,0:21:51.29,0:21:54.04,Dialogue,OLIVIA,0,0,0,,M-ai ajutat deja de două ori.
 Dialogue: 99,0:21:54.29,0:21:55.84,Dialogue,DOLAN,0,0,0,,A fost o pură coincidență.
@@ -287,7 +287,7 @@ Dialogue: 99,0:22:46.26,0:22:50.81,Dialogue,DIADORA,0,0,0,,Măcar atât să pot 
 Dialogue: 99,0:22:53.10,0:22:57.19,Dialogue,CELINA,0,0,0,,N-Nici măcar eu nu am \Najuns atât de departe...
 Dialogue: 99,0:23:22.84,0:23:24.88,Dialogue,CELINA,0,0,0,,Ne-am întors!
 Dialogue: 99,0:23:26.01,0:23:28.22,Dialogue,DOLAN,0,0,0,,V-ați descurcat grozav.
-Dialogue: 99,0:23:28.60,0:23:32.56,Dialogue,CHRISTINA,0,0,0,,Și când te gândești că plecasem doar ca să investigăm schimbarea din pădure.
+Dialogue: 99,0:23:28.60,0:23:32.56,Dialogue,CRISTINA,0,0,0,,Și când te gândești că plecasem doar ca să investigăm schimbarea din pădure.
 Dialogue: 99,0:23:32.56,0:23:35.73,Dialogue,DOLAN,0,0,0,,Haideți să ne lăsăm lucrurile și să-i spunem domnului primar ce s-a întâmplat.
 Dialogue: 99,0:23:36.02,0:23:39.40,Dialogue,CELINA,0,0,0,,Avem atât de multe \Nde povestit tuturor.
 Dialogue: 0,0:00:33.55,0:00:33.60,DedzuyaSigns,,0,0,0,,{\pos(780.58,75.87)\fscx176.2\fscy176.2\frz4.282\fax-0.08\fnHeuristica\b1\bord13.22\3c&HFFFFFF&\alpha&HF5&\1a&HFF&\blur6.63}Adio, viață de dragon.

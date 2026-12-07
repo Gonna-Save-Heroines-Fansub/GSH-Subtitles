@@ -65,18 +65,18 @@ Dialogue: 99,0:05:14.54,0:05:20.68,Dialogue,Dolan,0,0,0,,{\i1}Muncesc pe câmp �
 Dialogue: 99,0:05:30.73,0:05:34.19,Dialogue,Dolan,0,0,0,,{\i1}În sat, odată ce ai împlinit 15 ani, \Nești considerat adult
 Dialogue: 99,0:05:34.19,0:05:36.94,Dialogue,Dolan,0,0,0,,{\i1}și trebuie să începi să \Nlocuiești de unul singur.
 Dialogue: 99,0:05:38.03,0:05:44.03,Dialogue,Dolan,0,0,0,,{\i1}Am 16 ani acum, deci mi-am părăsit casa părintească anul trecut.
-Dialogue: 99,0:05:47.62,0:05:53.33,Dialogue,Dylan,0,0,0,,Hei, Dolan. Mâine vei merge să investighezi acea mlaștină, nu?
+Dialogue: 99,0:05:47.62,0:05:53.33,Dialogue,Dilan,0,0,0,,Hei, Dolan. Mâine vei merge să investighezi acea mlaștină, nu?
 Dialogue: 99,0:05:53.33,0:05:54.58,Dialogue,Dolan,0,0,0,,Da.
 Dialogue: 99,0:05:54.58,0:05:57.71,Dialogue,Dolan,0,0,0,,A trecut o lună de când șopârlele \Nau dispărut din mlaștină.
 Dialogue: 99,0:05:57.71,0:06:00.01,Dialogue,Dolan,0,0,0,,Trebuie să facem ceva.
-Dialogue: 99,0:06:00.97,0:06:04.01,Dialogue,Dylan,0,0,0,,Asta ar trebui să fie \Ntreaba garnizoanei.
-Dialogue: 99,0:06:04.01,0:06:07.14,Dialogue,Dylan,0,0,0,,Nu ai de ce să te implici tu.
+Dialogue: 99,0:06:00.97,0:06:04.01,Dialogue,Dilan,0,0,0,,Asta ar trebui să fie \Ntreaba garnizoanei.
+Dialogue: 99,0:06:04.01,0:06:07.14,Dialogue,Dilan,0,0,0,,Nu ai de ce să te implici tu.
 Dialogue: 99,0:06:07.47,0:06:13.10,Dialogue,Dolan,0,0,0,,Frate mai mare, căpitanul Balan și ceilalți sunt ocupați cu apărarea satului.
-Dialogue: 99,0:06:13.77,0:06:16.40,Dialogue,Dylan,0,0,0,,Ești sigur că nu vrei să merg cu tine?
+Dialogue: 99,0:06:13.77,0:06:16.40,Dialogue,Dilan,0,0,0,,Ești sigur că nu vrei să merg cu tine?
 Dialogue: 99,0:06:16.94,0:06:19.11,Dialogue,Dolan,0,0,0,,Nu-ți face griji. Mă voi descurca.
 Dialogue: 99,0:06:19.11,0:06:20.99,Dialogue,Dolan,0,0,0,,Voi merge doar să arunc o privire...
 Dialogue: 99,0:06:22.49,0:06:23.57,Dialogue,Dolan,0,0,0,,A mușcat!
-Dialogue: 99,0:06:23.57,0:06:25.03,Dialogue,Dylan,0,0,0,,E unul mare!
+Dialogue: 99,0:06:23.57,0:06:25.03,Dialogue,Dilan,0,0,0,,E unul mare!
 Dialogue: 99,0:06:30.79,0:06:33.25,Dialogue,Albert,0,0,0,,Hei, Dolan. Frumoase capturi.
 Dialogue: 99,0:06:33.25,0:06:34.21,Dialogue,Dolan,0,0,0,,Nu-i așa?
 Dialogue: 99,0:06:34.62,0:06:37.38,Dialogue,Malida,0,0,0,,Ai aici o masă plină.
@@ -101,18 +101,18 @@ Dialogue: 99,0:07:40.86,0:07:42.90,Dialogue,Dolan,0,0,0,,Deveniți o săgeată �
 Dialogue: 99,0:07:43.90,0:07:45.36,Dialogue,Dolan,0,0,0,,Proiectil de Energie!
 Dialogue: 99,0:07:49.91,0:07:51.08,Dialogue,Airi,0,0,0,,Uimitor!
 Dialogue: 99,0:07:51.08,0:07:56.12,Dialogue,Maguru,0,0,0,,Da, ca întotdeauna, \Nmagia ta ofensivă e perfectă.
-Dialogue: 99,0:07:56.12,0:07:57.92,Dialogue,Dolan,0,0,0,,Asta se datorează învățăturilor tale.
+Dialogue: 99,0:07:56.12,0:07:57.92,Dialogue,Dolan,0,0,0,,Asta se datorează \Nînvățăturilor dumneavoastră.
 Dialogue: 99,0:07:58.87,0:08:02.71,Dialogue,Maguru,0,0,0,,Acum vom exersa medicina magică, \Nveriga ta cea mai slabă.
 Dialogue: 99,0:08:02.71,0:08:04.96,Dialogue,Maguru,0,0,0,,Vom investi ceva timp în asta.
 Dialogue: 99,0:08:04.96,0:08:06.97,Dialogue,Dolan,0,0,0,,Vă sunt recunoscător.
 Dialogue: 99,0:08:17.64,0:08:20.10,Dialogue,Chief,0,0,0,,Dolan, permite-mi să ți-o prezint.
 Dialogue: 99,0:08:21.02,0:08:22.06,Dialogue,Dolan,0,0,0,,Dle primar?
-Dialogue: 99,0:08:22.06,0:08:24.57,Dialogue,Chief,0,0,0,,Ea este Christina.
+Dialogue: 99,0:08:22.06,0:08:24.57,Dialogue,Chief,0,0,0,,Ea este Cristina.
 Dialogue: 99,0:08:24.57,0:08:28.11,Dialogue,Chief,0,0,0,,Va sta în satul nostru pentru o vreme.
 Dialogue: 99,0:08:28.36,0:08:33.37,Dialogue,Chief,0,0,0,,E o domniță de viță nobilă. \NAșa că poartă-te frumos.
-Dialogue: 99,0:08:33.78,0:08:37.25,Dialogue,Christina,0,0,0,,Numele meu este Christina. \NÎncântată de cunoștință.
+Dialogue: 99,0:08:33.78,0:08:37.25,Dialogue,Cristina,0,0,0,,Numele meu este Cristina. \NÎncântată de cunoștință.
 Dialogue: 99,0:08:37.96,0:08:39.54,Dialogue,Dolan,0,0,0,,Eu sunt Dolan.
-Dialogue: 99,0:08:51.84,0:08:57.22,Dialogue,Dolan,0,0,0,,{\i1}Christina, nu? \NPare destul de puternică...
+Dialogue: 99,0:08:51.84,0:08:57.22,Dialogue,Dolan,0,0,0,,{\i1}Cristina, nu? \NPare destul de puternică...
 Dialogue: 99,0:09:02.06,0:09:06.69,Dialogue,Dolan,0,0,0,,{\i1}În sat, iarna riști să mori de frig,
 Dialogue: 99,0:09:06.69,0:09:09.53,Dialogue,Dolan,0,0,0,,{\i1}iar vara este extrem de cald.
 Dialogue: 99,0:09:13.12,0:09:18.66,Dialogue,Dolan,0,0,0,,{\i1}Am fost complet șocat să aflu că oamenii trăiesc într-un mediu atât ostil.
@@ -126,8 +126,8 @@ Dialogue: 99,0:09:36.51,0:09:38.64,Dialogue,Arsena,0,0,0,,Uau, cât de multe.
 Dialogue: 99,0:09:38.64,0:09:39.89,Dialogue,Arsena,0,0,0,,Îți mulțumim.
 Dialogue: 99,0:09:45.48,0:09:48.61,Dialogue,Dolan,0,0,0,,Nimic nu se compară cu mâncarea \Nfăcută de tine, mamă.
 Dialogue: 99,0:09:51.78,0:09:55.95,Dialogue,Golaon,0,0,0,,Dolan, știu că e relaxant să trăiești de unul singur, dar sigur începi să simți și gustul singurătății.
-Dialogue: 99,0:09:56.78,0:10:00.83,Dialogue,Golaon,0,0,0,,De ce nu-ți găsești o soție care să-ți gătească o masă bună, așa cum a făcut Dylan?
-Dialogue: 99,0:10:00.83,0:10:03.21,Dialogue,Dolan,0,0,0,,Și Dylan mă întreabă același lucru.
+Dialogue: 99,0:09:56.78,0:10:00.83,Dialogue,Golaon,0,0,0,,De ce nu-ți găsești o soție care să-ți gătească o masă bună, așa cum a făcut Dilan?
+Dialogue: 99,0:10:00.83,0:10:03.21,Dialogue,Dolan,0,0,0,,Și Dilan mă întreabă același lucru.
 Dialogue: 99,0:10:03.62,0:10:07.00,Dialogue,Dolan,0,0,0,,Dar cred că vreau să mă mai bucur puțin de timpul meu singur.
 Dialogue: 99,0:10:08.09,0:10:11.97,Dialogue,Marco,0,0,0,,Mâine vei merge la acea mlaștină, nu?
 Dialogue: 99,0:10:11.97,0:10:15.47,Dialogue,Dolan,0,0,0,,Da, cea în care locuiau șopârlele.
