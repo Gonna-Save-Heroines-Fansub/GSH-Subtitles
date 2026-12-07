@@ -25,7 +25,7 @@ Style: ED,Shuei Mincho,75,&H00282627,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,90
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Comment: 0,0:00:13.37,0:00:13.41,ED TL,,0,0,0,,{ED first black frame after Celina}
+Comment: 0,0:00:13.37,0:00:13.41,ED TL,,0,0,0,,{ED first black frame after Selina}
 Dialogue: 0,0:00:03.90,0:00:09.07,ED TL,,0,0,0,,{\c&HFFFFFF&\alpha&H20&\blur5\fad(200,200)}Peisajul pe care l-am văzut alături de tine
 Dialogue: 1,0:00:03.90,0:00:09.07,ED TL,,0,0,0,,{\bord0\blur0.5\fad(200,200)}Peisajul pe care l-am văzut alături de tine
 Dialogue: 0,0:00:09.07,0:00:14.33,ED TL,,0,0,0,,{\c&HFFFFFF&\alpha&H20&\blur5\fad(200,200)}Era unul cât se poate de obișnuit

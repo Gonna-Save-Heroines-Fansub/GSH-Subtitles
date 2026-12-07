@@ -39,12 +39,12 @@ Dialogue: 99,0:00:04.30,0:00:05.11,Dialogue,TRAVELER2,0,0,0,,Stai.
 Dialogue: 99,0:00:05.90,0:00:07.11,Dialogue,TRAVELER2,0,0,0,,Se apropie cineva.
 Dialogue: 99,0:00:10.70,0:00:12.70,Dialogue,TRAVELER1,0,0,0,,Hei, domnișoară...
 Dialogue: 99,0:00:12.70,0:00:14.87,Dialogue,TRAVELER1,0,0,0,,Nu știi că e periculos să \Ncălătorești de una singură?
-Dialogue: 99,0:00:15.12,0:00:17.54,Dialogue,CELINA,0,0,0,,O-Oh, voi fi bine.
-Dialogue: 99,0:00:17.54,0:00:20.04,Dialogue,CELINA,0,0,0,,Sunt mai puternică decât par.
-Dialogue: 99,0:00:20.04,0:00:22.63,Dialogue,CELINA,0,0,0,,Apropo, salutare.
-Dialogue: 99,0:00:22.63,0:00:24.50,Dialogue,CELINA,0,0,0,,Nu sunt o ființă periculoasă...
+Dialogue: 99,0:00:15.12,0:00:17.54,Dialogue,SELINA,0,0,0,,O-Oh, voi fi bine.
+Dialogue: 99,0:00:17.54,0:00:20.04,Dialogue,SELINA,0,0,0,,Sunt mai puternică decât par.
+Dialogue: 99,0:00:20.04,0:00:22.63,Dialogue,SELINA,0,0,0,,Apropo, salutare.
+Dialogue: 99,0:00:22.63,0:00:24.50,Dialogue,SELINA,0,0,0,,Nu sunt o ființă periculoasă...
 Dialogue: 99,0:00:26.26,0:00:29.59,Dialogue,TRAVELERS,0,0,0,,O-O lamie!
-Dialogue: 99,0:00:29.59,0:00:33.26,Dialogue,CELINA,0,0,0,,Chiar trebuie să vă \Nsperiați atât de tare?
+Dialogue: 99,0:00:29.59,0:00:33.26,Dialogue,SELINA,0,0,0,,Chiar trebuie să vă \Nsperiați atât de tare?
 Dialogue: 99,0:02:16.87,0:02:18.24,Dialogue,MAGURU,0,0,0,,Poțiunile magice,
 Dialogue: 99,0:02:18.62,0:02:24.00,Dialogue,MAGURU,0,0,0,,spre deosebire de medicina obișnuită, \Nsunt produse folosind ingrediente infuzate cu magie.
 Dialogue: 99,0:02:24.33,0:02:27.21,Dialogue,MAGURU,0,0,0,,Astfel, trebuie să fiți foarte \Natenți când le pregătiți.
@@ -127,63 +127,63 @@ Dialogue: 99,0:06:32.83,0:06:35.17,Dialogue,DOLAN,0,0,0,,{\i1}Prezența pe care 
 Dialogue: 99,0:06:35.17,0:06:37.17,Dialogue,DOLAN,0,0,0,,{\i1}Era sigur a unui monstru.
 Dialogue: 99,0:06:37.54,0:06:39.50,Dialogue,DOLAN,0,0,0,,{\i1}Ba chiar unul familiar.
 Dialogue: 99,0:06:40.59,0:06:43.55,Dialogue,DOLAN,0,0,0,,{\i1}Dar nu ar avea ce să caute aici.
-Dialogue: 99,0:07:00.40,0:07:03.49,Dialogue,DOLAN,0,0,0,,Deci chiar tu erai, Celina.
-Dialogue: 99,0:07:04.03,0:07:05.78,Dialogue,CELINA,0,0,0,,Ce? D-Dolan?!
-Dialogue: 99,0:07:12.45,0:07:15.25,Dialogue,DOLAN,0,0,0,,Ce faci aici, Celina?
-Dialogue: 99,0:07:16.29,0:07:18.04,Dialogue,CELINA,0,0,0,,Dolan... Oh...
-Dialogue: 99,0:07:18.04,0:07:21.05,Dialogue,CELINA,0,0,0,,N-Nu te uita!
+Dialogue: 99,0:07:00.40,0:07:03.49,Dialogue,DOLAN,0,0,0,,Deci chiar tu erai, Selina.
+Dialogue: 99,0:07:04.03,0:07:05.78,Dialogue,SELINA,0,0,0,,Ce? D-Dolan?!
+Dialogue: 99,0:07:12.45,0:07:15.25,Dialogue,DOLAN,0,0,0,,Ce faci aici, Selina?
+Dialogue: 99,0:07:16.29,0:07:18.04,Dialogue,SELINA,0,0,0,,Dolan... Oh...
+Dialogue: 99,0:07:18.04,0:07:21.05,Dialogue,SELINA,0,0,0,,N-Nu te uita!
 Dialogue: 99,0:07:21.05,0:07:23.76,Dialogue,DOLAN,0,0,0,,O priveliște superbă.
 Dialogue: 99,0:07:24.13,0:07:28.93,Dialogue,DOLAN,0,0,0,,Oh, scuze. Nu prea mă pricep \Nîn a-mi alege cuvintele.
-Dialogue: 99,0:07:29.22,0:07:31.18,Dialogue,CELINA,0,0,0,,Închide ochii!
+Dialogue: 99,0:07:29.22,0:07:31.18,Dialogue,SELINA,0,0,0,,Închide ochii!
 Dialogue: 99,0:07:31.18,0:07:34.06,Dialogue,DOLAN,0,0,0,,De ce? Ești foarte frumoasă.
 Dialogue: 99,0:07:34.06,0:07:36.77,Dialogue,DOLAN,0,0,0,,Iar frumusețea ta nu se va diminua dacă cineva te privește.
-Dialogue: 99,0:07:36.77,0:07:38.81,Dialogue,CELINA,0,0,0,,Poate, dar tot e jenant!
-Dialogue: 99,0:07:39.40,0:07:42.94,Dialogue,CELINA,0,0,0,,Cum de poți spune astfel de lucruri cu o față așa serioasă?
-Dialogue: 99,0:07:42.94,0:07:45.49,Dialogue,CELINA,0,0,0,,Nu vrei să ai puțină rușine?
+Dialogue: 99,0:07:36.77,0:07:38.81,Dialogue,SELINA,0,0,0,,Poate, dar tot e jenant!
+Dialogue: 99,0:07:39.40,0:07:42.94,Dialogue,SELINA,0,0,0,,Cum de poți spune astfel de lucruri cu o față așa serioasă?
+Dialogue: 99,0:07:42.94,0:07:45.49,Dialogue,SELINA,0,0,0,,Nu vrei să ai puțină rușine?
 Dialogue: 99,0:07:45.74,0:07:49.91,Dialogue,DOLAN,0,0,0,,E ceva normal să tânjești \Ndupă lucrurile frumoase.
 Dialogue: 99,0:07:49.91,0:07:52.49,Dialogue,DOLAN,0,0,0,,Nu e nimic rușinos în asta.
 Dialogue: 99,0:07:54.79,0:07:58.25,Dialogue,DOLAN,0,0,0,,Îmi cer scuze. Alegerea mea de cuvinte a fost una foarte neinspirată.
-Dialogue: 99,0:07:59.08,0:08:01.25,Dialogue,CELINA,0,0,0,,Gata. Uită de asta.
+Dialogue: 99,0:07:59.08,0:08:01.25,Dialogue,SELINA,0,0,0,,Gata. Uită de asta.
 Dialogue: 99,0:08:01.63,0:08:04.38,Dialogue,DOLAN,0,0,0,,Deci ce faci aici?
 Dialogue: 99,0:08:04.38,0:08:07.26,Dialogue,DOLAN,0,0,0,,Credeam că mergi spre \Nsud în căutarea unui soț.
-Dialogue: 99,0:08:08.55,0:08:11.80,Dialogue,CELINA,0,0,0,,Da, ăsta era planul...
+Dialogue: 99,0:08:08.55,0:08:11.80,Dialogue,SELINA,0,0,0,,Da, ăsta era planul...
 Dialogue: 99,0:08:15.52,0:08:19.19,Dialogue,DOLAN,0,0,0,,Înțeleg. Bănuiesc că majoritatea ar fugi.
 Dialogue: 99,0:08:19.19,0:08:21.52,Dialogue,DOLAN,0,0,0,,Iar acum mă căutai pe mine, nu?
-Dialogue: 99,0:08:22.44,0:08:26.69,Dialogue,CELINA,0,0,0,,Ș-Și eu mă tem de oameni.
-Dialogue: 99,0:08:26.69,0:08:28.78,Dialogue,CELINA,0,0,0,,Dar tot mi-am făcut curaj să-i salut,
-Dialogue: 99,0:08:28.78,0:08:30.70,Dialogue,CELINA,0,0,0,,doar ca ei, apoi, să fugă mâncând pământul.
+Dialogue: 99,0:08:22.44,0:08:26.69,Dialogue,SELINA,0,0,0,,Ș-Și eu mă tem de oameni.
+Dialogue: 99,0:08:26.69,0:08:28.78,Dialogue,SELINA,0,0,0,,Dar tot mi-am făcut curaj să-i salut,
+Dialogue: 99,0:08:28.78,0:08:30.70,Dialogue,SELINA,0,0,0,,doar ca ei, apoi, să fugă mâncând pământul.
 Dialogue: 99,0:08:32.87,0:08:37.37,Dialogue,DOLAN,0,0,0,,Și eu speram să te revăd, \Ndeci mă bucur că ești aici.
-Dialogue: 99,0:08:38.04,0:08:39.54,Dialogue,CELINA,0,0,0,,Serios?
+Dialogue: 99,0:08:38.04,0:08:39.54,Dialogue,SELINA,0,0,0,,Serios?
 Dialogue: 99,0:08:39.92,0:08:43.75,Dialogue,DOLAN,0,0,0,,Da. Voi face tot ce pot ca să te ajut.
 Dialogue: 99,0:08:45.05,0:08:49.18,Dialogue,DOLAN,0,0,0,,Hm, cred că asta ar fi o idee bună.
-Dialogue: 99,0:08:50.38,0:08:51.97,Dialogue,CELINA,0,0,0,,Ce vrei să spui?
-Dialogue: 99,0:08:52.64,0:08:56.14,Dialogue,DOLAN,0,0,0,,Ai vrea să locuim împreună? \NCe părere ai, Celina?
-Dialogue: 99,0:08:56.64,0:08:57.48,Dialogue,CELINA,0,0,0,,Ce?
-Dialogue: 99,0:08:58.06,0:09:00.44,Dialogue,CELINA,0,0,0,,Ce?!
-Dialogue: 99,0:09:01.48,0:09:04.65,Dialogue,CELINA,0,0,0,,Eu? Să trăiesc în satul tău?
+Dialogue: 99,0:08:50.38,0:08:51.97,Dialogue,SELINA,0,0,0,,Ce vrei să spui?
+Dialogue: 99,0:08:52.64,0:08:56.14,Dialogue,DOLAN,0,0,0,,Ai vrea să locuim împreună? \NCe părere ai, Selina?
+Dialogue: 99,0:08:56.64,0:08:57.48,Dialogue,SELINA,0,0,0,,Ce?
+Dialogue: 99,0:08:58.06,0:09:00.44,Dialogue,SELINA,0,0,0,,Ce?!
+Dialogue: 99,0:09:01.48,0:09:04.65,Dialogue,SELINA,0,0,0,,Eu? Să trăiesc în satul tău?
 Dialogue: 99,0:09:04.65,0:09:07.90,Dialogue,DOLAN,0,0,0,,Am un plan care va \Nface acest lucru posibil.
-Dialogue: 99,0:09:08.15,0:09:11.45,Dialogue,CELINA,0,0,0,,D-Dar sunt un monstru, știi?
-Dialogue: 99,0:09:11.45,0:09:14.16,Dialogue,CELINA,0,0,0,,Oamenii din sat se vor speria de mine.
+Dialogue: 99,0:09:08.15,0:09:11.45,Dialogue,SELINA,0,0,0,,D-Dar sunt un monstru, știi?
+Dialogue: 99,0:09:11.45,0:09:14.16,Dialogue,SELINA,0,0,0,,Oamenii din sat se vor speria de mine.
 Dialogue: 99,0:09:14.45,0:09:17.87,Dialogue,DOLAN,0,0,0,,Oh, sunt multe ființe care sunt doar pe jumătate om în sat.
 Dialogue: 99,0:09:18.37,0:09:20.00,Dialogue,DOLAN,0,0,0,,Fac parte din comunitatea noastră.
-Dialogue: 99,0:09:20.29,0:09:22.67,Dialogue,CELINA,0,0,0,,D-Dar eu sunt o lamie...
+Dialogue: 99,0:09:20.29,0:09:22.67,Dialogue,SELINA,0,0,0,,D-Dar eu sunt o lamie...
 Dialogue: 99,0:09:23.13,0:09:26.05,Dialogue,DOLAN,0,0,0,,Desigur, vor fi prudenți cu tine la început,
 Dialogue: 99,0:09:26.05,0:09:30.42,Dialogue,DOLAN,0,0,0,,dar cu personalitatea ta \Nblândă și puterile tale de lamie,
 Dialogue: 99,0:09:30.42,0:09:33.05,Dialogue,DOLAN,0,0,0,,te vor primi cu brațele \Ndeschise cât ai zice pește.
-Dialogue: 99,0:09:34.01,0:09:37.93,Dialogue,CELINA,0,0,0,,Pot... fi prietenă cu oamenii?
+Dialogue: 99,0:09:34.01,0:09:37.93,Dialogue,SELINA,0,0,0,,Pot... fi prietenă cu oamenii?
 Dialogue: 99,0:09:38.81,0:09:42.69,Dialogue,DOLAN,0,0,0,,Și cred că prezența ta în sat îmi va face viața mult mai frumoasă.
 Dialogue: 99,0:09:42.69,0:09:46.07,Dialogue,DOLAN,0,0,0,,{\i1}Hm? De ce sună de parcă o curtez?
-Dialogue: 99,0:09:46.07,0:09:50.57,Dialogue,CELINA,0,0,0,,Ș-Și eu cred mă voi simți \Nbine alături de tine!
-Dialogue: 99,0:09:50.57,0:09:53.16,Dialogue,CELINA,0,0,0,,Ar fi minunat dacă asta \Nar deveni realitate.
-Dialogue: 99,0:09:53.74,0:09:55.32,Dialogue,CELINA,0,0,0,,Pe lângă asta...
+Dialogue: 99,0:09:46.07,0:09:50.57,Dialogue,SELINA,0,0,0,,Ș-Și eu cred mă voi simți \Nbine alături de tine!
+Dialogue: 99,0:09:50.57,0:09:53.16,Dialogue,SELINA,0,0,0,,Ar fi minunat dacă asta \Nar deveni realitate.
+Dialogue: 99,0:09:53.74,0:09:55.32,Dialogue,SELINA,0,0,0,,Pe lângă asta...
 Dialogue: 99,0:09:55.95,0:09:56.99,Dialogue,DOLAN,0,0,0,,Pe lângă asta?
-Dialogue: 99,0:09:57.83,0:10:00.83,Dialogue,CELINA,0,0,0,,Mai am un motiv pentru care te căutam.
-Dialogue: 99,0:10:00.83,0:10:06.67,Dialogue,CELINA,0,0,0,,Speram să îți mai împarți \Ndin energia ta vitală cu mine.
+Dialogue: 99,0:09:57.83,0:10:00.83,Dialogue,SELINA,0,0,0,,Mai am un motiv pentru care te căutam.
+Dialogue: 99,0:10:00.83,0:10:06.67,Dialogue,SELINA,0,0,0,,Speram să îți mai împarți \Ndin energia ta vitală cu mine.
 Dialogue: 99,0:10:06.92,0:10:09.92,Dialogue,DOLAN,0,0,0,,O, mă bucur că ți-a plăcut.
-Dialogue: 99,0:10:10.34,0:10:14.68,Dialogue,CELINA,0,0,0,,Nu am mai gustat o energie vitală atât de bună și hrănitoare până acum.
+Dialogue: 99,0:10:10.34,0:10:14.68,Dialogue,SELINA,0,0,0,,Nu am mai gustat o energie vitală atât de bună și hrănitoare până acum.
 Dialogue: 99,0:10:14.97,0:10:18.97,Dialogue,DOLAN,0,0,0,,Vei avea parte de ea oricând dorești după ce vom începe să locuim împreună.
 Dialogue: 99,0:10:18.97,0:10:20.06,Dialogue,DOLAN,0,0,0,,Exact așa...
-Dialogue: 99,0:10:31.03,0:10:33.11,Dialogue,CELINA,0,0,0,,E așa de bună...
+Dialogue: 99,0:10:31.03,0:10:33.11,Dialogue,SELINA,0,0,0,,E așa de bună...
 Dialogue: 99,0:10:34.78,0:10:37.53,Dialogue,DOLAN,0,0,0,,Îți voi spune acum planul meu.
 Dialogue: 99,0:10:44.54,0:10:46.71,Dialogue,SOLDIER 1,0,0,0,,S-a întâmplat din nou, căpitane.
 Dialogue: 99,0:10:46.71,0:10:50.09,Dialogue,BALAN,0,0,0,,Hm... Sunt deja trei zile la rând.
@@ -208,7 +208,7 @@ Dialogue: 99,0:11:44.81,0:11:49.19,Dialogue,VILLAGE CHIEF,0,0,0,,Iar acest sat a
 Dialogue: 99,0:11:49.19,0:11:52.52,Dialogue,VILLAGE CHIEF,0,0,0,,Sugerez să cerem întăriri din capitală.
 Dialogue: 99,0:11:52.52,0:11:55.28,Dialogue,BALAN,0,0,0,,În acest caz, ar trebui să \Ntrimitem un mesager de îndată.
 Dialogue: 99,0:11:59.66,0:12:04.29,Dialogue,DOLAN,0,0,0,,{\i1}Nu știam că există o barieră socială așa de mare între oameni și monștri.
-Dialogue: 99,0:12:05.12,0:12:08.96,Dialogue,DOLAN,0,0,0,,{\i1}Dar ar trebui să înțeleagă odată ce vor ajunge s-o cunoască pe Celina...
+Dialogue: 99,0:12:05.12,0:12:08.96,Dialogue,DOLAN,0,0,0,,{\i1}Dar ar trebui să înțeleagă odată ce vor ajunge s-o cunoască pe Selina...
 Dialogue: 99,0:12:08.96,0:12:10.67,Dialogue,MAGURU,0,0,0,,Nu vă mai panicați așa!
 Dialogue: 99,0:12:11.04,0:12:16.51,Dialogue,MAGURU,0,0,0,,Balan, e evident pentru toată lumea cât de mult ții la acest sat.
 Dialogue: 99,0:12:16.51,0:12:18.22,Dialogue,MAGURU,0,0,0,,Iar noi îți suntem recunoscători.
@@ -226,13 +226,13 @@ Dialogue: 99,0:12:59.26,0:13:02.14,Dialogue,VILLAGE CHIEF,0,0,0,,Și ce spune, M
 Dialogue: 99,0:13:02.80,0:13:07.60,Dialogue,MAGURU,0,0,0,,„Apariția unui șarpe va aduce noroc.”
 Dialogue: 99,0:13:07.89,0:13:11.69,Dialogue,MAGURU,0,0,0,,Ar trebui să așteptăm și \Nsă vedem ce se va întâmpla.
 Dialogue: 99,0:13:17.90,0:13:22.66,Dialogue,DOLAN,0,0,0,,Grozav. Acum putem trece \Nla faza finală a planului.
-Dialogue: 99,0:13:23.03,0:13:26.29,Dialogue,CELINA,0,0,0,,Faza finală?
+Dialogue: 99,0:13:23.03,0:13:26.29,Dialogue,SELINA,0,0,0,,Faza finală?
 Dialogue: 99,0:13:26.49,0:13:27.41,Dialogue,DOLAN,0,0,0,,Da.
 Dialogue: 99,0:13:27.79,0:13:31.12,Dialogue,DOLAN,0,0,0,,Sătenii nu mai sunt la fel de îngrijorați.
 Dialogue: 99,0:13:31.12,0:13:34.13,Dialogue,DOLAN,0,0,0,,Și nici formarea unui grup, care să te elimine, nu pare să mai aibă loc.
-Dialogue: 99,0:13:34.54,0:13:38.30,Dialogue,DOLAN,0,0,0,,Strategia ofrandelor a funcționat. \NBună treabă, Celina.
-Dialogue: 99,0:13:38.63,0:13:41.88,Dialogue,CELINA,0,0,0,,O, nu, eu doar am făcut ce mi-ai spus.
-Dialogue: 99,0:13:41.88,0:13:45.05,Dialogue,CELINA,0,0,0,,Ba chiar m-ai ajutat și la vânătoare.
+Dialogue: 99,0:13:34.54,0:13:38.30,Dialogue,DOLAN,0,0,0,,Strategia ofrandelor a funcționat. \NBună treabă, Selina.
+Dialogue: 99,0:13:38.63,0:13:41.88,Dialogue,SELINA,0,0,0,,O, nu, eu doar am făcut ce mi-ai spus.
+Dialogue: 99,0:13:41.88,0:13:45.05,Dialogue,SELINA,0,0,0,,Ba chiar m-ai ajutat și la vânătoare.
 Dialogue: 99,0:13:45.26,0:13:47.39,Dialogue,DOLAN,0,0,0,,Orice pentru tine.
 Dialogue: 99,0:13:47.39,0:13:50.31,Dialogue,DOLAN,0,0,0,,Oricum, mai sunt doar \Ncâțiva pași mici de făcut.
 Dialogue: 99,0:13:50.93,0:13:53.56,Dialogue,DOLAN,0,0,0,,Îți voi spune acum ce \Nvom face în continuare.
@@ -256,23 +256,23 @@ Dialogue: 99,0:14:43.57,0:14:44.95,Dialogue,LETICIA,0,0,0,,{\an8}oferă-le acest
 Dialogue: 99,0:14:44.95,0:14:47.91,Dialogue,DOLAN,0,0,0,,{\i1}Poate folosi miracole de vindecare ceea ce o face o persoană importantă.
 Dialogue: 99,0:14:45.61,0:14:47.91,Dialogue,LETICIA,0,0,0,,{\an8}binecuvântarea și protecția ta.
 Dialogue: 99,0:14:48.33,0:14:51.66,Dialogue,DOLAN,0,0,0,,{\i1}Dar e considerată și mesagerul zeiței.
-Dialogue: 99,0:14:51.66,0:14:56.04,Dialogue,DOLAN,0,0,0,,{\i1}Dacă nu avem grijă, ar putea s-o numească ființă răuvoitoare pe Celina.
-Dialogue: 99,0:14:56.33,0:14:59.04,Dialogue,DOLAN,0,0,0,,{\i1}Acum totul depinde de tine, Celina. \NDacă totul va decurge bine,
+Dialogue: 99,0:14:51.66,0:14:56.04,Dialogue,DOLAN,0,0,0,,{\i1}Dacă nu avem grijă, ar putea s-o numească ființă răuvoitoare pe Selina.
+Dialogue: 99,0:14:56.33,0:14:59.04,Dialogue,DOLAN,0,0,0,,{\i1}Acum totul depinde de tine, Selina. \NDacă totul va decurge bine,
 Dialogue: 99,0:14:59.04,0:15:01.76,Dialogue,DOLAN,0,0,0,,{\i1}vei face parte din sat cât ai clipi.
-Dialogue: 99,0:15:02.76,0:15:05.09,Dialogue,CELINA,0,0,0,,Am niște emoții așa de mari...
-Dialogue: 99,0:15:05.55,0:15:08.55,Dialogue,CELINA,0,0,0,,Trebuie să te salvez?
+Dialogue: 99,0:15:02.76,0:15:05.09,Dialogue,SELINA,0,0,0,,Am niște emoții așa de mari...
+Dialogue: 99,0:15:05.55,0:15:08.55,Dialogue,SELINA,0,0,0,,Trebuie să te salvez?
 Dialogue: 99,0:15:09.64,0:15:10.68,Dialogue,DOLAN,0,0,0,,Exact.
 Dialogue: 99,0:15:10.68,0:15:15.06,Dialogue,DOLAN,0,0,0,,Antrenamentul de mâine va avea loc în teritoriul iepurilor străpungători.
 Dialogue: 99,0:15:15.52,0:15:17.98,Dialogue,DOLAN,0,0,0,,Voi intra intenționat în vizuina lor.
 Dialogue: 99,0:15:17.98,0:15:20.57,Dialogue,DOLAN,0,0,0,,Când îți voi da semnalul, \Nvino și salvează-mă.
 Dialogue: 99,0:15:20.82,0:15:24.53,Dialogue,DOLAN,0,0,0,,Când sătenii te vor vedea făcând asta, \Nnu te vor percepe ca pe un monstru rău.
-Dialogue: 99,0:15:25.32,0:15:28.99,Dialogue,CELINA,0,0,0,,{\i1}Oare a venit momentul? Dar acum?
+Dialogue: 99,0:15:25.32,0:15:28.99,Dialogue,SELINA,0,0,0,,{\i1}Oare a venit momentul? Dar acum?
 Dialogue: 99,0:15:29.70,0:15:32.62,Dialogue,BALAN,0,0,0,,Acum, eu și cu Malida vom conduce fiecare câte un grup.
 Dialogue: 99,0:15:33.87,0:15:34.83,Dialogue,BALAN,0,0,0,,Ce s-a întâmplat?!
 Dialogue: 99,0:15:35.75,0:15:37.96,Dialogue,SOLDIER 1,0,0,0,,Căpitane! E-E aici!
 Dialogue: 99,0:15:37.96,0:15:40.71,Dialogue,BALAN,0,0,0,,Lamia? Toată lumea, fiți pe fază!
-Dialogue: 99,0:15:41.00,0:15:44.09,Dialogue,DOLAN,0,0,0,,{\i1}Celina? Dar nu i-am dat semnalul încă!
-Dialogue: 99,0:15:44.09,0:15:47.09,Dialogue,CELINA,0,0,0,,{\i1}Ce? O altă lamie?!
+Dialogue: 99,0:15:41.00,0:15:44.09,Dialogue,DOLAN,0,0,0,,{\i1}Selina? Dar nu i-am dat semnalul încă!
+Dialogue: 99,0:15:44.09,0:15:47.09,Dialogue,SELINA,0,0,0,,{\i1}Ce? O altă lamie?!
 Dialogue: 99,0:15:47.72,0:15:49.97,Dialogue,DOLAN,0,0,0,,{\i1}Nu, această prezență aparține...
 Dialogue: 99,0:15:49.97,0:15:52.85,Dialogue,SOLDIER 1,0,0,0,,Nu! Nu e o lamie!
 Dialogue: 99,0:15:54.56,0:15:56.14,Dialogue,SOLDIER 1,0,0,0,,Ci un urs cu armură!
@@ -284,26 +284,26 @@ Dialogue: 99,0:16:09.95,0:16:11.33,Dialogue,BALAN,0,0,0,,Stați la distanță!
 Dialogue: 99,0:16:19.17,0:16:20.08,Dialogue,BALAN,0,0,0,,Tauro!
 Dialogue: 99,0:16:20.38,0:16:22.00,Dialogue,TAURO,0,0,0,,T-Tati...
 Dialogue: 99,0:16:23.92,0:16:27.47,Dialogue,DOLAN,0,0,0,,S-a zis cu el dacă nu-mi \Nfolosesc puterile de dragon, nu?
-Dialogue: 99,0:16:27.47,0:16:28.47,Dialogue,CELINA,0,0,0,,Ai grijă!
+Dialogue: 99,0:16:27.47,0:16:28.47,Dialogue,SELINA,0,0,0,,Ai grijă!
 Dialogue: 99,0:16:28.47,0:16:29.22,Dialogue,DOLAN,0,0,0,,Ce?!
-Dialogue: 99,0:16:35.10,0:16:36.60,Dialogue,DOLAN,0,0,0,,Celina!
+Dialogue: 99,0:16:35.10,0:16:36.60,Dialogue,DOLAN,0,0,0,,Selina!
 Dialogue: 99,0:16:36.60,0:16:38.35,Dialogue,BALAN,0,0,0,,C-Ce se petrece aici?
 Dialogue: 99,0:16:38.69,0:16:40.35,Dialogue,MALIDA,0,0,0,,Lamia i-a salvat?
-Dialogue: 99,0:16:41.02,0:16:42.69,Dialogue,CELINA,0,0,0,,Ești în siguranță acum...
+Dialogue: 99,0:16:41.02,0:16:42.69,Dialogue,SELINA,0,0,0,,Ești în siguranță acum...
 Dialogue: 99,0:16:44.19,0:16:45.98,Dialogue,TAURO,0,0,0,,D-Domnișoară...
-Dialogue: 99,0:16:48.86,0:16:50.78,Dialogue,CELINA,0,0,0,,Întoarce-te în pădure.
+Dialogue: 99,0:16:48.86,0:16:50.78,Dialogue,SELINA,0,0,0,,Întoarce-te în pădure.
 Dialogue: 99,0:17:02.08,0:17:05.42,Dialogue,MALIDA,0,0,0,,Ursul cu armură... \Nse întoarce în pădure.
 Dialogue: 99,0:17:05.42,0:17:08.72,Dialogue,LETICIA,0,0,0,,Aceia trebuie să fie ochii blestemați. Dețin o putere așa de mare...
-Dialogue: 99,0:17:09.13,0:17:11.05,Dialogue,CELINA,0,0,0,,Ești în regulă?
+Dialogue: 99,0:17:09.13,0:17:11.05,Dialogue,SELINA,0,0,0,,Ești în regulă?
 Dialogue: 99,0:17:11.05,0:17:12.43,Dialogue,TAURO,0,0,0,,D-Da.
-Dialogue: 99,0:17:12.43,0:17:13.80,Dialogue,CELINA,0,0,0,,Dar tu, Dolan?
-Dialogue: 99,0:17:14.43,0:17:17.47,Dialogue,DOLAN,0,0,0,,Nu am pățit nimic. Dar tu, Celina?
+Dialogue: 99,0:17:12.43,0:17:13.80,Dialogue,SELINA,0,0,0,,Dar tu, Dolan?
+Dialogue: 99,0:17:14.43,0:17:17.47,Dialogue,DOLAN,0,0,0,,Nu am pățit nimic. Dar tu, Selina?
 Dialogue: 99,0:17:20.35,0:17:23.36,Dialogue,BALAN,0,0,0,,Lamie, îndepărtează-te \Nde Tauro și Dolan!
 Dialogue: 99,0:17:25.07,0:17:26.86,Dialogue,DOLAN,0,0,0,,Du-te la ei, Tauro.
 Dialogue: 99,0:17:26.86,0:17:29.78,Dialogue,TAURO,0,0,0,,Ce? B-Bine...
 Dialogue: 99,0:17:34.24,0:17:36.24,Dialogue,BALAN,0,0,0,,Vino și tu aici, Dolan.
 Dialogue: 99,0:17:38.50,0:17:42.75,Dialogue,DOLAN,0,0,0,,Ea mi-a salvat viața. \NVă rog să nu o răniți.
-Dialogue: 99,0:17:42.75,0:17:45.13,Dialogue,CELINA,0,0,0,,Oh, nu-ți face griji pentru mine...
+Dialogue: 99,0:17:42.75,0:17:45.13,Dialogue,SELINA,0,0,0,,Oh, nu-ți face griji pentru mine...
 Dialogue: 99,0:17:45.13,0:17:48.55,Dialogue,MALIDA,0,0,0,,Da, pare să-i fi salvat pe Dolan și Tauro.
 Dialogue: 99,0:17:48.55,0:17:50.92,Dialogue,BALAN,0,0,0,,Dar lamiile sunt monștri periculoși.
 Dialogue: 99,0:17:50.92,0:17:54.64,Dialogue,BALAN,0,0,0,,Nu o pot lăsa să umble liberă. \NSiguranța satului e responsabilitatea mea.
@@ -311,23 +311,23 @@ Dialogue: 99,0:17:55.05,0:17:58.10,Dialogue,DOLAN,0,0,0,,Am fost învățat să 
 Dialogue: 99,0:17:58.10,0:18:00.14,Dialogue,DOLAN,0,0,0,,Așa că nu mă voi mișca de aici.
 Dialogue: 99,0:18:02.35,0:18:03.35,Dialogue,BALAN,0,0,0,,Lamie!
 Dialogue: 99,0:18:03.77,0:18:08.23,Dialogue,BALAN,0,0,0,,Tu ești cea care lăsa ofrandele \Nde la marginea satului?
-Dialogue: 99,0:18:08.48,0:18:10.82,Dialogue,CELINA,0,0,0,,Da, așa este.
-Dialogue: 99,0:18:10.82,0:18:11.99,Dialogue,CELINA,0,0,0,,Eu am {\i1}fust{\i0}.
-Dialogue: 99,0:18:13.49,0:18:14.49,Dialogue,CELINA,0,0,0,,M-am bâlbâit.
+Dialogue: 99,0:18:08.48,0:18:10.82,Dialogue,SELINA,0,0,0,,Da, așa este.
+Dialogue: 99,0:18:10.82,0:18:11.99,Dialogue,SELINA,0,0,0,,Eu am {\i1}fust{\i0}.
+Dialogue: 99,0:18:13.49,0:18:14.49,Dialogue,SELINA,0,0,0,,M-am bâlbâit.
 Dialogue: 99,0:18:14.82,0:18:16.49,Dialogue,MALIDA,0,0,0,,S-S-a bâlbâit...
 Dialogue: 99,0:18:20.20,0:18:22.75,Dialogue,BALAN,0,0,0,,D-De ce?
 Dialogue: 99,0:18:22.75,0:18:25.25,Dialogue,BALAN,0,0,0,,Și de ce i-ai salvat pe Tauro și Dolan?
-Dialogue: 99,0:18:25.75,0:18:28.50,Dialogue,CELINA,0,0,0,,Eu sunt lamia Celina.
-Dialogue: 99,0:18:30.05,0:18:33.84,Dialogue,CELINA,0,0,0,,Și vreau să vă cer ceva! Vă rog să mă lăsați să locuiesc în satul vostru!
-Dialogue: 99,0:18:33.84,0:18:38.60,Dialogue,CELINA,0,0,0,,Am urmat regulile speciei mele și am pornit într-o călătorie, părăsindu-mi casa părintească.
-Dialogue: 99,0:18:38.93,0:18:43.10,Dialogue,CELINA,0,0,0,,Dar singurătatea pe care am simțit-o în călătoria mea a fost mult mai copleșitoare decât m-aș fi imaginat.
-Dialogue: 99,0:18:43.48,0:18:45.19,Dialogue,CELINA,0,0,0,,Nu vă cer să mă lăsați \Nsă stau pentru totdeauna.
-Dialogue: 99,0:18:45.19,0:18:49.02,Dialogue,CELINA,0,0,0,,Ci doar pentru o vreme!
-Dialogue: 99,0:18:51.57,0:18:55.95,Dialogue,CELINA,0,0,0,,Și i-am salvat pe Do... pe ei doi
-Dialogue: 99,0:18:55.95,0:18:59.99,Dialogue,CELINA,0,0,0,,deoarece familiile lor ar fi fost foarte triste dacă și-ar fi pierdut viața.
-Dialogue: 99,0:19:00.91,0:19:05.92,Dialogue,CELINA,0,0,0,,Tatăl meu este om ca și voi, \Niar el și mama mea se iubesc foarte mult.
-Dialogue: 99,0:19:05.92,0:19:09.13,Dialogue,CELINA,0,0,0,,Deci nu am nicio intenție \Nde a răni oameni.
-Dialogue: 99,0:19:10.17,0:19:12.05,Dialogue,CELINA,0,0,0,,Vă rog să-mi permiteți să \Nlocuiesc alături de voi!
+Dialogue: 99,0:18:25.75,0:18:28.50,Dialogue,SELINA,0,0,0,,Eu sunt lamia Selina.
+Dialogue: 99,0:18:30.05,0:18:33.84,Dialogue,SELINA,0,0,0,,Și vreau să vă cer ceva! Vă rog să mă lăsați să locuiesc în satul vostru!
+Dialogue: 99,0:18:33.84,0:18:38.60,Dialogue,SELINA,0,0,0,,Am urmat regulile speciei mele și am pornit într-o călătorie, părăsindu-mi casa părintească.
+Dialogue: 99,0:18:38.93,0:18:43.10,Dialogue,SELINA,0,0,0,,Dar singurătatea pe care am simțit-o în călătoria mea a fost mult mai copleșitoare decât m-aș fi imaginat.
+Dialogue: 99,0:18:43.48,0:18:45.19,Dialogue,SELINA,0,0,0,,Nu vă cer să mă lăsați \Nsă stau pentru totdeauna.
+Dialogue: 99,0:18:45.19,0:18:49.02,Dialogue,SELINA,0,0,0,,Ci doar pentru o vreme!
+Dialogue: 99,0:18:51.57,0:18:55.95,Dialogue,SELINA,0,0,0,,Și i-am salvat pe Do... pe ei doi
+Dialogue: 99,0:18:55.95,0:18:59.99,Dialogue,SELINA,0,0,0,,deoarece familiile lor ar fi fost foarte triste dacă și-ar fi pierdut viața.
+Dialogue: 99,0:19:00.91,0:19:05.92,Dialogue,SELINA,0,0,0,,Tatăl meu este om ca și voi, \Niar el și mama mea se iubesc foarte mult.
+Dialogue: 99,0:19:05.92,0:19:09.13,Dialogue,SELINA,0,0,0,,Deci nu am nicio intenție \Nde a răni oameni.
+Dialogue: 99,0:19:10.17,0:19:12.05,Dialogue,SELINA,0,0,0,,Vă rog să-mi permiteți să \Nlocuiesc alături de voi!
 Dialogue: 99,0:19:12.63,0:19:15.18,Dialogue,SOLDIER 2,0,0,0,,Nu pare înfricoșătoare deloc.
 Dialogue: 99,0:19:15.18,0:19:16.93,Dialogue,SOLDIER 4,0,0,0,,Ba chiar e destul de drăguță.
 Dialogue: 99,0:19:17.26,0:19:20.47,Dialogue,MALIDA,0,0,0,,Deci previziunea lui \NMaguru s-a adeverit, nu?
@@ -346,33 +346,33 @@ Dialogue: 99,0:19:58.47,0:20:01.39,Dialogue,LETICIA,0,0,0,,Este un copil al natu
 Dialogue: 99,0:20:01.39,0:20:03.60,Dialogue,LETICIA,0,0,0,,Trăiți în armonie alături de ea.” \NAsta mi-a spus.
 Dialogue: 99,0:20:04.18,0:20:11.27,Dialogue,LETICIA,0,0,0,,Îți ții ochii închiși ca să nu \Nne temem de puterea lor, nu?
 Dialogue: 99,0:20:12.57,0:20:16.70,Dialogue,LETICIA,0,0,0,,Îi poți deschide acum, lamie blândă.
-Dialogue: 99,0:20:17.07,0:20:19.45,Dialogue,CELINA,0,0,0,,Vă mulțumesc...
+Dialogue: 99,0:20:17.07,0:20:19.45,Dialogue,SELINA,0,0,0,,Vă mulțumesc...
 Dialogue: 99,0:20:21.32,0:20:24.33,Dialogue,DOLAN,0,0,0,,E de rău. Trebuie s-o ducem în sat!
 Dialogue: 99,0:20:24.33,0:20:26.91,Dialogue,BALAN,0,0,0,,A-Am înțeles! Să ne grăbim!
-Dialogue: 99,0:20:31.59,0:20:34.96,Dialogue,CELINA,0,0,0,,Casa mea?
+Dialogue: 99,0:20:31.59,0:20:34.96,Dialogue,SELINA,0,0,0,,Casa mea?
 Dialogue: 99,0:20:34.96,0:20:37.97,Dialogue,BALAN,0,0,0,,Da, dar sunt sigur că oamenii \Nși lamiile au nevoi diferite.
 Dialogue: 99,0:20:38.34,0:20:40.55,Dialogue,BALAN,0,0,0,,Mergi înăuntru și spune-ne \Ndacă mai ai nevoie de ceva.
-Dialogue: 99,0:20:41.93,0:20:43.89,Dialogue,AIRI,0,0,0,,Nu e minunat, Celina?
-Dialogue: 99,0:20:43.89,0:20:44.72,Dialogue,CELINA,0,0,0,,Da!
-Dialogue: 99,0:21:07.87,0:21:09.50,Dialogue,CELINA,0,0,0,,Așa de moale.
+Dialogue: 99,0:20:41.93,0:20:43.89,Dialogue,AIRI,0,0,0,,Nu e minunat, Selina?
+Dialogue: 99,0:20:43.89,0:20:44.72,Dialogue,SELINA,0,0,0,,Da!
+Dialogue: 99,0:21:07.87,0:21:09.50,Dialogue,SELINA,0,0,0,,Așa de moale.
 Dialogue: 99,0:21:10.04,0:21:14.00,Dialogue,MALIDA,0,0,0,,Pernele au fost ideea căpitanului Balan.
 Dialogue: 99,0:21:15.09,0:21:17.21,Dialogue,AIRI,0,0,0,,Pare să-i placă, nu-i așa?
-Dialogue: 99,0:21:18.01,0:21:22.84,Dialogue,CELINA,0,0,0,,Vă mulțumesc că mi-ați oferit \No casă atât de primitoare.
+Dialogue: 99,0:21:18.01,0:21:22.84,Dialogue,SELINA,0,0,0,,Vă mulțumesc că mi-ați oferit \No casă atât de primitoare.
 Dialogue: 99,0:21:23.18,0:21:27.47,Dialogue,BALAN,0,0,0,,Îmi cer scuze că mi-am \Nîndreptat sabia spre tine.
 Dialogue: 99,0:21:28.10,0:21:30.73,Dialogue,BALAN,0,0,0,,I-ai salvat viața fiului meu.
 Dialogue: 99,0:21:30.73,0:21:33.36,Dialogue,BALAN,0,0,0,,Permite-mi să-ți mulțumesc pentru asta.
 Dialogue: 99,0:21:33.94,0:21:35.36,Dialogue,BALAN,0,0,0,,Îți sunt cu adevărat recunoscător.
-Dialogue: 99,0:21:36.02,0:21:38.36,Dialogue,CELINA,0,0,0,,N-Nu e nevoie să-ți pleci capul!
+Dialogue: 99,0:21:36.02,0:21:38.36,Dialogue,SELINA,0,0,0,,N-Nu e nevoie să-ți pleci capul!
 Dialogue: 99,0:21:38.65,0:21:42.11,Dialogue,AIRI,0,0,0,,Nu știm prea multe despre lamii,
 Dialogue: 99,0:21:42.11,0:21:44.49,Dialogue,AIRI,0,0,0,,deci sunt sigură că există multe lucruri pe care le putem învăța.
-Dialogue: 99,0:21:44.49,0:21:47.37,Dialogue,AIRI,0,0,0,,Abia așteptăm să te cunoaștem, Celina.
-Dialogue: 99,0:21:47.66,0:21:52.46,Dialogue,CELINA,0,0,0,,O, nici eu nu știu foarte multe \Nlucruri despre oameni.
-Dialogue: 99,0:21:52.46,0:21:54.38,Dialogue,CELINA,0,0,0,,Deci și eu abia aștept să vă cunosc.
+Dialogue: 99,0:21:44.49,0:21:47.37,Dialogue,AIRI,0,0,0,,Abia așteptăm să te cunoaștem, Selina.
+Dialogue: 99,0:21:47.66,0:21:52.46,Dialogue,SELINA,0,0,0,,O, nici eu nu știu foarte multe \Nlucruri despre oameni.
+Dialogue: 99,0:21:52.46,0:21:54.38,Dialogue,SELINA,0,0,0,,Deci și eu abia aștept să vă cunosc.
 Dialogue: 99,0:21:54.75,0:21:58.76,Dialogue,DOLAN,0,0,0,,Haide să ne înțelegem cât mai bine acum că suntem vecini.
 Dialogue: 99,0:22:02.76,0:22:06.14,Dialogue,DOLAN,0,0,0,,Numele meu este Dolan. Al tău?
-Dialogue: 99,0:22:09.18,0:22:11.23,Dialogue,CELINA,0,0,0,,C-Celina.
-Dialogue: 99,0:22:17.07,0:22:20.11,Dialogue,DOLAN,0,0,0,,Bun-venit în satul Verun, Celina.
-Dialogue: 99,0:22:22.20,0:22:23.45,Dialogue,CELINA,0,0,0,,Mulțumesc!
+Dialogue: 99,0:22:09.18,0:22:11.23,Dialogue,SELINA,0,0,0,,C-Selina.
+Dialogue: 99,0:22:17.07,0:22:20.11,Dialogue,DOLAN,0,0,0,,Bun-venit în satul Verun, Selina.
+Dialogue: 99,0:22:22.20,0:22:23.45,Dialogue,SELINA,0,0,0,,Mulțumesc!
 Dialogue: 99,0:24:04.84,0:24:07.93,Dialogue,AIRI,0,0,0,,Obiectul norocos din această \Nsăptămână este rechinul mic!
 Dialogue: 99,0:24:07.93,0:24:09.76,Dialogue,AIRI,0,0,0,,Ne vedem săptămâna viitoare!
 Dialogue: 0,0:00:54.58,0:00:54.63,DedzuyaSigns,,0,0,0,,{\pos(780.58,75.87)\fscx176.2\fscy176.2\frz4.282\fax-0.08\fnHeuristica\b1\bord13.22\3c&HFFFFFF&\alpha&HF5&\1a&HFF&\blur6.63}Adio, viață de dragon.
@@ -756,7 +756,7 @@ Dialogue: 0,0:01:57.89,0:02:04.39,OP,,0,0,0,,{\bord2.5\shad2.5\3c&HFFFFFF&\4c&HF
 Dialogue: 1,0:01:57.89,0:02:04.39,OP,,0,0,0,,{\bord2.5\c&H000000&\blur0.6\fad(0,300)}habataite ikou discover a whole new world
 Dialogue: 2,0:01:57.89,0:02:04.39,OP,,0,0,0,,{\bord0\c&H4952FB&\blur0.6\fad(0,300)}h{\c&H4755FB&}a{\c&H4658FB&}b{\c&H455BFB&}a{\c&H445EFB&}t{\c&H4361FB&}a{\c&H4264FB&}i{\c&H4167FB&}t{\c&H406AFB&}e {\c&H3E70FB&}i{\c&H3D73FB&}k{\c&H3C76FB&}o{\c&H3B79FB&}u {\c&H3880FB&}d{\c&H3783FB&}i{\c&H3686FB&}s{\c&H3589FB&}c{\c&H348CFB&}o{\c&H338FFB&}v{\c&H3292FB&}e{\c&H3195FB&}r {\c&H2F9BFB&}a {\c&H2DA1FB&}w{\c&H2BA5FB&}h{\c&H2AA8FB&}o{\c&H29ABFB&}l{\c&H28AEFB&}e {\c&H26B4FB&}n{\c&H25B7FB&}e{\c&H24BAFB&}w {\c&H22C0FB&}w{\c&H21C3FB&}o{\c&H20C6FB&}r{\c&H1FC9FB&}l{\c&H1ECDFB&}d
 Dialogue: 3,0:01:57.89,0:02:04.39,OP,,0,0,0,,{\bord0\alpha&H70&\blur5\fad(0,300)}habataite ikou discover a whole new world
-Comment: 0,0:22:38.42,0:22:38.46,ED TL,,0,0,0,,{ED first black frame after Celina}
+Comment: 0,0:22:38.42,0:22:38.46,ED TL,,0,0,0,,{ED first black frame after Selina}
 Dialogue: 0,0:22:28.95,0:22:34.13,ED TL,,0,0,0,,{\c&HFFFFFF&\alpha&H20&\blur5\fad(200,200)}Peisajul pe care l-am văzut alături de tine
 Dialogue: 1,0:22:28.95,0:22:34.13,ED TL,,0,0,0,,{\bord0\blur0.5\fad(200,200)}Peisajul pe care l-am văzut alături de tine
 Dialogue: 0,0:22:34.13,0:22:39.38,ED TL,,0,0,0,,{\c&HFFFFFF&\alpha&H20&\blur5\fad(200,200)}Era unul cât se poate de obișnuit

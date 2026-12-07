@@ -37,7 +37,7 @@ Comment: 0,0:22:25.03,0:22:25.07,Dialogue,chptr,0,0,0,,{ED}
 Comment: 0,0:23:55.00,0:23:55.04,Dialogue,chptr,0,0,0,,{Data viitoare}
 Dialogue: 99,0:00:09.53,0:00:14.45,Dialogue,MERL,0,0,0,,Te rog, Gio, acești oameni m-au salvat.
 Dialogue: 99,0:00:14.99,0:00:16.12,Dialogue,GIO,0,0,0,,Știu.
-Dialogue: 99,0:00:16.41,0:00:20.54,Dialogue,CELINA,0,0,0,,Dolan, se pare că am intrat \Nîntr-o pădure a elfilor.
+Dialogue: 99,0:00:16.41,0:00:20.54,Dialogue,SELINA,0,0,0,,Dolan, se pare că am intrat \Nîntr-o pădure a elfilor.
 Dialogue: 99,0:00:20.54,0:00:22.63,Dialogue,DOLAN,0,0,0,,Da, dar totul va fi bine.
 Dialogue: 99,0:00:22.63,0:00:25.84,Dialogue,DOLAN,0,0,0,,Nu e ca și cum am venit \Naici ca să ne luptăm cu ei.
 Dialogue: 99,0:00:26.13,0:00:29.51,Dialogue,DOLAN,0,0,0,,Totuși, ar trebui să treceți \Nîn spatele meu, preventiv.
@@ -62,16 +62,16 @@ Dialogue: 99,0:03:20.43,0:03:24.18,Dialogue,CRISTINA,0,0,0,,Așteaptă! Cum vă 
 Dialogue: 99,0:03:24.39,0:03:26.35,Dialogue,CRISTINA,0,0,0,,Aveți destui oameni?
 Dialogue: 99,0:03:26.69,0:03:29.56,Dialogue,CRISTINA,0,0,0,,Ați raportat regatului \Naceastă situație gravă?
 Dialogue: 99,0:03:29.94,0:03:32.53,Dialogue,CRISTINA,0,0,0,,Ești sigur că satul \Nvostru e în siguranță?!
-Dialogue: 99,0:03:33.82,0:03:35.61,Dialogue,CELINA,0,0,0,,Cristina!
-Dialogue: 99,0:03:35.61,0:03:37.24,Dialogue,CELINA,0,0,0,,Liniștește-te!
-Dialogue: 99,0:03:37.24,0:03:40.16,Dialogue,CELINA,0,0,0,,Privește, elfii nu par să fie \Nprea încântați de acțiunile tale.
+Dialogue: 99,0:03:33.82,0:03:35.61,Dialogue,SELINA,0,0,0,,Cristina!
+Dialogue: 99,0:03:35.61,0:03:37.24,Dialogue,SELINA,0,0,0,,Liniștește-te!
+Dialogue: 99,0:03:37.24,0:03:40.16,Dialogue,SELINA,0,0,0,,Privește, elfii nu par să fie \Nprea încântați de acțiunile tale.
 Dialogue: 99,0:03:40.16,0:03:42.58,Dialogue,CRISTINA,0,0,0,,Chiar și una din acele \Ncreaturi ciudate e periculoasă,
 Dialogue: 99,0:03:42.58,0:03:45.54,Dialogue,CRISTINA,0,0,0,,dar noi vorbim aici de \No întreagă armată, nu?
 Dialogue: 99,0:03:46.46,0:03:51.34,Dialogue,CRISTINA,0,0,0,,Satul vostru nu se află într-un pericol extrem de mare în acest moment?
 Dialogue: 99,0:03:51.34,0:03:54.84,Dialogue,CRISTINA,0,0,0,,Dacă vă putem ajuta, \Ndoar spune-ne!
 Dialogue: 99,0:04:05.14,0:04:07.98,Dialogue,CRISTINA,0,0,0,,Îmi cer scuze. \NM-am pierdut cu firea.
-Dialogue: 99,0:04:09.31,0:04:11.11,Dialogue,CELINA,0,0,0,,Nu e ceva rău.
-Dialogue: 99,0:04:11.11,0:04:14.86,Dialogue,CELINA,0,0,0,,Îți faci griji pentru elfi, nu-i așa?
+Dialogue: 99,0:04:09.31,0:04:11.11,Dialogue,SELINA,0,0,0,,Nu e ceva rău.
+Dialogue: 99,0:04:11.11,0:04:14.86,Dialogue,SELINA,0,0,0,,Îți faci griji pentru elfi, nu-i așa?
 Dialogue: 99,0:04:15.49,0:04:19.24,Dialogue,FIO,0,0,0,,Acei oameni par foarte drăguți, Merl.
 Dialogue: 99,0:04:19.24,0:04:22.70,Dialogue,MERL,0,0,0,,Așa este. În plus, au reușit să învingă câțiva soldați demonici.
 Dialogue: 99,0:04:23.12,0:04:27.87,Dialogue,ELFA,0,0,0,,Da, acea fată pare să fie \Ndestul de pricepută cu sabia.
@@ -104,7 +104,7 @@ Dialogue: 99,0:06:19.53,0:06:23.24,Dialogue,DOLAN,0,0,0,,Suntem în regulă cu a
 Dialogue: 99,0:06:23.86,0:06:27.33,Dialogue,GIO,0,0,0,,Eu sunt Gio, băiatule curajos.
 Dialogue: 99,0:06:27.74,0:06:30.29,Dialogue,DOLAN,0,0,0,,Dolan. Încântat.
 Dialogue: 99,0:06:33.25,0:06:34.25,Dialogue,GIO,0,0,0,,Ce a fost asta?!
-Dialogue: 99,0:06:34.87,0:06:38.79,Dialogue,CELINA,0,0,0,,Dolan... Ce e chestia aia?
+Dialogue: 99,0:06:34.87,0:06:38.79,Dialogue,SELINA,0,0,0,,Dolan... Ce e chestia aia?
 Dialogue: 99,0:06:46.72,0:06:48.43,Dialogue,DOLAN,0,0,0,,Această senzație...
 Dialogue: 99,0:06:50.47,0:06:52.02,Dialogue,DOLAN,0,0,0,,O recunosc.
 Dialogue: 99,0:06:53.43,0:06:56.27,Dialogue,DOLAN,0,0,0,,{\i1}Tocmai s-a deschis un portal.
@@ -146,7 +146,7 @@ Dialogue: 99,0:10:24.19,0:10:29.48,Dialogue,GIO,0,0,0,,Spiritele spun că niște
 Dialogue: 99,0:10:29.48,0:10:32.53,Dialogue,GIO,0,0,0,,Dolan, probabil sunt acei demoni de rang înalt despre care ne-ai spus.
 Dialogue: 99,0:10:32.53,0:10:34.24,Dialogue,DOLAN,0,0,0,,Trebuie să ne grăbim.
 Dialogue: 99,0:10:34.53,0:10:38.74,Dialogue,GIO,0,0,0,,Vom intra în sat prin sud-vest și vom consolida defensiva.
-Dialogue: 99,0:10:40.49,0:10:41.75,Dialogue,CELINA,0,0,0,,Dolan!
+Dialogue: 99,0:10:40.49,0:10:41.75,Dialogue,SELINA,0,0,0,,Dolan!
 Dialogue: 99,0:10:41.75,0:10:42.62,Dialogue,DOLAN,0,0,0,,Văd!
 Dialogue: 99,0:10:44.75,0:10:46.08,Dialogue,DOLAN,0,0,0,,Să-i eliminăm!
 Dialogue: 99,0:10:49.71,0:10:55.51,Dialogue,GEOLUDE,0,0,0,,Ați putut face față soldaților \Ndemonici, dar mie nu?
@@ -169,18 +169,18 @@ Dialogue: 99,0:12:24.81,0:12:26.10,Dialogue,DOLAN,0,0,0,,Ploaie de Energie!
 Dialogue: 99,0:12:49.62,0:12:51.08,Dialogue,GIO,0,0,0,,Intrați repede!
 Dialogue: 99,0:12:55.55,0:12:58.55,Dialogue,DOLAN,0,0,0,,Ar trebui să le câștigăm niște timp.
 Dialogue: 99,0:12:58.55,0:13:00.30,Dialogue,CRISTINA,0,0,0,,Și eu mă gândeam la același lucru.
-Dialogue: 99,0:13:00.30,0:13:01.55,Dialogue,CELINA,0,0,0,,Și eu!
-Dialogue: 99,0:13:01.80,0:13:06.56,Dialogue,DOLAN,0,0,0,,Cristina, Celina, haideți să folosim astea ca să ne facem vrăjile mai puternice.
+Dialogue: 99,0:13:00.30,0:13:01.55,Dialogue,SELINA,0,0,0,,Și eu!
+Dialogue: 99,0:13:01.80,0:13:06.56,Dialogue,DOLAN,0,0,0,,Cristina, Selina, haideți să folosim astea ca să ne facem vrăjile mai puternice.
 Dialogue: 99,0:13:06.77,0:13:10.56,Dialogue,CRISTINA,0,0,0,,Cristale magice? \NȘi unele chiar foarte pure.
-Dialogue: 99,0:13:10.56,0:13:13.06,Dialogue,CELINA,0,0,0,,Sunt cele pe care le-am găsit în mlaștină?
+Dialogue: 99,0:13:10.56,0:13:13.06,Dialogue,SELINA,0,0,0,,Sunt cele pe care le-am găsit în mlaștină?
 Dialogue: 99,0:13:14.90,0:13:16.23,Dialogue,DOLAN,0,0,0,,Exact.
 Dialogue: 99,0:13:16.78,0:13:18.32,Dialogue,DOLAN,0,0,0,,{\t(1310,0,1,\3c&HFFFFFF&\4c&HFFFFFF&)}Folosiți-le la nevoie.
 Dialogue: 99,0:13:19.45,0:13:22.53,Dialogue,CRISTINA,0,0,0,,Legi ale vântului, ascultați-mă.
 Dialogue: 99,0:13:22.53,0:13:27.12,Dialogue,CRISTINA,0,0,0,,Permiteți-mi să vă unesc și \Nsă vă transform în sabia mea!
 Dialogue: 99,0:13:27.12,0:13:28.45,Dialogue,CRISTINA,0,0,0,,Dezlănțuie-te!
 Dialogue: 99,0:13:28.45,0:13:29.96,Dialogue,CRISTINA,0,0,0,,Tornadă!
-Dialogue: 99,0:13:37.00,0:13:41.05,Dialogue,CELINA,0,0,0,,Spirite ale pământului, \Ninamicii mei sunt și inamicii voștri.
-Dialogue: 99,0:13:41.05,0:13:44.01,Dialogue,CELINA,0,0,0,,Ascuțiți-vă și deveniți lancea mea!
+Dialogue: 99,0:13:37.00,0:13:41.05,Dialogue,SELINA,0,0,0,,Spirite ale pământului, \Ninamicii mei sunt și inamicii voștri.
+Dialogue: 99,0:13:41.05,0:13:44.01,Dialogue,SELINA,0,0,0,,Ascuțiți-vă și deveniți lancea mea!
 Dialogue: 99,0:13:49.77,0:13:52.23,Dialogue,DOLAN,0,0,0,,Nu le pot lăsa să mi-o ia înainte.
 Dialogue: 99,0:13:53.81,0:13:57.78,Dialogue,DOLAN,0,0,0,,Legi ale puterii, ascultați-mă.
 Dialogue: 99,0:13:57.78,0:14:02.40,Dialogue,DOLAN,0,0,0,,Strângeți-vă în mâinile \Nmele și aprindeți-vă.
@@ -669,7 +669,7 @@ Dialogue: 0,0:02:15.91,0:02:22.41,OP,,0,0,0,,{\bord2.5\shad2.5\3c&HFFFFFF&\4c&HF
 Dialogue: 1,0:02:15.91,0:02:22.41,OP,,0,0,0,,{\bord2.5\c&H000000&\blur0.6\fad(0,300)}habataite ikou discover a whole new world
 Dialogue: 2,0:02:15.91,0:02:22.41,OP,,0,0,0,,{\bord0\c&H4952FB&\blur0.6\fad(0,300)}h{\c&H4755FB&}a{\c&H4658FB&}b{\c&H455BFB&}a{\c&H445EFB&}t{\c&H4361FB&}a{\c&H4264FB&}i{\c&H4167FB&}t{\c&H406AFB&}e {\c&H3E70FB&}i{\c&H3D73FB&}k{\c&H3C76FB&}o{\c&H3B79FB&}u {\c&H3880FB&}d{\c&H3783FB&}i{\c&H3686FB&}s{\c&H3589FB&}c{\c&H348CFB&}o{\c&H338FFB&}v{\c&H3292FB&}e{\c&H3195FB&}r {\c&H2F9BFB&}a {\c&H2DA1FB&}w{\c&H2BA5FB&}h{\c&H2AA8FB&}o{\c&H29ABFB&}l{\c&H28AEFB&}e {\c&H26B4FB&}n{\c&H25B7FB&}e{\c&H24BAFB&}w {\c&H22C0FB&}w{\c&H21C3FB&}o{\c&H20C6FB&}r{\c&H1FC9FB&}l{\c&H1ECDFB&}d
 Dialogue: 3,0:02:15.91,0:02:22.41,OP,,0,0,0,,{\bord0\alpha&H70&\blur5\fad(0,300)}habataite ikou discover a whole new world
-Comment: 0,0:22:38.42,0:22:38.46,ED TL,,0,0,0,,{ED first black frame after Celina}
+Comment: 0,0:22:38.42,0:22:38.46,ED TL,,0,0,0,,{ED first black frame after Selina}
 Dialogue: 0,0:22:28.95,0:22:34.12,ED TL,,0,0,0,,{\c&HFFFFFF&\alpha&H20&\blur5\fad(200,200)}Peisajul pe care l-am văzut alături de tine
 Dialogue: 1,0:22:28.95,0:22:34.12,ED TL,,0,0,0,,{\bord0\blur0.5\fad(200,200)}Peisajul pe care l-am văzut alături de tine
 Dialogue: 0,0:22:34.12,0:22:39.38,ED TL,,0,0,0,,{\c&HFFFFFF&\alpha&H20&\blur5\fad(200,200)}Era unul cât se poate de obișnuit
