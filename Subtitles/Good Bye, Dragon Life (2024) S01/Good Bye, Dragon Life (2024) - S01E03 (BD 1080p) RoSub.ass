@@ -40,23 +40,23 @@ Dialogue: 99,0:00:04.61,0:00:07.15,Dialogue,DOLAN,0,0,0,,{\i1}Selina ar trebui s
 Dialogue: 99,0:00:05.03,0:00:07.15,Dialogue,SELINA,0,0,0,,{\an8}Îți mulțumesc! E minunat!
 Dialogue: 99,0:00:07.90,0:00:10.87,Dialogue,DOLAN,0,0,0,,{\i1}Un oracol, nu?
 Dialogue: 99,0:00:11.24,0:00:14.12,Dialogue,DOLAN,0,0,0,,{\i1}Se pare că-ți sunt dator acum,
-Dialogue: 99,0:00:14.58,0:00:17.21,Dialogue,DOLAN,0,0,0,,{\i1}draga mea prietenă, Myrale.
+Dialogue: 99,0:00:14.58,0:00:17.21,Dialogue,DOLAN,0,0,0,,{\i1}draga mea prietenă, Miral.
 Dialogue: 99,0:02:00.43,0:02:05.19,Dialogue,DOLAN,0,0,0,,Nu mi-am mai folosit forma astrală de ere. Am ceva emoții.
-Dialogue: 99,0:02:24.00,0:02:28.29,Dialogue,MYRALE,0,0,0,,Vai, știam că am simțit \No prezență familiară.
-Dialogue: 99,0:02:28.63,0:02:32.09,Dialogue,MYRALE,0,0,0,,A trecut foarte mult timp, \Ndragul meu prieten dragon.
-Dialogue: 99,0:02:32.09,0:02:35.51,Dialogue,DOLAN,0,0,0,,Așa este, Zeiță Myrale.
-Dialogue: 99,0:02:35.93,0:02:42.18,Dialogue,MYRALE,0,0,0,,„Zeiță?” Cineva a petrecut puțin cam mult timp pe pământ.
-Dialogue: 99,0:02:42.56,0:02:46.94,Dialogue,DOLAN,0,0,0,,Nu mă tachina astfel, Myrale.
+Dialogue: 99,0:02:24.00,0:02:28.29,Dialogue,MIRAL,0,0,0,,Vai, știam că am simțit \No prezență familiară.
+Dialogue: 99,0:02:28.63,0:02:32.09,Dialogue,MIRAL,0,0,0,,A trecut foarte mult timp, \Ndragul meu prieten dragon.
+Dialogue: 99,0:02:32.09,0:02:35.51,Dialogue,DOLAN,0,0,0,,Așa este, Zeiță Miral.
+Dialogue: 99,0:02:35.93,0:02:42.18,Dialogue,MIRAL,0,0,0,,„Zeiță?” Cineva a petrecut puțin cam mult timp pe pământ.
+Dialogue: 99,0:02:42.56,0:02:46.94,Dialogue,DOLAN,0,0,0,,Nu mă tachina astfel, Miral.
 Dialogue: 99,0:02:48.69,0:02:49.69,Dialogue,DOLAN,0,0,0,,Apropo...
-Dialogue: 99,0:02:50.48,0:02:53.95,Dialogue,MYRALE,0,0,0,,Știu. Are legătură cu lamia, nu?
+Dialogue: 99,0:02:50.48,0:02:53.95,Dialogue,MIRAL,0,0,0,,Știu. Are legătură cu lamia, nu?
 Dialogue: 99,0:02:53.95,0:02:56.45,Dialogue,DOLAN,0,0,0,,Da. Apreciez ceea ce ai făcut.
 Dialogue: 99,0:02:56.91,0:03:00.08,Dialogue,DOLAN,0,0,0,,Nu se știe ce s-ar fi \Nîntâmplat fără oracolul tău.
-Dialogue: 99,0:03:00.28,0:03:02.29,Dialogue,MYRALE,0,0,0,,Să înțeleg că lucrurile merg bine, nu?
+Dialogue: 99,0:03:00.28,0:03:02.29,Dialogue,MIRAL,0,0,0,,Să înțeleg că lucrurile merg bine, nu?
 Dialogue: 99,0:03:02.29,0:03:05.33,Dialogue,DOLAN,0,0,0,,Da, mulțumită ție. \NÎți sunt foarte recunoscător.
 Dialogue: 99,0:03:05.92,0:03:10.34,Dialogue,DOLAN,0,0,0,,Sunt impresionat că ți-ai dat seama că sunt eu, deși am un corp de om acum.
-Dialogue: 99,0:03:10.75,0:03:16.30,Dialogue,MYRALE,0,0,0,,Ți-am simțit sufletul printre rugăciunile care ajung la mine.
-Dialogue: 99,0:03:16.30,0:03:18.85,Dialogue,MYRALE,0,0,0,,Și pot spune că era plin de bucuria vieții.
-Dialogue: 99,0:03:19.72,0:03:24.60,Dialogue,MYRALE,0,0,0,,Am fost surprinsă, din moment ce obișnuiai să fii sătul în a mai trăi.
+Dialogue: 99,0:03:10.75,0:03:16.30,Dialogue,MIRAL,0,0,0,,Ți-am simțit sufletul printre rugăciunile care ajung la mine.
+Dialogue: 99,0:03:16.30,0:03:18.85,Dialogue,MIRAL,0,0,0,,Și pot spune că era plin de bucuria vieții.
+Dialogue: 99,0:03:19.72,0:03:24.60,Dialogue,MIRAL,0,0,0,,Am fost surprinsă, din moment ce obișnuiai să fii sătul în a mai trăi.
 Dialogue: 99,0:03:25.39,0:03:27.15,Dialogue,DOLAN,0,0,0,,Nu pot nega asta.
 Dialogue: 99,0:03:27.60,0:03:31.07,Dialogue,DOLAN,0,0,0,,Când sabia eroului \Nmi-a străpuns inima,
 Dialogue: 99,0:03:31.07,0:03:33.44,Dialogue,DOLAN,0,0,0,,ceea ce am simțit \Nnu a fost disperare.
@@ -65,10 +65,10 @@ Dialogue: 99,0:03:37.11,0:03:41.08,Dialogue,DOLAN,0,0,0,,Dar renașterea mea \Nc
 Dialogue: 99,0:03:41.08,0:03:46.71,Dialogue,DOLAN,0,0,0,,Mi-am dat seama că oamenii de la suprafață trăiesc fiecare zi de parcă ar fi ultima.
 Dialogue: 99,0:03:47.54,0:03:52.04,Dialogue,DOLAN,0,0,0,,Viețile lor, deși extrem de trecătoare în ochii ființelor celeste,
 Dialogue: 99,0:03:52.04,0:03:54.42,Dialogue,DOLAN,0,0,0,,radiază extrem de puternic.
-Dialogue: 99,0:03:56.05,0:03:59.47,Dialogue,MYRALE,0,0,0,,Pot spune că și tu radiezi destul de tare.
-Dialogue: 99,0:04:03.56,0:04:10.02,Dialogue,MYRALE,0,0,0,,În ultima vreme, am ajuns să simt fericirea pură din inima și sufletul tău.
+Dialogue: 99,0:03:56.05,0:03:59.47,Dialogue,MIRAL,0,0,0,,Pot spune că și tu radiezi destul de tare.
+Dialogue: 99,0:04:03.56,0:04:10.02,Dialogue,MIRAL,0,0,0,,În ultima vreme, am ajuns să simt fericirea pură din inima și sufletul tău.
 Dialogue: 99,0:04:10.02,0:04:11.73,Dialogue,DOLAN,0,0,0,,Ei bine...
-Dialogue: 99,0:04:11.73,0:04:14.15,Dialogue,MYRALE,0,0,0,,Același lucru e valabil și în cazul lamiei.
+Dialogue: 99,0:04:11.73,0:04:14.15,Dialogue,MIRAL,0,0,0,,Același lucru e valabil și în cazul lamiei.
 Dialogue: 99,0:04:15.36,0:04:18.49,Dialogue,DOLAN,0,0,0,,Înțeleg. Îți mulțumesc.
 Dialogue: 99,0:04:22.95,0:04:24.24,Dialogue,SELINA,0,0,0,,Dolan!
 Dialogue: 99,0:04:24.91,0:04:27.41,Dialogue,SELINA,0,0,0,,Dolan!
@@ -242,7 +242,7 @@ Dialogue: 99,0:16:09.03,0:16:13.12,Dialogue,KEIREN,0,0,0,,Încă nu am rezolvat 
 Dialogue: 99,0:16:13.12,0:16:15.87,Dialogue,KEIREN,0,0,0,,Avem deja destule vești proaste. Nu ne mai trebuie altele.
 Dialogue: 99,0:16:16.37,0:16:18.83,Dialogue,OLIVIA,0,0,0,,Deși acele incidente sunt \Nun motiv de îngrijorare...
 Dialogue: 99,0:16:18.83,0:16:21.34,Dialogue,OLIVIA,0,0,0,,Se spune că lamia e blândă și amabilă,
-Dialogue: 99,0:16:21.34,0:16:25.92,Dialogue,OLIVIA,0,0,0,,iar un oracol venit de la Zeița Myrale le-a transmis oamenilor să trăiască alături de ea.
+Dialogue: 99,0:16:21.34,0:16:25.92,Dialogue,OLIVIA,0,0,0,,iar un oracol venit de la Zeița Miral le-a transmis oamenilor să trăiască alături de ea.
 Dialogue: 99,0:16:26.17,0:16:29.26,Dialogue,KEIREN,0,0,0,,Dar tot ar trebui să ne \Npregătim pentru ce e mai rău.
 Dialogue: 99,0:16:29.26,0:16:31.60,Dialogue,KEIREN,0,0,0,,Ar trebui să fie adusă în Galoa de-ndată.
 Dialogue: 99,0:16:32.10,0:16:35.56,Dialogue,KEIREN,0,0,0,,În jurisdicția cui se află satul Verun?
@@ -267,9 +267,9 @@ Dialogue: 99,0:17:41.92,0:17:42.79,Dialogue,DOLAN,0,0,0,,Da.
 Dialogue: 99,0:17:42.79,0:17:48.55,Dialogue,GOUDA,0,0,0,,Am auzit că tu ai adus lamia în acest loc sfânt oferit de regele nostru.
 Dialogue: 99,0:17:48.55,0:17:50.42,Dialogue,GOUDA,0,0,0,,E adevărat?
 Dialogue: 99,0:17:50.42,0:17:52.88,Dialogue,DOLAN,0,0,0,,Da, așa este.
-Dialogue: 99,0:17:53.14,0:17:56.60,Dialogue,PARAMYS,0,0,0,,Comisar Gouda, trebuie cumva să mă repet?
-Dialogue: 99,0:17:56.60,0:18:03.48,Dialogue,PARAMYS,0,0,0,,Oracolul Zeiței noastre, Myrale, \Na dovedit că nu e un monstru rău.
-Dialogue: 99,0:18:04.44,0:18:11.65,Dialogue,GOUDA,0,0,0,,Preoteasă Paramys, nu spun că mă îndoiesc de cuvintele Zeiței Myrale.
+Dialogue: 99,0:17:53.14,0:17:56.60,Dialogue,PARAMIS,0,0,0,,Comisar Gouda, trebuie cumva să mă repet?
+Dialogue: 99,0:17:56.60,0:18:03.48,Dialogue,PARAMIS,0,0,0,,Oracolul Zeiței noastre, Miral, \Na dovedit că nu e un monstru rău.
+Dialogue: 99,0:18:04.44,0:18:11.65,Dialogue,GOUDA,0,0,0,,Preoteasă Paramis, nu spun că mă îndoiesc de cuvintele Zeiței Miral.
 Dialogue: 99,0:18:11.90,0:18:14.78,Dialogue,GOUDA,0,0,0,,Dar eu sunt responsabil pentru acest loc.
 Dialogue: 99,0:18:14.78,0:18:18.83,Dialogue,GOUDA,0,0,0,,Trebuie să elimin orice \Namenințare cât mai rapid.
 Dialogue: 99,0:18:18.83,0:18:24.71,Dialogue,DOLAN,0,0,0,,{\i1}Mi-era teamă că trimiseseră o echipă de eliminare, dar se pare că nu.
@@ -318,7 +318,7 @@ Dialogue: 99,0:21:08.08,0:21:12.00,Dialogue,CRISTINA,0,0,0,,Aș vrea să discut�
 Dialogue: 99,0:21:12.83,0:21:16.13,Dialogue,OLIVIA,0,0,0,,Intrarea ta îmi spune \Ntot ce trebuie să știu.
 Dialogue: 99,0:21:16.13,0:21:18.97,Dialogue,OLIVIA,0,0,0,,Ia un loc, mai întâi. \NVoi pregăti niște ceai.
 Dialogue: 99,0:21:20.59,0:21:22.59,Dialogue,OLIVIA,0,0,0,,Pentru început.
-Dialogue: 99,0:21:22.59,0:21:28.10,Dialogue,OLIVIA,0,0,0,,Selina nu va fi exterminată. \NAre binecuvântarea Zeiței Myrale.
+Dialogue: 99,0:21:22.59,0:21:28.10,Dialogue,OLIVIA,0,0,0,,Selina nu va fi exterminată. \NAre binecuvântarea Zeiței Miral.
 Dialogue: 99,0:21:28.10,0:21:31.23,Dialogue,CRISTINA,0,0,0,,Atunci, de ce a fost adusă aici?
 Dialogue: 99,0:21:31.73,0:21:35.61,Dialogue,OLIVIA,0,0,0,,Nu a fost decizia comisarului \NGouda să fie adusă aici.
 Dialogue: 99,0:21:35.61,0:21:39.49,Dialogue,OLIVIA,0,0,0,,Ci a unei persoane cu un rang mai înalt, și anume, magiciana Keiren.

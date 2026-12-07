@@ -82,9 +82,9 @@ Dialogue: 99,0:04:06.60,0:04:12.98,Dialogue,MAGURU,0,0,0,,Presupun că te voi î
 Dialogue: 99,0:04:15.49,0:04:17.49,Dialogue,DOLAN,0,0,0,,Mă simt puțin prost să fiu aici,
 Dialogue: 99,0:04:17.86,0:04:19.20,Dialogue,DOLAN,0,0,0,,dar apreciez mult invitația.
 Dialogue: 99,0:04:19.20,0:04:22.91,Dialogue,DINA,0,0,0,,Nu-ți bate capul. \NNe bucurăm să te avem.
-Dialogue: 99,0:04:24.58,0:04:26.62,Dialogue,DOLGA,0,0,0,,Myrale, Zeiță a Naturii.
+Dialogue: 99,0:04:24.58,0:04:26.62,Dialogue,DOLGA,0,0,0,,Miral, Zeiță a Naturii.
 Dialogue: 99,0:04:27.29,0:04:29.87,Dialogue,DOLGA,0,0,0,,Îți mulțumim pentru generozitatea ta.
-Dialogue: 99,0:04:29.87,0:04:31.46,Dialogue,DOLAN,0,0,0,,{\i1}Myrale...
+Dialogue: 99,0:04:29.87,0:04:31.46,Dialogue,DOLAN,0,0,0,,{\i1}Miral...
 Dialogue: 99,0:04:29.87,0:04:34.38,Dialogue,DOLGA,0,0,0,,{\an8}Binecuvântează pâinea noastră cea de toate zilele și viețile noastre.
 Dialogue: 99,0:04:32.34,0:04:34.34,Dialogue,DOLAN,0,0,0,,{\i1}Nu am mai văzut-o de foarte mult timp.
 Dialogue: 99,0:04:35.92,0:04:38.47,Dialogue,DOLAN,0,0,0,,{\i1}Am stat prea mult.
@@ -249,9 +249,9 @@ Dialogue: 99,0:14:27.47,0:14:29.52,Dialogue,DOLAN,0,0,0,,Sunt sigur că grijile 
 Dialogue: 99,0:14:29.77,0:14:33.77,Dialogue,DOLAN,0,0,0,,{\i1}Dar ei sunt exact oamenii de care avem nevoie pentru ultima fază a planului nostru.
 Dialogue: 99,0:14:34.14,0:14:36.44,Dialogue,DOLAN,0,0,0,,{\i1}Garnizoana e cea mai \Nmare forță a satului Verun,
 Dialogue: 99,0:14:36.44,0:14:40.15,Dialogue,DOLAN,0,0,0,,{\i1}iar căpitanul Balan și \Nvicecăpitanul Malida sunt aici.
-Dialogue: 99,0:14:40.44,0:14:43.57,Dialogue,LETICIA,0,0,0,,{\an8}Zeiță Myrale,
+Dialogue: 99,0:14:40.44,0:14:43.57,Dialogue,LETICIA,0,0,0,,{\an8}Zeiță Miral,
 Dialogue: 99,0:14:40.78,0:14:42.53,Dialogue,DOLAN,0,0,0,,{\i1}Iar apoi o avem pe preoteasa Leticia,
-Dialogue: 99,0:14:42.53,0:14:44.95,Dialogue,DOLAN,0,0,0,,{\i1}adeptă a Zeiții Naturii, Myrale.
+Dialogue: 99,0:14:42.53,0:14:44.95,Dialogue,DOLAN,0,0,0,,{\i1}adeptă a Zeiții Naturii, Miral.
 Dialogue: 99,0:14:43.57,0:14:44.95,Dialogue,LETICIA,0,0,0,,{\an8}oferă-le acestor săteni
 Dialogue: 99,0:14:44.95,0:14:47.91,Dialogue,DOLAN,0,0,0,,{\i1}Poate folosi miracole de vindecare ceea ce o face o persoană importantă.
 Dialogue: 99,0:14:45.61,0:14:47.91,Dialogue,LETICIA,0,0,0,,{\an8}binecuvântarea și protecția ta.
@@ -337,8 +337,8 @@ Dialogue: 99,0:19:26.90,0:19:29.77,Dialogue,DOLAN,0,0,0,,Stai, asta este...
 Dialogue: 99,0:19:33.44,0:19:34.86,Dialogue,BALAN,0,0,0,,Ce s-a întâmplat?
 Dialogue: 99,0:19:34.86,0:19:37.03,Dialogue,LETICIA,0,0,0,,Da... Da!
 Dialogue: 99,0:19:37.49,0:19:38.70,Dialogue,MALIDA,0,0,0,,Leticia?
-Dialogue: 99,0:19:42.95,0:19:45.71,Dialogue,LETICIA,0,0,0,,Am primit o profeție de la Zeița Myrale.
-Dialogue: 99,0:19:46.04,0:19:49.84,Dialogue,BALAN,0,0,0,,Ce? De la Myrale, Zeița Naturii?
+Dialogue: 99,0:19:42.95,0:19:45.71,Dialogue,LETICIA,0,0,0,,Am primit o profeție de la Zeița Miral.
+Dialogue: 99,0:19:46.04,0:19:49.84,Dialogue,BALAN,0,0,0,,Ce? De la Miral, Zeița Naturii?
 Dialogue: 99,0:19:50.21,0:19:52.46,Dialogue,LETICIA,0,0,0,,Da, chiar de la ea.
 Dialogue: 99,0:19:52.46,0:19:54.46,Dialogue,LETICIA,0,0,0,,O hotărâre divină.
 Dialogue: 99,0:19:54.88,0:19:58.47,Dialogue,LETICIA,0,0,0,,„Lamia din fața voastră \Nnu e o ființă răuvoitoare.
