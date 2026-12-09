@@ -13,14 +13,14 @@ LayoutResY: 1080
 
 [Aegisub Project Garbage]
 Last Style Storage: Default
-Audio File: ../../../../Anime/[H-Enc] Marika-chan no Koukando wa Bukkowareteiru (BDRip 1080p HEVC FLAC)/Marika-chan no Koukando wa Bukkowareteiru - 05.mkv
-Video File: ../../../../Anime/[H-Enc] Marika-chan no Koukando wa Bukkowareteiru (BDRip 1080p HEVC FLAC)/Marika-chan no Koukando wa Bukkowareteiru - 05.mkv
+Audio File: ../../../../Anime/[WOR] Marikas Love Meter Malfunction S01 [BD HEVC 1080p FLAC AAC]/[WOR] Marikas Love Meter Malfunction S01E05 [BD HEVC 1080p FLAC AAC].mkv
+Video File: ../../../../Anime/[WOR] Marikas Love Meter Malfunction S01 [BD HEVC 1080p FLAC AAC]/[WOR] Marikas Love Meter Malfunction S01E05 [BD HEVC 1080p FLAC AAC].mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.500000
-Scroll Position: 189
-Active Line: 191
-Video Position: 4686
+Scroll Position: 243
+Active Line: 246
+Video Position: 5259
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -29,6 +29,8 @@ Style: DedzuyaSigns,Arial,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,0,0,0,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.02,Dialogue,chptr,0,0,0,,{Episod}
+Comment: 0,0:04:50.27,0:04:50.31,Dialogue,chptr,0,0,0,,{ED}
 Dialogue: 99,0:00:00.48,0:00:05.53,Dialogue,KANATA,0,0,0,,{\i1}Într-o zi, am căpătat brusc abilitatea de \Na vedea afecțiunea fetelor față de mine.
 Dialogue: 99,0:00:05.53,0:00:08.49,Dialogue,KANATA,0,0,0,,{\i1}Și doar eu pot vedea aceste \Ntermometre de afecțiune...
 Dialogue: 99,0:00:08.49,0:00:10.11,Dialogue,KANATA,0,0,0,,{\i1}La următoarea noastră întâlnire,
@@ -93,7 +95,7 @@ Dialogue: 99,0:03:29.31,0:03:31.36,Dialogue,KANATA,0,0,0,,{\i1}E mult prea drăg
 Dialogue: 99,0:03:31.36,0:03:33.86,Dialogue,MARIKA,0,0,0,,Tricoul lui Kanata...
 Dialogue: 99,0:03:36.86,0:03:38.95,Dialogue,KANATA,0,0,0,,Oh, da, asta e pentru tine, Marika.
 Dialogue: 99,0:03:39.49,0:03:40.70,Dialogue,MARIKA,0,0,0,,Hm?
-Dialogue: 99,0:03:40.70,0:03:42.49,Dialogue,MARIKA,0,0,0,,Oh, asta e...
+Dialogue: 99,0:03:40.70,0:03:42.33,Dialogue,MARIKA,0,0,0,,Oh, asta e...
 Dialogue: 99,0:03:43.37,0:03:46.29,Dialogue,KANATA,0,0,0,,Ei bine, am văzut cât de mult \Nți-au plăcut puii de focă, așa că...
 Dialogue: 99,0:03:46.75,0:03:48.42,Dialogue,KANATA,0,0,0,,Și mi-am luat și eu unul.
 Dialogue: 99,0:03:49.50,0:03:50.96,Dialogue,MARIKA,0,0,0,,Îți mulțumesc mult!
@@ -125,6 +127,8 @@ Dialogue: 0,0:00:18.00,0:00:23.63,DedzuyaSigns,,0,0,0,,{\an1\pos(213,973)\fscx70
 Dialogue: 1,0:00:18.00,0:00:23.63,DedzuyaSigns,,0,0,0,,{\an1\pos(213,973)\fscx70\fscy70\fnFira Sans\b1\blur0.7\fad(1000,1000)}„{\c&HFF44DB&}Termometrul afecțiunii își ia zborul{\c&HFFFFFF&}”
 Dialogue: 0,0:00:17.87,0:00:20.75,DedzuyaSigns,,0,0,0,TODO,{\an2\fs100\fnAdwaita Sans\b1\c&HE9E0B4&\3c&HC7BC85&\4a&H9D&\xbord3\ybord2.5\xshad-8\yshad3.37\blur3\fscx100.6\fscy84.2\fax0.25\frx0.57\fry7.86\frz-15.96\move(840.89,572.77,840.89,-60)}Acvariul Kami-Igusa
 Dialogue: 0,0:00:26.17,0:00:31.93,DedzuyaSigns,,0,0,0,TODO,{\pos(340,368)}Foci
+Dialogue: 0,0:00:35.43,0:00:38.43,DedzuyaSigns,,0,0,0,TODO,{\pos(340,368)}Foci
+Dialogue: 0,0:00:50.86,0:00:52.87,DedzuyaSigns,,0,0,0,,{=1}{\clip()\an4\c&HFFF8DE&\blur1.2\fnSource Sans 3 Medium\b0\fscx35\fscy35\move(1707.27,52,1707.27,131.56,24,1984)}Rechinul alb
 Dialogue: 0,0:02:23.08,0:02:23.12,DedzuyaSigns,,0,0,0,,{=0}{\an2\pos(917.43,156.9)\fscx104.94\fscy104.94\fnSource Sans 3 Black\b0\c&H838B8D&\blur1.31\iclip(m 1182 385 b 1233 431 1322 419 1322 419 l 1339 409 b 1348 403 1352 406 1352 406 1352 406 1372 397 1381 390 1421 404 1443 367 1444 349 1474 300 1471 239 1471 239 1471 239 1474 253 1497 268 1532 283 1591 278 1606 244 1619 193 1644 183 1664 186 1684 189 1686 198 1692 206 1700 165 1647 141 1610 160 1573 179 1545 143 1547 127 1549 110 1544 99 1544 99 1544 99 1532 53 1481 42 1396 29 1380 90 1380 90 1380 90 1349 64 1270 73 1107 97 1115 267 1115 267 1115 267 1125 325 1135 339 l 1142 323 b 1151 361 1182 385 1182 385)}Cabină de schimb - Femei
 Dialogue: 0,0:02:23.12,0:02:23.16,DedzuyaSigns,,0,0,0,,{=0}{\an2\pos(917.37,156.08)\fscx105.12\fscy105.12\fnSource Sans 3 Black\b0\c&H838B8D&\blur1.31\iclip(m 1182 385 b 1233 431 1322 419 1322 419 l 1339 409 b 1348 403 1352 406 1352 406 1352 406 1372 397 1381 390 1421 404 1443 367 1444 349 1474 300 1471 239 1471 239 1471 239 1474 253 1497 268 1532 283 1591 278 1606 244 1619 193 1644 183 1664 186 1684 189 1686 198 1692 206 1700 165 1647 141 1610 160 1573 179 1545 143 1547 127 1549 110 1544 99 1544 99 1544 99 1532 53 1481 42 1396 29 1380 90 1380 90 1380 90 1349 64 1270 73 1107 97 1115 267 1115 267 1115 267 1125 325 1135 339 l 1142 323 b 1151 361 1182 385 1182 385)}Cabină de schimb - Femei
 Dialogue: 0,0:02:23.16,0:02:23.21,DedzuyaSigns,,0,0,0,,{=0}{\an2\pos(917.3,155.26)\fscx105.3\fscy105.3\fnSource Sans 3 Black\b0\c&H838B8D&\blur1.32\iclip(m 1182 385 b 1233 431 1322 419 1322 419 l 1339 409 b 1348 403 1352 406 1352 406 1352 406 1372 397 1381 390 1421 404 1443 367 1444 349 1474 300 1471 239 1471 239 1471 239 1474 253 1497 268 1532 283 1591 278 1606 244 1619 193 1644 183 1664 186 1684 189 1686 198 1692 206 1700 165 1647 141 1610 160 1573 179 1545 143 1547 127 1549 110 1544 99 1544 99 1544 99 1532 53 1481 42 1396 29 1380 90 1380 90 1380 90 1349 64 1270 73 1107 97 1115 267 1115 267 1115 267 1125 325 1135 339 l 1142 323 b 1151 361 1182 385 1182 385)}Cabină de schimb - Femei
@@ -223,24 +227,99 @@ Dialogue: 0,0:02:27.00,0:02:27.04,DedzuyaSigns,,0,0,0,,{=0}{\an2\pos(911.16,69.9
 Dialogue: 0,0:03:11.96,0:03:15.47,DedzuyaSigns,,0,0,0,TODO,{\an2\fs100\fnAdwaita Sans\b1\c&HE9E0B4&\3c&HC7BC85&\4a&H9D&\blur3\fax0.24\fscx111.10\fscy120.85\xbord3.33\ybord2.32\xshad-8.89\yshad3.13\frx0.636\fry11.12\frz342\move(723.87,228.31,723.87,-104.55)}Acvariul Kami-Igusa
 Dialogue: 0,0:03:15.47,0:03:16.34,DedzuyaSigns,,0,0,0,TODO,{\pos(216,694)}Jucării de pluș
 Dialogue: 0,0:03:15.47,0:03:16.34,DedzuyaSigns,,0,0,0,TODO,{\pos(404,818)}50% reducere
-Dialogue: 0,0:03:21.60,0:03:23.47,DedzuyaSigns,,0,0,0,TODO,{\c&HC6BAB5&\fnCovered By Your Grace\bord0\shad0\frz15.98\fs40\move(1101.333,563,1101.333,1115.997,60,1870)}Rechin >:3
-Dialogue: 0,0:03:39.32,0:03:40.45,DedzuyaSigns,,0,0,0,TODO,{\c&H7B6563&\fnCovered By Your Grace\bord0\shad0\fs30\frz8.342\pos(1058.666,1038.666)}Rechin >:3
-Dialogue: 0,0:03:40.45,0:03:40.58,DedzuyaSigns,,0,0,0,TODO,{\c&H7B6563&\fnCovered By Your Grace\bord0\shad0\fs30\pos(1060.666,1032.666)\frz12.75}Rechin >:3
-Dialogue: 0,0:03:40.58,0:03:40.70,DedzuyaSigns,,0,0,0,TODO,{\c&H7B6563&\fnCovered By Your Grace\bord0\shad0\fs30\pos(1062.666,1026.666)\frz12.75}Rechin >:3
-Dialogue: 0,0:03:40.70,0:03:40.83,DedzuyaSigns,,0,0,0,TODO,{\c&H7B6563&\fnCovered By Your Grace\bord0\shad0\fs30\pos(1068.666,1020.666)\frz12.75}Rechin >:3
-Dialogue: 0,0:03:40.83,0:03:42.33,DedzuyaSigns,,0,0,0,TODO,{\c&H7B6563&\fnCovered By Your Grace\bord0\shad0\fs30\pos(1073.666,1010.666)\frz12.75}Rechin >:3
-Dialogue: 0,0:03:53.50,0:03:56.51,DedzuyaSigns,,0,0,0,TODO,{\c&H7B6563&\fnCovered By Your Grace\bord0\shad0\fs20\pos(1324,934)}Rechin >:3
-Dialogue: 0,0:04:15.03,0:04:19.03,DedzuyaSigns,,0,0,0,TODO,{\c&H7B6563&\fnCovered By Your Grace\bord0\shad0\fs22\frz12.75\pos(1158.999,965.333)}Rechin >:3
-Dialogue: 0,0:04:22.28,0:04:22.41,DedzuyaSigns,,0,0,0,TODO,{\c&H7B6563&\fnCovered By Your Grace\bord0\shad0\fs22\frz12.75\pos(858.999,803.999)}Rechin >:3
-Dialogue: 0,0:04:22.41,0:04:22.53,DedzuyaSigns,,0,0,0,TODO,{\c&H7B6563&\fnCovered By Your Grace\bord0\shad0\fs22\frz12.75\pos(867.999,805.999)}Rechin >:3
-Dialogue: 0,0:04:22.53,0:04:23.78,DedzuyaSigns,,0,0,0,TODO,{\c&H7B6563&\fnCovered By Your Grace\bord0\shad0\fs22\frz12.75\pos(880.999,804.999)}Rechin >:3
-Dialogue: 0,0:04:23.78,0:04:23.91,DedzuyaSigns,,0,0,0,TODO,{\c&H7B6563&\fnCovered By Your Grace\bord0\shad0\fs22\frz12.75\pos(892.999,804.999)}Rechin >:3
-Dialogue: 0,0:04:23.91,0:04:24.04,DedzuyaSigns,,0,0,0,TODO,{\c&H7B6563&\fnCovered By Your Grace\bord0\shad0\fs22\frz12.75\pos(900.999,805.999)}Rechin >:3
-Dialogue: 0,0:04:24.04,0:04:24.66,DedzuyaSigns,,0,0,0,TODO,{\c&H7B6563&\fnCovered By Your Grace\bord0\shad0\fs22\frz12.75\pos(905.999,805.999)}Rechin >:3
-Dialogue: 0,0:04:24.66,0:04:24.79,DedzuyaSigns,,0,0,0,TODO,{\c&H7B6563&\fnCovered By Your Grace\bord0\shad0\fs22\frz12.75\pos(895.999,803.999)}Rechin >:3
-Dialogue: 0,0:04:24.79,0:04:24.91,DedzuyaSigns,,0,0,0,TODO,{\c&H7B6563&\fnCovered By Your Grace\bord0\shad0\fs22\pos(885.999,803.999)\frz15.14}Rechin >:3
-Dialogue: 0,0:04:24.91,0:04:25.04,DedzuyaSigns,,0,0,0,TODO,{\c&H7B6563&\fnCovered By Your Grace\bord0\shad0\fs22\pos(874.999,803.999)\frz15.14}Rechin >:3
-Dialogue: 0,0:04:25.04,0:04:26.29,DedzuyaSigns,,0,0,0,TODO,{\c&H7B6563&\fnCovered By Your Grace\bord0\shad0\fs22\pos(860.999,803.999)\frz15.14}Rechin >:3
+Dialogue: 0,0:03:21.60,0:03:21.68,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.71,530.71)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:21.68,0:03:21.72,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.7,541.21)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:21.72,0:03:21.76,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.71,552.25)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:21.76,0:03:21.81,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.71,563.77)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:21.81,0:03:21.85,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.71,575.66)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:21.85,0:03:21.89,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.7,587.81)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:21.89,0:03:21.93,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.71,600.26)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:21.93,0:03:21.97,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.7,612.9)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:21.97,0:03:22.01,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.7,625.74)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:22.01,0:03:22.06,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.7,638.72)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:22.06,0:03:22.10,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.71,651.79)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:22.10,0:03:22.14,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.7,665)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:22.14,0:03:22.18,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.71,678.31)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:22.18,0:03:22.22,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.71,691.68)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:22.22,0:03:22.27,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.7,705.11)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:22.27,0:03:22.31,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.71,718.62)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:22.31,0:03:22.35,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.7,732.13)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:22.35,0:03:22.39,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.68,745.65)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:22.39,0:03:22.43,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.69,759.24)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:22.43,0:03:22.47,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.69,772.83)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:22.47,0:03:22.52,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.68,786.41)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:22.52,0:03:22.56,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.71,800)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:22.56,0:03:22.60,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.71,813.59)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:22.60,0:03:22.64,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.68,827.19)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:22.64,0:03:22.68,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.7,840.75)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:22.68,0:03:22.72,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.69,854.31)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:22.72,0:03:22.77,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.68,867.84)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:22.77,0:03:22.81,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.68,881.35)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:22.81,0:03:22.85,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.69,894.85)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:22.85,0:03:22.89,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.67,908.33)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:22.89,0:03:22.93,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.68,921.73)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:22.93,0:03:22.97,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.66,935.11)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:22.97,0:03:23.02,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.69,948.44)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:23.02,0:03:23.06,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.68,961.75)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:23.06,0:03:23.10,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.67,975.01)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:23.10,0:03:23.14,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.69,988.2)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:23.14,0:03:23.18,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.69,1001.35)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:23.18,0:03:23.22,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.68,1014.42)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:23.22,0:03:23.27,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.69,1027.42)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:23.27,0:03:23.31,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.68,1040.41)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:23.31,0:03:23.35,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.69,1053.29)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:23.35,0:03:23.39,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.68,1066.13)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:23.39,0:03:23.43,DedzuyaSigns,,0,0,0,,{=5}{\an8\pos(1094.7,1078.87)\fscx60\fscy60\frz16.23\fnNothing You Could Say\c&HC5B8B5&\blur0.9\fry1}Rechin >:3
+Dialogue: 0,0:03:39.32,0:03:40.45,DedzuyaSigns,,0,0,0,,{=6}{\an8\pos(1058.72,1014)\fscx40\fscy40\frz13.37\fry1\fnNothing You Could Say\c&H755F60&\blur0.9}Rechin >:3
+Dialogue: 0,0:03:40.45,0:03:40.58,DedzuyaSigns,,0,0,0,,{=6}{\an8\pos(1061.79,1007.56)\fscx40\fscy40\frz13.37\fry1\fnNothing You Could Say\c&H755F60&\blur0.9}Rechin >:3
+Dialogue: 0,0:03:40.58,0:03:40.70,DedzuyaSigns,,0,0,0,,{=6}{\an8\pos(1066.14,1000.42)\fscx40\fscy40\frz13.37\fry1\fnNothing You Could Say\c&H755F60&\blur0.9}Rechin >:3
+Dialogue: 0,0:03:40.70,0:03:40.83,DedzuyaSigns,,0,0,0,,{=6}{\an8\pos(1070.28,992.72)\fscx40\fscy40\frz13.37\fry1\fnNothing You Could Say\c&H755F60&\blur0.9}Rechin >:3
+Dialogue: 0,0:03:40.83,0:03:42.33,DedzuyaSigns,,0,0,0,,{=6}{\an8\pos(1074.61,985.15)\fscx40\fscy40\frz13.37\fry1\fnNothing You Could Say\c&H755F60&\blur0.9}Rechin >:3
+Comment: 0,0:03:39.32,0:03:42.33,DedzuyaSigns,,0,0,0,,{=6}{\an7\blur5\bord0\shad0\fscx100\fscy100\pos(1724.86,176.57)\p1\c&HC29D82&}m -41 9 l 46 9 46 43 -41 43
+Comment: 1,0:03:39.32,0:03:42.33,DedzuyaSigns,,0,0,0,,{=6}{\an8\fnAveria Libre\b1\c&HEBEBF7&\blur1\fscx40\fscy40\pos(1727.11,181.3)}Pe aici
+Dialogue: 0,0:03:39.32,0:03:42.33,DedzuyaSigns,,0,0,0,,{=6}{\an7\blur1\bord0\shad0\fscx100\fscy100\pos(1678.86,1050.29)\p1\c&H5A54C7&}m -70 -20 l 72 -20 72 22 -70 22
+Dialogue: 1,0:03:39.32,0:03:42.33,DedzuyaSigns,,0,0,0,,{=6}{\c&HB6AFD7&\blur1.1\fscx62\fscy62\pos(1678.86,1050.29)\fnAveria Libre\fsp1}Hidrant
+Dialogue: 0,0:03:49.25,0:03:53.50,DedzuyaSigns,,0,0,0,,{\an7\blur5\bord0\shad0\fscx100\fscy100\pos(1953.6,42.8)\p1\c&HC89F89&}m -85 4 l -31 4 -31 46 -85 46
+Dialogue: 1,0:03:49.25,0:03:53.50,DedzuyaSigns,,0,0,0,,{\an8\fnAveria Libre\b1\c&HF4F0F8&\blur2.2\fscx60\fscy60\pos(1953.6,42.8)}Pe aici
+Dialogue: 0,0:03:53.50,0:03:56.51,DedzuyaSigns,,0,0,0,,{\an8\pos(1329,921)\fscx28\fscy28\frz8.583\fry10\fnNothing You Could Say\bord0.2\xshad0.001\4c&H695454&\alpha&HFF&\4a&H00&\blur1\ko0}Rechin >:3
+Dialogue: 0,0:03:53.50,0:03:56.51,DedzuyaSigns,,0,0,0,,{\an7\blur5\bord0\shad0\fscx100\fscy100\pos(1397.57,147.14)\p1\c&HC49984&}m -56 3 l 54 3 54 40 -56 40
+Dialogue: 1,0:03:53.50,0:03:56.51,DedzuyaSigns,,0,0,0,,{\an8\fnAveria Libre\b1\c&HF8F6FA&\blur1.2\fscx50\fscy50\pos(1397.57,142.14)}Pe aici
+Dialogue: 0,0:04:15.03,0:04:19.03,DedzuyaSigns,,0,0,0,,{\an8\fscx32\fscy32\fry1\fnNothing You Could Say\c&H755F60&\blur0.9\pos(1160.44,950)\frz16.92}Rechin >:3
+Dialogue: 0,0:04:22.03,0:04:22.16,DedzuyaSigns,,0,0,0,,{=24}{\an8\pos(836.56,785.4)\org(835.4,798.51)\fscx28.73\fscy34.97\frz17.041\fry-22.53\frx2.246\fax-0.107\fnNothing You Could Say\c&H705357&\blur0.9\clip(m 793.41 796.71 l 832.36 789.18 835.29 818.35 801.41 821.65)}Rechin >:3
+Dialogue: 0,0:04:22.28,0:04:22.41,DedzuyaSigns,,0,0,0,,{=13}{\an8\pos(851.367,784.554)\org(862,785)\fscx30.238\fscy35.794\frz17.321\fry-17.684\frx2.195\fax-0.1\fnNothing You Could Say\c&H755F60&\blur0.9}Rechin >:3
+Dialogue: 0,0:04:22.41,0:04:22.53,DedzuyaSigns,,0,0,0,,{=14}{\an8\pos(863.225,789.121)\org(862,785)\fscx33.448\fscy35.358\frz16.659\fry-24.151\frx4.596\fax0.001\fnNothing You Could Say\c&H755F60&\blur0.9}Rechin >:3
+Dialogue: 0,0:04:22.53,0:04:23.78,DedzuyaSigns,,0,0,0,,{=15}{\an8\pos(874.231,792.821)\org(862,785)\fscx31.932\fscy34.698\frz18.831\fry-8.008\frx1.616\fax-0.049\fnNothing You Could Say\c&H755F60&\blur0.9}Rechin >:3
+Dialogue: 0,0:04:23.78,0:04:23.91,DedzuyaSigns,,0,0,0,,{=16}{\an8\pos(889.206,796.926)\org(862,785)\fscx31.172\fscy32.93\frz18.662\fry-5.095\frx0.433\fax-0.037\fnNothing You Could Say\c&H755F60&\blur0.9}Rechin >:3
+Dialogue: 0,0:04:23.91,0:04:24.04,DedzuyaSigns,,0,0,0,,{=17}{\an8\pos(896.437,799.89)\org(862,785)\fscx31.012\fscy31.867\frz19.172\fry-5.383\frx0.281\fax-0.033\fnNothing You Could Say\c&H755F60&\blur0.9}Rechin >:3
+Dialogue: 0,0:04:24.04,0:04:24.66,DedzuyaSigns,,0,0,0,,{=18}{\an8\pos(901.708,801.908)\org(862,785)\fscx30.994\fscy31.666\frz19.673\fry-4.727\frx0.151\fax-0.04\fnNothing You Could Say\c&H755F60&\blur0.9}Rechin >:3
+Dialogue: 0,0:04:24.66,0:04:24.79,DedzuyaSigns,,0,0,0,,{=19}{\an8\pos(892.866,798.797)\org(862,785)\fscx31.277\fscy30.365\frz20.243\fry-5.163\frx-0.237\fax-0.012\fnNothing You Could Say\c&H755F60&\blur0.9}Rechin >:3
+Dialogue: 0,0:04:24.79,0:04:24.91,DedzuyaSigns,,0,0,0,,{=20}{\an8\pos(882.499,794.846)\org(862,785)\fscx31.91\fscy31.608\frz21.158\fry-3.436\frx1.011\fax-0.029\fnNothing You Could Say\c&H755F60&\blur0.9}Rechin >:3
+Dialogue: 0,0:04:24.91,0:04:25.04,DedzuyaSigns,,0,0,0,,{=21}{\an8\pos(873.46,790.394)\org(862,785)\fscx32.151\fscy31.388\frz21.979\fry0.402\frx-1.048\fax0.015\fnNothing You Could Say\c&H755F60&\blur0.9}Rechin >:3
+Dialogue: 0,0:04:25.04,0:04:26.29,DedzuyaSigns,,0,0,0,,{=22}{\an8\pos(862,785)\org(862,785)\fscx32\fscy32\frz22.23\fry1\fnNothing You Could Say\c&H755F60&\blur0.9}Rechin >:3
+Dialogue: 0,0:04:26.29,0:04:26.33,DedzuyaSigns,,0,0,0,,{=12}{\an8\pos(786.89,574.04)\fscx18\fscy18\frz9.77\fry45\fnNothing You Could Say\bord0.2\xshad0.001\4c&H5D4949&\alpha&HFF&\4a&H00&\blur1\ko0}Rechin >:3
+Dialogue: 0,0:04:26.33,0:04:26.37,DedzuyaSigns,,0,0,0,,{=12}{\an8\pos(782.54,574.71)\fscx18.15\fscy18.15\frz9.77\fry45\fnNothing You Could Say\bord0.2\xshad0.001\4c&H5D4949&\alpha&HFF&\4a&H00&\blur1.01\ko0}Rechin >:3
+Dialogue: 0,0:04:26.37,0:04:26.41,DedzuyaSigns,,0,0,0,,{=12}{\an8\pos(777.73,575.39)\fscx18.31\fscy18.31\frz9.77\fry45\fnNothing You Could Say\bord0.2\xshad0.001\4c&H5D4949&\alpha&HFF&\4a&H00&\blur1.02\ko0}Rechin >:3
+Dialogue: 0,0:04:26.41,0:04:26.45,DedzuyaSigns,,0,0,0,,{=12}{\an8\pos(773.1,576.22)\fscx18.68\fscy18.68\frz9.77\fry45\fnNothing You Could Say\bord0.21\xshad0.001\4c&H5D4949&\alpha&HFF&\4a&H00&\blur1.04\ko0}Rechin >:3
+Dialogue: 0,0:04:26.45,0:04:26.50,DedzuyaSigns,,0,0,0,,{=12}{\an8\pos(768.86,576.78)\fscx18.68\fscy18.68\frz9.77\fry45\fnNothing You Could Say\bord0.21\xshad0.001\4c&H5D4949&\alpha&HFF&\4a&H00&\blur1.04\ko0}Rechin >:3
+Dialogue: 0,0:04:26.50,0:04:26.54,DedzuyaSigns,,0,0,0,,{=12}{\an8\pos(765.62,577.26)\fscx18.76\fscy18.76\frz9.77\fry45\fnNothing You Could Say\bord0.21\xshad0.001\4c&H5D4949&\alpha&HFF&\4a&H00&\blur1.04\ko0}Rechin >:3
+Dialogue: 0,0:04:26.54,0:04:28.29,DedzuyaSigns,,0,0,0,,{=12}{\an8\pos(764.24,577.53)\fscx18.86\fscy18.86\frz9.82\fry45\fnNothing You Could Say\bord0.21\xshad0.001\4c&H5D4949&\alpha&HFF&\4a&H00&\blur1.05\ko0}Rechin >:3
+Dialogue: 0,0:04:26.54,0:04:28.29,DedzuyaSigns,,0,0,0,,{=12=23}{\pos(405.978,144.265)\org(401.143,144.265)\frz7.532\fry1.017\frx0.287\fax-0.129}Program
 
 [Aegisub Extradata]
 Data: 0,a-mo,e{"originalText"#3A"{\\an2\\c&H838B8D&\\blur1.5\\fnSource Sans 3\\b1\\fscx120\\fscy120\\pos(911.67#2C90)}Cabină de probă - Femei"#2C"uuid"#3A"828b7c2d-f8a8-4da9-9531-fc8510c8ce40"}
+Data: 1,a-mo,e{"originalText"#3A"{\\an4\\c&HFFF8DE&\\blur1.2\\fnSource Sans 3 Medium\\b0\\fscx35\\fscy35\\pos(1707.27#2C52)}Rechinul alb"#2C"uuid"#3A"2d818c9b-8963-4b9c-902b-249d5e7e11b6"}
+Data: 5,a-mo,e{"originalText"#3A"{\\c&HC5B8B5&\\an8\\fscx60\\fscy60\\fnNothing You Could Say\\b0\\blur0.9\\frz16.23\\pos(1094.71#2C530.71)}Rechin >#3A3"#2C"uuid"#3A"ce8d69c7-6c17-42f0-954e-7124f40d09f0"}
+Data: 6,a-mo,e{"originalText"#3A"{\\an8\\fscx40\\fscy40\\fnNothing You Could Say\\c&H755F60&\\blur0.9\\fry1\\frz13.37\\pos(1058.72#2C1014)}Rechin >#3A3"#2C"uuid"#3A"23d4c648-2106-4780-ad9d-38a02419d03e"}
+Data: 12,a-mo,e{"originalText"#3A"{\\an8\\fscx18\\fscy18\\fry45\\fnNothing You Could Say\\bord0.2\\xshad0.001\\4c&H5D4949&\\alpha&HFF&\\4a&H00&\\blur1\\ko0\\frz9.768\\pos(786.89#2C574.04)}Rechin >#3A3"#2C"uuid"#3A"d00b91b2-fbb3-4b1b-906a-82703a18c4fa"}
+Data: 13,_aegi_perspective_ambient_plane,e829.6;746.48#7C876.725;752.93#7C871.364;801.411#7C824.48;792.468
+Data: 14,_aegi_perspective_ambient_plane,e838.638;749.462#7C890.55;753.461#7C885.706;801.697#7C833.856;793.982
+Data: 15,_aegi_perspective_ambient_plane,e847.613;749.031#7C901.661;753.352#7C898.311;800.574#7C844.21;794.947
+Data: 16,_aegi_perspective_ambient_plane,e863.45;750.044#7C916.916;754.105#7C913.594;798.904#7C860.181;794.03
+Data: 17,_aegi_perspective_ambient_plane,e871.273;751.768#7C924.692;754.759#7C921.57;798.379#7C868.223;794.566
+Data: 18,_aegi_perspective_ambient_plane,e877.019;751.922#7C930.347;754.446#7C927.268;797.913#7C874.015;794.656
+Data: 19,_aegi_perspective_ambient_plane,e866.668;754.088#7C920.479;754.915#7C918.127;796.519#7C864.423;794.933
+Data: 20,_aegi_perspective_ambient_plane,e854.955;752.517#7C909.119;753.134#7C907.158;796.199#7C852.911;795.003
+Data: 21,_aegi_perspective_ambient_plane,e842.548;752.738#7C897.732;752.339#7C897.664;794.257#7C842.615;794.578
+Data: 22,_aegi_perspective_ambient_plane,e830.125;751.125#7C884.875;751.125#7C884.875;793.875#7C830.125;793.875
+Data: 23,_aegi_perspective_ambient_plane,e191.38;124.39#7C605.54;70.77#7C606.15;163.69#7C191.38;219.69
+Data: 24,_aegi_perspective_ambient_plane,e867.81;1033.55#7C917.06;1029.50#7C872.20;806.86#7C828.09;820.16
