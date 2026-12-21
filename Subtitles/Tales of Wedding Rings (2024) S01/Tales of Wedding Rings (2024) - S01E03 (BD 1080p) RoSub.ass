@@ -178,7 +178,7 @@ Dialogue: 99,0:09:42.26,0:09:44.81,Dialogue,Nef,0,0,0,,Bleah!
 Dialogue: 99,0:09:46.15,0:09:47.35,Dialogue,Jade,0,0,0,,Știam eu!
 Dialogue: 99,0:09:47.76,0:09:51.57,Dialogue,Jade,0,0,0,,Nu încape îndoială! \NEl e făptașul!
 Dialogue: 99,0:09:54.55,0:09:56.84,Dialogue,Peridot,0,0,0,,Așa este, Jade.
-Dialogue: 99,0:09:58.77,0:10:00.45,Dialogue,Jade,0,0,0,,Elder!
+Dialogue: 99,0:09:58.77,0:10:00.45,Dialogue,Jade,0,0,0,,Străbuno!
 Dialogue: 99,0:10:00.45,0:10:04.67,Dialogue,Peridot,0,0,0,,Regele Inelelor a plecat cu \Ndomnița Inelului Vântului.
 Dialogue: 99,0:10:04.67,0:10:06.62,Dialogue,Peridot,0,0,0,,Cei doi au fugit împreună.
 Dialogue: 99,0:10:06.62,0:10:07.87,Dialogue,Jade,0,0,0,,A-Au fugit împreună?!
@@ -400,47 +400,47 @@ Dialogue: 0,0:03:00.54,0:03:06.09,OP TL,,0,0,0,,{\c&H4FACC4&\blur5\fad(200,200)}
 Dialogue: 1,0:03:00.54,0:03:06.09,OP TL,,0,0,0,,{\bord0\shad0\blur0.6\fad(200,200)}Totul a început când mâinile noastre s-au atins
 Dialogue: 0,0:03:06.09,0:03:11.89,OP TL,,0,0,0,,{\c&H4FACC4&\blur5\fad(200,200)}Destinul ne-a fost hotărât încă de la naștere
 Dialogue: 1,0:03:06.09,0:03:11.89,OP TL,,0,0,0,,{\bord0\shad0\blur0.6\fad(200,200)}Destinul ne-a fost hotărât încă de la naștere
-Dialogue: 0,0:03:11.89,0:03:17.52,OP TL,,0,0,0,,{\c&H4FACC4&\blur5\fad(200,200)}Privirea ta, din acea zi, care mi-a străpuns inima
-Dialogue: 1,0:03:11.89,0:03:17.52,OP TL,,0,0,0,,{\bord0\shad0\blur0.6\fad(200,200)}Privirea ta, din acea zi, care mi-a străpuns inima
-Dialogue: 0,0:03:17.52,0:03:23.15,OP TL,,0,0,0,,{\c&H4FACC4&\blur5\fad(200,200)}Pasiunea și sentimentele mele transced toate cuvintele
-Dialogue: 1,0:03:17.52,0:03:23.15,OP TL,,0,0,0,,{\bord0\shad0\blur0.6\fad(200,200)}Pasiunea și sentimentele mele transced toate cuvintele
-Dialogue: 0,0:03:23.15,0:03:25.69,OP TL,,0,0,0,,{\c&H4FACC4&\blur5\fad(200,200)}Ochii tăi plini cu determinare
-Dialogue: 1,0:03:23.15,0:03:25.69,OP TL,,0,0,0,,{\bord0\shad0\blur0.6\fad(200,200)}Ochii tăi plini cu determinare
-Dialogue: 0,0:03:25.69,0:03:29.20,OP TL,,0,0,0,,{\c&H4FACC4&\blur5\fad(200,200)}Și credința ta care se agață de adevăr,
-Dialogue: 1,0:03:25.69,0:03:29.20,OP TL,,0,0,0,,{\bord0\shad0\blur0.6\fad(200,200)}Și credința ta care se agață de adevăr,
+Dialogue: 0,0:03:11.89,0:03:17.52,OP TL,,0,0,0,,{\c&H4FACC4&\blur5\fad(200,200)}Privirea ta din acea zi mi-a străpuns inima
+Dialogue: 1,0:03:11.89,0:03:17.52,OP TL,,0,0,0,,{\bord0\shad0\blur0.6\fad(200,200)}Privirea ta din acea zi mi-a străpuns inima
+Dialogue: 0,0:03:17.52,0:03:23.15,OP TL,,0,0,0,,{\c&H4FACC4&\blur5\fad(200,200)}Iar parsiunea și sentimentele mele sunt mai presus decât orice cuvinte
+Dialogue: 1,0:03:17.52,0:03:23.15,OP TL,,0,0,0,,{\bord0\shad0\blur0.6\fad(200,200)}Iar parsiunea și sentimentele mele sunt mai presus decât orice cuvinte
+Dialogue: 0,0:03:23.15,0:03:25.69,OP TL,,0,0,0,,{\c&H4FACC4&\blur5\fad(200,200)}Ochii tăi plini de determinare
+Dialogue: 1,0:03:23.15,0:03:25.69,OP TL,,0,0,0,,{\bord0\shad0\blur0.6\fad(200,200)}Ochii tăi plini de determinare
+Dialogue: 0,0:03:25.69,0:03:29.20,OP TL,,0,0,0,,{\c&H4FACC4&\blur5\fad(200,200)}Și credința ta care caută adevărul,
+Dialogue: 1,0:03:25.69,0:03:29.20,OP TL,,0,0,0,,{\bord0\shad0\blur0.6\fad(200,200)}Și credința ta care caută adevărul,
 Dialogue: 0,0:03:29.46,0:03:31.99,OP TL,,0,0,0,,{\c&H4FACC4&\blur5\fad(200,200)}Chiar și atunci când singurătatea te cuprinde,
 Dialogue: 1,0:03:29.46,0:03:31.99,OP TL,,0,0,0,,{\bord0\shad0\blur0.6\fad(200,200)}Chiar și atunci când singurătatea te cuprinde,
 Dialogue: 0,0:03:32.43,0:03:36.68,OP TL,,0,0,0,,{\c&H4FACC4&\blur5\fad(200,200)}Strălucirea lor continuă să dăinuie
 Dialogue: 1,0:03:32.44,0:03:36.68,OP TL,,0,0,0,,{\bord0\shad0\blur0.6\fad(200,200)}Strălucirea lor continuă să dăinuie
-Dialogue: 0,0:03:36.68,0:03:42.38,OP TL,,0,0,0,,{\c&H4FACC4&\blur5\fad(200,200)}Vreau să apăr orice viitor ai alege
-Dialogue: 1,0:03:36.68,0:03:42.38,OP TL,,0,0,0,,{\bord0\shad0\blur0.6\fad(200,200)}Vreau să apăr orice viitor ai alege
+Dialogue: 0,0:03:36.68,0:03:42.38,OP TL,,0,0,0,,{\c&H4FACC4&\blur5\fad(200,200)}Vreau să apăr orice viitor vei alege
+Dialogue: 1,0:03:36.68,0:03:42.38,OP TL,,0,0,0,,{\bord0\shad0\blur0.6\fad(200,200)}Vreau să apăr orice viitor vei alege
 Dialogue: 0,0:03:42.38,0:03:48.00,OP TL,,0,0,0,,{\c&H4FACC4&\blur5\fad(200,200)}Nu te voi lăsa să mergi de unul singur
 Dialogue: 1,0:03:42.38,0:03:48.00,OP TL,,0,0,0,,{\bord0\shad0\blur0.6\fad(200,200)}Nu te voi lăsa să mergi de unul singur
 Dialogue: 0,0:03:48.00,0:03:53.81,OP TL,,0,0,0,,{\c&H4FACC4&\blur5\fad(200,200)}Îmi încrunt privirea ca să pot înfrunta vânturile puternice
 Dialogue: 1,0:03:48.00,0:03:53.81,OP TL,,0,0,0,,{\bord0\shad0\blur0.6\fad(200,200)}Îmi încrunt privirea ca să pot înfrunta vânturile puternice
-Dialogue: 0,0:03:53.81,0:03:59.69,OP TL,,0,0,0,,{\c&H4FACC4&\blur5\fad(200,200)}Voi lumina chiar și abisul întunecat
-Dialogue: 1,0:03:53.81,0:03:59.69,OP TL,,0,0,0,,{\bord0\shad0\blur0.6\fad(200,200)}Voi lumina chiar și abisul întunecat
-Dialogue: 0,0:03:59.69,0:04:07.28,OP TL,,0,0,0,,{\c&H4FACC4&\blur5\fad(200,200)}Și-ți promit că voi merge oriunde ne va conduce destinul
-Dialogue: 1,0:03:59.69,0:04:07.28,OP TL,,0,0,0,,{\bord0\shad0\blur0.6\fad(200,200)}Și-ți promit că voi merge oriunde ne va conduce destinul
+Dialogue: 0,0:03:53.81,0:03:59.69,OP TL,,0,0,0,,{\c&H4FACC4&\blur5\fad(200,200)}Îți voi lumina drumul în abisul cel întunecat
+Dialogue: 1,0:03:53.81,0:03:59.69,OP TL,,0,0,0,,{\bord0\shad0\blur0.6\fad(200,200)}Îți voi lumina drumul în abisul cel întunecat
+Dialogue: 0,0:03:59.69,0:04:07.28,OP TL,,0,0,0,,{\c&H4FACC4&\blur5\fad(200,200)}Și promit să-ți fiu alături oriunde ne va conduce destinul
+Dialogue: 1,0:03:59.69,0:04:07.28,OP TL,,0,0,0,,{\bord0\shad0\blur0.6\fad(200,200)}Și promit să-ți fiu alături oriunde ne va conduce destinul
 Dialogue: 0,0:04:07.28,0:04:10.76,OP TL,,0,0,0,,{\c&H4FACC4&\blur5\fad(200,200)}Logodnă, jur pe ochii tăi
 Dialogue: 1,0:04:07.28,0:04:10.76,OP TL,,0,0,0,,{\bord0\shad0\blur0.6\fad(200,200)}Logodnă, jur pe ochii tăi
 Comment: 0,0:22:54.19,0:22:54.24,ED TL,,0,0,0,,{ED first panties frame}
 Dialogue: 0,0:22:26.21,0:22:32.09,ED TL,,0,0,0,,{\c&HFFFFFF&\blur7\fad(200,200)}Nu am reușit să-ți spun de ce vreau să fiu cu tine,
 Dialogue: 1,0:22:26.21,0:22:32.09,ED TL,,0,0,0,,{\bord0\blur0.6\fad(200,200)}Nu am reușit să-ți spun de ce vreau să fiu cu tine,
-Dialogue: 0,0:22:33.57,0:22:39.37,ED TL,,0,0,0,,{\c&HFFFFFF&\blur7\fad(200,200)}dar nu am putut găsi niciun motiv pentru care să plec
-Dialogue: 1,0:22:33.57,0:22:39.37,ED TL,,0,0,0,,{\bord0\blur0.6\fad(200,200)}dar nu am putut găsi niciun motiv pentru care să plec
-Dialogue: 0,0:22:40.78,0:22:47.03,ED TL,,0,0,0,,{\c&HFFFFFF&\blur7\fad(200,200)}Cuvintele deșarte, pe care le-am înghițit atunci în sec,
-Dialogue: 1,0:22:40.78,0:22:47.03,ED TL,,0,0,0,,{\bord0\blur0.6\fad(200,200)}Cuvintele deșarte, pe care le-am înghițit atunci în sec,
-Dialogue: 0,0:22:48.23,0:22:54.19,ED TL,,0,0,0,,{\c&HFFFFFF&\blur7\fad(200,200)}încă le port cu mine, neputând să ți le spun
-Dialogue: 1,0:22:48.23,0:22:54.19,ED TL,,0,0,0,,{\bord0\blur0.6\fad(200,200)}încă le port cu mine, neputând să ți le spun
+Dialogue: 0,0:22:33.57,0:22:39.37,ED TL,,0,0,0,,{\c&HFFFFFF&\blur7\fad(200,200)}dar nu am putut găsi nici un motiv pentru care să plec
+Dialogue: 1,0:22:33.57,0:22:39.37,ED TL,,0,0,0,,{\bord0\blur0.6\fad(200,200)}dar nu am putut găsi nici un motiv pentru care să plec
+Dialogue: 0,0:22:40.78,0:22:47.03,ED TL,,0,0,0,,{\c&HFFFFFF&\blur7\fad(200,200)}Cuvintele deșarte pe care le-am înghițit atunci în sec,
+Dialogue: 1,0:22:40.78,0:22:47.03,ED TL,,0,0,0,,{\bord0\blur0.6\fad(200,200)}Cuvintele deșarte pe care le-am înghițit atunci în sec,
+Dialogue: 0,0:22:48.23,0:22:54.19,ED TL,,0,0,0,,{\c&HFFFFFF&\blur7\fad(200,200)}continui să le port cu mine, neputând să ți le spun
+Dialogue: 1,0:22:48.23,0:22:54.19,ED TL,,0,0,0,,{\bord0\blur0.6\fad(200,200)}continui să le port cu mine, neputând să ți le spun
 Dialogue: 0,0:22:54.19,0:22:58.06,ED TL,,0,0,0,,{\c&HFFFFFF&\blur7\fad(200,200)}Chiar și așa, lacrimile pe care le-am vărsat
 Dialogue: 1,0:22:54.19,0:22:58.06,ED TL,,0,0,0,,{\bord0\blur0.6\fad(200,200)}Chiar și așa, lacrimile pe care le-am vărsat
 Dialogue: 0,0:22:58.06,0:23:01.50,ED TL,,0,0,0,,{\c&HFFFFFF&\blur7\fad(200,200)}vor fi uitate, într-o bună zi, nu-i așa?
 Dialogue: 1,0:22:58.06,0:23:01.50,ED TL,,0,0,0,,{\bord0\blur0.6\fad(200,200)}vor fi uitate, într-o bună zi, nu-i așa?
-Dialogue: 0,0:23:01.50,0:23:06.08,ED TL,,0,0,0,,{\c&HFFFFFF&\blur7\fad(200,200)}Crezând că știu totul, și, de fapt, neștiind nimic
-Dialogue: 1,0:23:01.50,0:23:06.08,ED TL,,0,0,0,,{\bord0\blur0.6\fad(200,200)}Crezând că știu totul, și, de fapt, neștiind nimic
-Dialogue: 0,0:23:06.08,0:23:08.71,ED TL,,0,0,0,,{\c&HFFFFFF&\blur7\fad(200,200)}în sufletul meu
-Dialogue: 1,0:23:06.08,0:23:08.71,ED TL,,0,0,0,,{\bord0\blur0.6\fad(200,200)}în sufletul meu
+Dialogue: 0,0:23:01.50,0:23:06.08,ED TL,,0,0,0,,{\c&HFFFFFF&\blur7\fad(200,200)}Crezând că știu totul și, de fapt, neștiind nimic
+Dialogue: 1,0:23:01.50,0:23:06.08,ED TL,,0,0,0,,{\bord0\blur0.6\fad(200,200)}Crezând că știu totul și, de fapt, neștiind nimic
+Dialogue: 0,0:23:06.08,0:23:08.71,ED TL,,0,0,0,,{\c&HFFFFFF&\blur7\fad(200,200)}în adâncul sufletului meu
+Dialogue: 1,0:23:06.08,0:23:08.71,ED TL,,0,0,0,,{\bord0\blur0.6\fad(200,200)}în adâncul sufletului meu
 Dialogue: 0,0:23:09.53,0:23:12.97,ED TL,,0,0,0,,{\c&HFFFFFF&\blur7\fad(200,200)}Plină mereu de răni,
 Dialogue: 1,0:23:09.53,0:23:12.97,ED TL,,0,0,0,,{\bord0\blur0.6\fad(200,200)}Plină mereu de răni,
 Dialogue: 0,0:23:12.97,0:23:16.16,ED TL,,0,0,0,,{\c&HFFFFFF&\blur7\fad(200,200)}mă întreb dacă mai știu cum să zâmbesc
@@ -449,11 +449,11 @@ Dialogue: 0,0:23:16.86,0:23:20.29,ED TL,,0,0,0,,{\c&HFFFFFF&\blur7\fad(200,200)}
 Dialogue: 1,0:23:16.86,0:23:20.29,ED TL,,0,0,0,,{\bord0\blur0.6\fad(200,200)}Oare cum ar trebui să-ți spun
 Dialogue: 0,0:23:20.29,0:23:23.43,ED TL,,0,0,0,,{\c&HFFFFFF&\blur7\fad(200,200)}că vreau să-ți fiu mereu alături?
 Dialogue: 1,0:23:20.29,0:23:23.43,ED TL,,0,0,0,,{\bord0\blur0.6\fad(200,200)}că vreau să-ți fiu mereu alături?
-Dialogue: 0,0:23:23.43,0:23:27.34,ED TL,,0,0,0,,{\c&HFFFFFF&\blur7\fad(200,200)}Tremurând cu fiecare pas pe care-l fac,
-Dialogue: 1,0:23:23.43,0:23:27.34,ED TL,,0,0,0,,{\bord0\blur0.6\fad(200,200)}Tremurând cu fiecare pas pe care-l fac,
-Dialogue: 0,0:23:27.34,0:23:31.25,ED TL,,0,0,0,,{\c&HFFFFFF&\blur7\fad(200,200)}lumina devine din ce în ce mai mare
-Dialogue: 1,0:23:27.34,0:23:31.25,ED TL,,0,0,0,,{\bord0\blur0.6\fad(200,200)}lumina devine din ce în ce mai mare
-Dialogue: 0,0:23:31.25,0:23:35.53,ED TL,,0,0,0,,{\c&HFFFFFF&\blur7\fad(200,200)}Chiar dacă nu suntem unul lângă celălalt, nu uita,
-Dialogue: 1,0:23:31.25,0:23:35.53,ED TL,,0,0,0,,{\bord0\blur0.6\fad(200,200)}Chiar dacă nu suntem unul lângă celălalt, nu uita,
+Dialogue: 0,0:23:23.43,0:23:27.34,ED TL,,0,0,0,,{\c&HFFFFFF&\blur7\fad(200,200)}Tremur la fiecare pas pe care încerc să-l fac,
+Dialogue: 1,0:23:23.43,0:23:27.34,ED TL,,0,0,0,,{\bord0\blur0.6\fad(200,200)}Tremur la fiecare pas pe care încerc să-l fac,
+Dialogue: 0,0:23:27.34,0:23:31.25,ED TL,,0,0,0,,{\c&HFFFFFF&\blur7\fad(200,200)}dar lumina e din ce în ce mai aproape
+Dialogue: 1,0:23:27.34,0:23:31.25,ED TL,,0,0,0,,{\bord0\blur0.6\fad(200,200)}dar lumina e din ce în ce mai aproape
+Dialogue: 0,0:23:31.25,0:23:35.53,ED TL,,0,0,0,,{\c&HFFFFFF&\blur7\fad(200,200)}Chiar dacă nu suntem unul lângă celălalt, să nu uiți,
+Dialogue: 1,0:23:31.25,0:23:35.53,ED TL,,0,0,0,,{\bord0\blur0.6\fad(200,200)}Chiar dacă nu suntem unul lângă celălalt, să nu uiți,
 Dialogue: 0,0:23:35.53,0:23:39.09,ED TL,,0,0,0,,{\c&HFFFFFF&\blur7\fad(200,200)}Lacrimile noastre mereu se vor potrivi
 Dialogue: 1,0:23:35.53,0:23:39.09,ED TL,,0,0,0,,{\bord0\blur0.6\fad(200,200)}Lacrimile noastre mereu se vor potrivi

@@ -25,1077 +25,614 @@ Video File: ../../../../Anime/Vampire.Wars.1990.REPACK.1080p.AMZN.WEB-DL.DUAL.DD
 Keyframes File: ../../../../Fansubbing/kf-gen/keyframes/Vampire.Wars.1990.REPACK.1080p.AMZN.WEB-DL.DUAL.DDP2.0.H.264.ESub-ToonsHub_keyframes.log
 Video AR Mode: 4
 Video AR Value: 1.333333
-Video Zoom Percent: 0.375000
-Scroll Position: 104
-Active Line: 115
-Video Position: 17438
+Video Zoom Percent: 0.500000
+Scroll Position: 90
+Active Line: 94
+Video Position: 13832
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Dialogue,Averia Libre,72,&H00FFFFFF,&H000000FF,&H00000000,&HB4000000,-1,0,0,0,97,100,0,0,1,3.6,1.6,2,100,100,60,1
+Style: Dialogue,Averia Libre,72,&H00FFFFFF,&H000000FF,&H00000025,&HB4000000,-1,0,0,0,97,100,0,0,1,3.6,1.6,2,100,100,60,1
+Style: Dialogue Overlap,Averia Libre,72,&H00FFFFFF,&H000000FF,&H00330041,&HB4000000,-1,0,0,0,97,100,0,0,1,3.6,1.6,2,100,100,60,1
+Style: DedzuyaSigns,Arial,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,0
+Style: More/ She Wants Real Love TL,Arial,70,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,9,40,40,20,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 99,0:01:20.81,0:01:22.98,Dialogue,,0,0,0,,Verawesaldy!
-Dialogue: 99,0:01:31.86,0:01:35.33,Dialogue,,0,0,0,,Deci nu există nicio ipoteză \Nîn legătură cu gherilele?
-Dialogue: 99,0:01:35.33,0:01:36.58,Dialogue,,0,0,0,,Nu, dar...
-Dialogue: 99,0:01:36.58,0:01:37.37,Dialogue,,0,0,0,,Dar ce?
-Dialogue: 99,0:01:37.37,0:01:42.08,Dialogue,,0,0,0,,Una din luptătoarele de gherilă a strigat \Nceva ciudat înainte să se arunce în aer.
-Dialogue: 99,0:01:42.08,0:01:43.67,Dialogue,,0,0,0,,Ce anume?
+Comment: 0,0:00:00.00,0:00:00.02,Dialogue,chptr,0,0,0,,{Prolog}
+Comment: 0,0:01:53.34,0:01:53.38,Dialogue,chptr,0,0,0,,{Episod}
+Comment: 0,0:49:56.43,0:49:56.47,Dialogue,chptr,0,0,0,,{ED}
+Dialogue: 99,0:01:20.82,0:01:22.98,Dialogue,,0,0,0,,Verawesaldy!
+Dialogue: 99,0:01:32.14,0:01:35.37,Dialogue,,0,0,0,,Deci nu există nicio ipoteză \Nîn legătură cu gherilele?
+Dialogue: 99,0:01:35.37,0:01:36.58,Dialogue,,0,0,0,,Nu, dar...
+Dialogue: 99,0:01:36.58,0:01:37.33,Dialogue,,0,0,0,,Dar ce?
+Dialogue: 99,0:01:37.33,0:01:42.29,Dialogue,,0,0,0,,Una dintre luptătoarele de gherilă a strigat \Nceva ciudat înainte să se arunce în aer.
+Dialogue: 99,0:01:42.29,0:01:43.67,Dialogue,,0,0,0,,Ce anume?
 Dialogue: 99,0:01:43.67,0:01:45.67,Dialogue,,0,0,0,,„Verawesaldy.”
 Dialogue: 99,0:01:45.67,0:01:47.00,Dialogue,,0,0,0,,Ce ar trebui să însemne?
-Dialogue: 99,0:01:47.00,0:01:47.92,Dialogue,,0,0,0,,Nu am idee, domnule.
-Dialogue: 99,0:01:47.92,0:01:49.63,Dialogue,,0,0,0,,Nu știm de ce ne-au atacat.
-Dialogue: 99,0:01:50.59,0:01:53.47,Dialogue,,0,0,0,,Verawesaldy...
-Dialogue: 99,0:02:15.87,0:02:20.33,Dialogue,,0,0,0,,NASA încearcă să trimită mesaje către \Nalte ființe inteligente din spațiu...
-Dialogue: 99,0:02:20.33,0:02:25.54,Dialogue,,0,0,0,,cu până la 8.000 de ani lumină departe, \Nîn cadrul proiectului Promoteu.
-Dialogue: 99,0:02:25.54,0:02:28.96,Dialogue,,0,0,0,,Dar proiectul a fost \Npractic abandonat...
-Dialogue: 99,0:02:28.96,0:02:34.38,Dialogue,,0,0,0,,din cauza distrugerii unei baze NASA \Nde către trupe de gherilă necunoscute.
-Dialogue: 99,0:02:34.38,0:02:37.60,Dialogue,,0,0,0,,Incidentul a avut loc acum zece zile.
-Dialogue: 99,0:02:37.60,0:02:39.93,Dialogue,,0,0,0,,În ciuda unei anchete \Nample condusă de FBI...
-Dialogue: 99,0:02:39.93,0:02:44.48,Dialogue,,0,0,0,,nu s-a descoperit nimic \Ndespre trupele de gherilă.
-Dialogue: 99,0:02:45.14,0:02:48.61,Dialogue,,0,0,0,,Acum, următoarea știre.
-Dialogue: 99,0:02:49.94,0:02:51.44,Dialogue,,0,0,0,,Ajută-mă, Honda!
-Dialogue: 99,0:02:51.44,0:02:52.11,Dialogue,,0,0,0,,Mariana?
-Dialogue: 99,0:02:52.11,0:02:52.65,Dialogue,,0,0,0,,O să mă omoare!
-Dialogue: 99,0:02:52.65,0:02:53.74,Dialogue,,0,0,0,,Tu ești?
-Dialogue: 99,0:02:53.74,0:02:56.41,Dialogue,,0,0,0,,Nu! Oprește-te! Nu!
-Dialogue: 99,0:03:08.04,0:03:09.38,Dialogue,,0,0,0,,Mariana!
-Dialogue: 99,0:03:24.48,0:03:27.27,Dialogue,,0,0,0,,Sadist nenorocit!
-Dialogue: 99,0:04:29.62,0:04:33.09,Dialogue,,0,0,0,,O crimă. Tocmai am ucis pe cineva.
-Dialogue: 99,0:04:33.09,0:04:37.55,Dialogue,,0,0,0,,Dar cum a reușit poliția să ajungă \Natât de repede la fața locului?
-Dialogue: 99,0:04:37.92,0:04:39.55,Dialogue,,0,0,0,,Bună, străinule!
-Dialogue: 99,0:04:40.80,0:04:44.26,Dialogue,,0,0,0,,Nu cred că e o idee atât \Nde bună să mergi acasă.
-Dialogue: 99,0:04:45.39,0:04:49.44,Dialogue,,0,0,0,,Ai fost căutat de divizia specială a \Npoliției. Păreau hotărâți să te salte.
-Dialogue: 99,0:04:49.44,0:04:54.73,Dialogue,,0,0,0,,Încearcă să ai grijă. \NAtât voiam să-ți transmit.
-Dialogue: 99,0:04:55.78,0:04:57.82,Dialogue,,0,0,0,,Deci mă așteptai.
-Dialogue: 99,0:04:57.82,0:04:59.40,Dialogue,,0,0,0,,Da.
-Dialogue: 99,0:04:59.40,0:05:00.99,Dialogue,,0,0,0,,Scuze că a trebuit \Nsă înduri acest frig.
-Dialogue: 99,0:05:00.99,0:05:03.32,Dialogue,,0,0,0,,Ce anume ai făcut?
-Dialogue: 99,0:05:03.95,0:05:05.12,Dialogue,,0,0,0,,Nu am făcut-o pentru bani.
-Dialogue: 99,0:05:05.12,0:05:07.62,Dialogue,,0,0,0,,Bănuiesc că nu ai avut niciun \Nclient în seara asta din cauza mea.
-Dialogue: 99,0:05:07.62,0:05:08.45,Dialogue,,0,0,0,,Nu am avut...
-Dialogue: 99,0:05:08.45,0:05:10.67,Dialogue,,0,0,0,,Doar ia-i.
-Dialogue: 99,0:05:13.96,0:05:15.88,Dialogue,,0,0,0,,Nu ai vrea să vii la mine?
-Dialogue: 99,0:05:20.17,0:05:23.55,Dialogue,,0,0,0,,Hei, încetează! Mă doare!
-Dialogue: 99,0:05:25.85,0:05:28.72,Dialogue,,0,0,0,,Luați-o pe această \Ntârfă de aici!
-Dialogue: 99,0:05:28.72,0:05:30.39,Dialogue,,0,0,0,,Dă-mi drumul, nemernicule!
-Dialogue: 99,0:05:30.39,0:05:34.31,Dialogue,,0,0,0,,Du-te și linge-ți nevasta în dos!
-Dialogue: 99,0:05:42.15,0:05:44.57,Dialogue,,0,0,0,,Am spus să-mi dai drumul!
-Dialogue: 99,0:06:55.06,0:06:57.65,Dialogue,,0,0,0,,Unde sunt?
-Dialogue: 99,0:06:57.65,0:06:59.19,Dialogue,,0,0,0,,La naiba!
-Dialogue: 99,0:07:00.19,0:07:03.99,Dialogue,,0,0,0,,Cine-i acolo? Arată-te!
-Dialogue: 99,0:07:03.99,0:07:05.86,Dialogue,,0,0,0,,Cum te simți?
-Dialogue: 99,0:07:05.86,0:07:07.70,Dialogue,,0,0,0,,Dați-mi drumul de aici!
-Dialogue: 99,0:07:07.70,0:07:11.62,Dialogue,,0,0,0,,Văd că ești plin de \Nenergie. Asta e bine.
-Dialogue: 99,0:07:11.62,0:07:16.25,Dialogue,,0,0,0,,Sunt impresionat că nu \Nți-ai pierdut abilitățile...
-Dialogue: 99,0:07:16.25,0:07:19.21,Dialogue,,0,0,0,,deși te scalzi în alcool \Nieftin și prostituate.
-Dialogue: 99,0:07:20.92,0:07:24.30,Dialogue,,0,0,0,,Înainte să fii pus la \Npământ de un tranchilizant...
-Dialogue: 99,0:07:24.30,0:07:27.05,Dialogue,,0,0,0,,ai reușit să omori cinci \Nprofesioniști în câteva secunde.
-Dialogue: 99,0:07:27.05,0:07:29.18,Dialogue,,0,0,0,,Foarte impresionant, \Ndomnule Honda.
-Dialogue: 99,0:07:29.18,0:07:34.18,Dialogue,,0,0,0,,Nu, permite-mi să-ți \Nspun pe numele adevărat.
-Dialogue: 99,0:07:36.98,0:07:39.36,Dialogue,,0,0,0,,Kuki Kousaburo.
-Dialogue: 99,0:07:39.36,0:07:43.65,Dialogue,,0,0,0,,Ești surprins, nu? \NDar noi știam totul despre tine.
-Dialogue: 99,0:07:43.65,0:07:48.99,Dialogue,,0,0,0,,Ai absolvit primul din promoție școala de pregătire KGB.
-Dialogue: 99,0:07:48.99,0:07:51.99,Dialogue,,0,0,0,,Ai făcut parte dintr-o organizație \Nteroristă internațională.
-Dialogue: 99,0:07:51.99,0:07:53.95,Dialogue,,0,0,0,,Iar cu poliția pe urmele tale...
-Dialogue: 99,0:07:54.16,0:07:57.79,Dialogue,,0,0,0,,te-ai folosit de un pașaport fals \Nca să părăsești din Japonia.
-Dialogue: 99,0:07:57.79,0:08:00.67,Dialogue,,0,0,0,TLC,Faci parte din SDECE, nu?
-Dialogue: 99,0:07:57.79,0:08:00.67,Dialogue,,0,0,0,TLC,{\\an8}SDECE ({\i1}Service de documentation extérieure et de contre-espionnage{\i0}) -\Nagenția de informații a Franței din 1944 până în 1982
-Dialogue: 99,0:08:01.75,0:08:06.63,Dialogue,,0,0,0,SIGN,{\\an8}SDECE ({\i1}Service de documentation extérieure et de contre-espionnage{\i0}) -\Nagenția de informații a Franței din 1944 până în 1982
-Dialogue: 99,0:08:00.67,0:08:07.17,Dialogue,,0,0,0,,Așa este. Eu sunt George Lasaar, \Ndirectorul adjunct.
-Dialogue: 99,0:08:07.17,0:08:10.76,Dialogue,,0,0,0,,Îmi pare rău că \Nnu putem da mâna.
-Dialogue: 99,0:08:10.76,0:08:13.14,Dialogue,,0,0,0,,Ce vrei de la mine?
-Dialogue: 99,0:08:13.14,0:08:15.06,Dialogue,,0,0,0,,Nimic prea complicat.
-Dialogue: 99,0:08:15.06,0:08:19.85,Dialogue,,0,0,0,,Vei duce o bun sfârșit o misiune \Nsub ordinele mele secrete.
-Dialogue: 99,0:08:19.85,0:08:21.27,Dialogue,,0,0,0,,Și dacă refuz?
-Dialogue: 99,0:08:29.61,0:08:32.12,Dialogue,,0,0,0,,Chiar dacă vei fugi...
-Dialogue: 99,0:08:32.12,0:08:34.83,Dialogue,,0,0,0,,încă există un mandat de \Narestare pe numele tău...
-Dialogue: 99,0:08:34.83,0:08:38.83,Dialogue,,0,0,0,,pentru uciderea unei \Nprostituate și a proxenetului ei.
-Dialogue: 99,0:08:38.83,0:08:41.75,Dialogue,,0,0,0,,Ai mai ucis și doi \Npolițiști aflați în misiune.
-Dialogue: 99,0:08:41.75,0:08:45.09,Dialogue,,0,0,0,,Domnule Kuki, \Nvei fi condamnat la moarte.
-Dialogue: 99,0:08:45.09,0:08:48.63,Dialogue,,0,0,0,,Ai folosit-o pe Mariana \Nca să ajungi la mine.
-Dialogue: 99,0:08:48.63,0:08:53.47,Dialogue,,0,0,0,,E așa de simplu să-i dai un mic stimul unui \Nproxenet pentru a-și omorî prostituata.
-Dialogue: 99,0:08:53.47,0:08:55.43,Dialogue,,0,0,0,,Ești un adevărat gunoi!
-Dialogue: 99,0:09:01.48,0:09:07.36,Dialogue,,0,0,0,,Nu ai de ales decât \Nsă devii câinele meu!
-Dialogue: 99,0:09:08.32,0:09:10.95,Dialogue,,0,0,0,,Nu! Încetează!
-Dialogue: 99,0:09:10.95,0:09:13.45,Dialogue,,0,0,0,,Voi face orice! Oprește-te!
-Dialogue: 99,0:09:21.00,0:09:22.54,Dialogue,,0,0,0,,Ia să te vedem.
-Dialogue: 99,0:09:22.54,0:09:25.25,Dialogue,,0,0,0,,Arăți exact ca o păpușă stricată.
-Dialogue: 99,0:09:25.80,0:09:29.34,Dialogue,,0,0,0,,Te-ai dat bătut după \Ndouăsprezece electroșocuri.
-Dialogue: 99,0:09:29.34,0:09:32.01,Dialogue,,0,0,0,,Nu-i rău.
-Dialogue: 99,0:09:32.01,0:09:36.81,Dialogue,,0,0,0,,Dar am avut pe cineva care \Na rezistat la douăzeci...
-Dialogue: 99,0:09:36.81,0:09:39.27,Dialogue,,0,0,0,,Deși și-a pierdut mințile apoi.
-Dialogue: 99,0:09:42.27,0:09:48.28,Dialogue,,0,0,0,,Tipul ăsta e inutil. Lăsați-ne \Npe noi să ne ocupăm de misiune.
-Dialogue: 99,0:09:48.28,0:09:52.66,Dialogue,,0,0,0,,Așa vezi tu lucruri? \NEu cred că e destul de capabil.
-Dialogue: 99,0:09:52.66,0:09:54.49,Dialogue,,0,0,0,,Are dreptate!
-Dialogue: 99,0:09:55.87,0:09:58.29,Dialogue,,0,0,0,,Nu dau eu colțul așa ușor.
-Dialogue: 99,0:09:58.29,0:09:59.50,Dialogue,,0,0,0,,Ne mai vedem.
-Dialogue: 99,0:10:06.79,0:10:07.84,Dialogue,,0,0,0,,La naiba!
-Dialogue: 99,0:10:08.63,0:10:10.13,Dialogue,,0,0,0,,Nenorocitul ăsta...
-Dialogue: 99,0:10:27.61,0:10:29.73,Dialogue,,0,0,0,,Sunt eu.
-Dialogue: 99,0:10:34.95,0:10:40.62,Dialogue,,0,0,0,,{\i1}Acum că sunt căutat și de \Npoliție și de serviciile secrete...
-Dialogue: 99,0:10:40.62,0:10:45.58,Dialogue,,0,0,0,,{\i1}singurul loc unde mă pot \Nascunde este la Muraki, în Paris.
-Dialogue: 99,0:10:45.58,0:10:50.59,Dialogue,,0,0,0,,{\i1}Amândoi am făcut parte din trupe \Nde gherile pe când eram în Japoania.
-Dialogue: 99,0:10:50.59,0:10:54.93,Dialogue,,0,0,0,,{\i1}Nu am idee ce caută el aici.
-Dialogue: 99,0:10:54.93,0:10:59.47,Dialogue,,0,0,0,,{\i1}Poate e căutat de interpol.
-Dialogue: 99,0:10:59.47,0:11:02.81,Dialogue,,0,0,0,,{\i1}Dar amândoi avem \Nun lucru în comun.
-Dialogue: 99,0:11:02.81,0:11:10.11,Dialogue,,0,0,0,,{\i1}Ne dorim din adâncul sufletului...
-Dialogue: 99,0:11:10.11,0:11:12.78,Dialogue,,0,0,0,,{\i1}să distrugem orașul Tokyo.
-Dialogue: 99,0:11:30.50,0:11:32.25,Dialogue,,0,0,0,,Nu voi uita acest favor.
-Dialogue: 99,0:11:38.55,0:11:41.72,Dialogue,,0,0,0,,Doar banii și o armă \Nte vor proteja de acum.
-Dialogue: 99,0:11:41.72,0:11:43.31,Dialogue,,0,0,0,,Guvernul Corto.
-Dialogue: 99,0:11:43.31,0:11:46.60,Dialogue,,0,0,0,,Știi de ce am venit la tine?
-Dialogue: 99,0:11:51.48,0:11:53.15,Dialogue,,0,0,0,,Deci ai citit articolul.
-Dialogue: 99,0:11:53.15,0:11:56.20,Dialogue,,0,0,0,,„S. Honda e responsabil de uciderea \Nunei prostituate și a proxenetului ei.”
-Dialogue: 99,0:11:56.20,0:12:01.24,Dialogue,,0,0,0,,Nenorocitul de Lasaar a pus poliția pe urmele \Nmele ca să mă forțeze să lucrez pentru el.
-Dialogue: 99,0:12:01.24,0:12:03.37,Dialogue,,0,0,0,,Îți mulțumesc pentru tot ajutorul.
-Dialogue: 99,0:12:03.37,0:12:06.91,Dialogue,,0,0,0,,Ți-aș putea împrumuta și paltonul?
-Dialogue: 99,0:12:07.29,0:12:10.08,Dialogue,,0,0,0,,Ți-l voi înapoi mâine, \Ncu tot cu banii împrumutați.
-Dialogue: 99,0:12:12.59,0:12:16.47,Dialogue,,0,0,0,,Ai grijă de tine, Muraki.
-Dialogue: 99,0:12:38.07,0:12:39.82,Dialogue,,0,0,0,,Domnule Lasaar!
-Dialogue: 99,0:12:40.91,0:12:42.99,Dialogue,,0,0,0,TLC,Acum, de ce nu-mi spui totul?
-Dialogue: 99,0:12:51.42,0:12:53.25,Dialogue,,0,0,0,,Ce vrei să-ți spun?
-Dialogue: 99,0:12:53.25,0:12:55.30,Dialogue,,0,0,0,,Despre misiune.
-Dialogue: 99,0:12:55.30,0:12:56.51,Dialogue,,0,0,0,,Așadar, ai hotărât s-o accepți?
-Dialogue: 99,0:12:58.42,0:13:03.26,Dialogue,,0,0,0,,Mai întâi spune-mi despre misiunea asta.\NApoi voi decide dacă o accept.
-Dialogue: 99,0:13:03.26,0:13:04.43,Dialogue,,0,0,0,,Hei!
-Dialogue: 99,0:13:05.39,0:13:09.89,Dialogue,,0,0,0,,Charlie Milan?\NTe referi la Bloody Charlie, ucigașul CIA?
-Dialogue: 99,0:13:09.89,0:13:14.44,Dialogue,,0,0,0,,Exact. Nu-l suport pe Bloody Charlie!
-Dialogue: 99,0:13:14.44,0:13:18.61,Dialogue,,0,0,0,,Țara noastră are relații independente\Ncu Statele Unite.
-Dialogue: 99,0:13:18.61,0:13:20.95,Dialogue,,0,0,0,,De aceea a trebuit să tolerez...
-Dialogue: 99,0:13:20.95,0:13:25.16,Dialogue,,0,0,0,,ce făcea biroul CIA din Paris\Nîn țara noastră.
-Dialogue: 99,0:13:25.16,0:13:27.16,Dialogue,,0,0,0,,Dar totul s-a schimbat...
-Dialogue: 99,0:13:27.16,0:13:31.42,Dialogue,,0,0,0,,de când a venit aici ca șef al echipei de proiect D.
-Dialogue: 99,0:13:32.42,0:13:36.13,Dialogue,,0,0,0,,Mă ignoră și face exact ce vrea.
-Dialogue: 99,0:13:36.13,0:13:39.26,Dialogue,,0,0,0,,Se poartă de parcă Parisul ar fi colonia lui.
-Dialogue: 99,0:13:40.17,0:13:43.14,Dialogue,,0,0,0,,Ce pune la cale CIA la Paris?
-Dialogue: 99,0:13:43.14,0:13:48.60,Dialogue,,0,0,0,,Nu știu exact, dar are legătură\Ncu incidentul de la baza NASA.
-Dialogue: 99,0:13:48.60,0:13:50.43,Dialogue,,0,0,0,,Am auzit despre asta.
-Dialogue: 99,0:13:50.43,0:13:53.77,Dialogue,,0,0,0,,Pare o glumă...
-Dialogue: 99,0:13:53.77,0:13:58.11,Dialogue,,0,0,0,,dar numele de cod „D” folosit pentru\Nproiect înseamnă „Dracula”.
-Dialogue: 99,0:13:58.11,0:14:00.11,Dialogue,,0,0,0,,{\i1}Dracula...{\i0}
-Dialogue: 99,0:14:00.11,0:14:03.32,Dialogue,,0,0,0,,Trebuie să-ți fi dat seama\Nce vreau să faci.
-Dialogue: 99,0:14:04.49,0:14:07.03,Dialogue,,0,0,0,,Vă place să păstrați totul secret...
-Dialogue: 99,0:14:07.03,0:14:10.79,Dialogue,,0,0,0,,și să folosiți câini ca mine ca să vă rezolve problemele.
-Dialogue: 99,0:14:10.79,0:14:14.38,Dialogue,,0,0,0,,Nu vă pasă ce se întâmplă, atât timp cât sunteți în siguranță.
-Dialogue: 99,0:14:15.46,0:14:18.63,Dialogue,,0,0,0,,După cum mă așteptam, ești foarte ager.
-Dialogue: 99,0:14:18.63,0:14:22.67,Dialogue,,0,0,0,,Vreau să afli\Nce face CIA aici...
-Dialogue: 99,0:14:22.67,0:14:25.18,Dialogue,,0,0,0,,și să pui mâna pe ceea ce caută.
-Dialogue: 99,0:14:26.35,0:14:28.56,Dialogue,,0,0,0,,Ai fost sincer.
-Dialogue: 99,0:14:29.35,0:14:31.14,Dialogue,,0,0,0,,Bine. Accept.
-Dialogue: 99,0:14:32.60,0:14:34.44,Dialogue,,0,0,0,,Dar am două condiții.
-Dialogue: 99,0:14:34.44,0:14:38.77,Dialogue,,0,0,0,,În primul rând, asigură-te că poliția\Naflă că sunt nevinovat de crima aceea.
-Dialogue: 99,0:14:38.77,0:14:40.78,Dialogue,,0,0,0,,Foarte bine. Și cealaltă?
-Dialogue: 99,0:14:40.78,0:14:42.74,Dialogue,,0,0,0,,Vreau 200.000 de franci.
-Dialogue: 99,0:14:42.74,0:14:43.32,Dialogue,,0,0,0,,Poftim?
-Dialogue: 99,0:14:43.32,0:14:45.45,Dialogue,,0,0,0,,Și îi vreau acum, bine?
-Dialogue: 99,0:14:46.16,0:14:48.95,Dialogue,,0,0,0,,Bine, ți-i plătesc mâine.
-Dialogue: 99,0:14:48.95,0:14:53.00,Dialogue,,0,0,0,,De acum înainte, te voi contacta\Nfolosind numele tău de cod.
-Dialogue: 99,0:14:54.04,0:14:57.79,Dialogue,,0,0,0,,Numele meu de cod. Ei folosesc „Dracula”.
-Dialogue: 99,0:14:58.38,0:15:01.30,Dialogue,,0,0,0,,Atunci eu mă voi numi „Liliacul”.
-Dialogue: 99,0:15:15.35,0:15:17.81,Dialogue,,0,0,0,,Dumneavoastră trebuie să fiți domnul Bat.
-Dialogue: 99,0:15:17.81,0:15:22.11,Dialogue,,0,0,0,,După cum s-a promis, domnul Lasaar\Nm-a trimis să vă aduc banii.
-Dialogue: 99,0:15:23.90,0:15:27.87,Dialogue,,0,0,0,,Nu mă așteptam să trimită o femeie\Natât de frumoasă.
-Dialogue: 99,0:15:28.91,0:15:31.91,Dialogue,,0,0,0,,Mulțumesc. Spune-mi Marguerite.
-Dialogue: 99,0:15:34.37,0:15:37.04,Dialogue,,0,0,0,,Camera asta miroase a bărbați.
-Dialogue: 99,0:15:38.00,0:15:40.21,Dialogue,,0,0,0,,Nu și de-acum.
-Dialogue: 99,0:15:44.13,0:15:45.92,Dialogue,,0,0,0,,Nu verifici ce e înăuntru?
-Dialogue: 99,0:15:46.51,0:15:47.59,Dialogue,,0,0,0,,Mai târziu.
-Dialogue: 99,0:15:47.59,0:15:50.60,Dialogue,,0,0,0,,Vreau să verific ce ai pe sub haine.
-Dialogue: 99,0:15:52.89,0:15:55.93,Dialogue,,0,0,0,,Înainte să începem, am un mesaj.
-Dialogue: 99,0:15:55.93,0:16:01.40,Dialogue,,0,0,0,,CIA este convinsă că gherilele\Nde la bază erau vampiri adevărați.
-Dialogue: 99,0:16:01.40,0:16:03.19,Dialogue,,0,0,0,,Vampiri adevărați?
-Dialogue: 99,0:16:03.19,0:16:07.91,Dialogue,,0,0,0,,Cadavrul unui agent CIA\Na fost găsit în râu.
-Dialogue: 99,0:16:07.91,0:16:10.91,Dialogue,,0,0,0,,Un agent CIA sau unul dintre oamenii lui Lasaar?
-Dialogue: 99,0:16:13.33,0:16:16.79,Dialogue,,0,0,0,,Avea urme de mușcături la gât...
-Dialogue: 99,0:16:16.79,0:16:20.46,Dialogue,,0,0,0,,iar tot sângele fusese scurs din trup.
-Dialogue: 99,0:16:31.76,0:16:36.48,Dialogue,,0,0,0,,Numele hotelului\Nîn care stă Bloody Charlie...
-Dialogue: 99,0:16:36.48,0:16:37.85,Dialogue,,0,0,0,,Mai târziu.
-Dialogue: 99,0:16:39.35,0:16:44.44,Dialogue,,0,0,0,,Bărbații orientali au fost mereu\Nfoarte interesați de mine.
-Dialogue: 99,0:16:59.12,0:17:01.21,Dialogue,,0,0,0,,Agenți CIA...
-Dialogue: 99,0:17:03.00,0:17:04.29,Dialogue,,0,0,0,,Ce-i asta?
-Dialogue: 99,0:17:06.84,0:17:11.34,Dialogue,,0,0,0,,Aceea este Lamia Vindaw.\NE cazată la hotelul acesta.
-Dialogue: 99,0:17:13.97,0:17:16.56,Dialogue,,0,0,0,,A, fata aceea, dacă-mi amintesc bine...
-Dialogue: 99,0:17:17.10,0:17:18.14,Dialogue,,0,0,0,,Nu cumva e Kiki?
-Dialogue: 99,0:17:18.14,0:17:20.39,Dialogue,,0,0,0,,Așadar, o cunoști.
-Dialogue: 99,0:17:36.54,0:17:42.25,Dialogue,,0,0,0,,E cu adevărat specială.\NAm toate albumele ei foto.
-Dialogue: 99,0:17:42.50,0:17:46.50,Dialogue,,0,0,0,,Provine dintr-o familie nobilă.\NDe aceea e atât de elegantă.
-Dialogue: 99,0:17:46.50,0:17:47.67,Dialogue,,0,0,0,,Știi multe despre ea.
-Dialogue: 99,0:17:47.67,0:17:50.17,Dialogue,,0,0,0,,Da! Știu totul despre ea!
-Dialogue: 99,0:17:50.17,0:17:54.68,Dialogue,,0,0,0,,Dar s-a retras din activitate acum\Nșase luni și nu știu de ce.
-Dialogue: 99,0:17:54.68,0:17:56.68,Dialogue,,0,0,0,,Se odihnește.
-Dialogue: 99,0:18:03.44,0:18:04.56,Dialogue,,0,0,0,,Sunt eu.
-Dialogue: 99,0:18:04.56,0:18:05.52,Dialogue,,0,0,0,,Bat?
-Dialogue: 99,0:18:05.52,0:18:08.69,Dialogue,,0,0,0,,Așteptam să mă suni.\NAm vești pentru tine.
-Dialogue: 99,0:18:09.44,0:18:14.53,Dialogue,,0,0,0,,Ce face CIA?\NO supraveghează pe Kiki?
-Dialogue: 99,0:18:14.53,0:18:20.41,Dialogue,,0,0,0,,Se spune că se odihnește,\Ndar nu acesta este motivul real.
-Dialogue: 99,0:18:20.41,0:18:26.04,Dialogue,,0,0,0,,Urmează un tratament la\Nun medic care locuiește lângă hotel.
-Dialogue: 99,0:18:26.71,0:18:30.05,Dialogue,,0,0,0,,Este Jan Lui Bran, o autoritate în domeniul sângelui...
-Dialogue: 99,0:18:30.05,0:18:34.05,Dialogue,,0,0,0,,și directorul laboratorului național\Nde cercetare a sângelui.
-Dialogue: 99,0:18:34.05,0:18:35.55,Dialogue,,0,0,0,,Sânge?
-Dialogue: 99,0:18:35.55,0:18:40.39,Dialogue,,0,0,0,,Bat, omul meu care a obținut\Ninformația asta a fost ucis de Charlie.
-Dialogue: 99,0:18:40.39,0:18:44.23,Dialogue,,0,0,0,,E a patra oară. Nu face greșeli.
-Dialogue: 99,0:18:45.02,0:18:48.90,Dialogue,,0,0,0,,Nu-ți face griji pentru mine. Dă-mi doar adresa lui.
-Dialogue: 99,0:18:53.57,0:18:57.74,Dialogue,,0,0,0,,Îl supraveghez pe doctorul Lui Bran.
-Dialogue: 99,0:18:59.08,0:19:03.58,Dialogue,,0,0,0,,Nu și-a părăsit camera de cinci zile.
-Dialogue: 99,0:19:03.58,0:19:07.13,Dialogue,,0,0,0,,Probabil așteaptă\Nun telefon de la cineva.
-Dialogue: 99,0:19:35.45,0:19:37.16,Dialogue,,0,0,0,,Nu!
-Dialogue: 99,0:19:50.71,0:19:51.17,Dialogue,,0,0,0,,Monsieur!
-Dialogue: 99,0:19:56.76,0:19:57.59,Dialogue,,0,0,0,,Monsieur...
-Dialogue: 99,0:19:57.59,0:19:59.47,Dialogue,,0,0,0,,Lamia!
-Dialogue: 99,0:19:59.47,0:20:00.97,Dialogue,,0,0,0,,Ce s-a întâmplat?
-Dialogue: 99,0:20:00.97,0:20:05.85,Dialogue,,0,0,0,,E în pericol... Vampirul acela înfricoșător...
-Dialogue: 99,0:20:05.85,0:20:10.69,Dialogue,,0,0,0,,Vrei să spui că monstrul acela o va ataca?
-Dialogue: 99,0:20:10.69,0:20:16.36,Dialogue,,0,0,0,,Sângele... Sângele Lamiei se trezește...
-Dialogue: 99,0:21:02.20,0:21:04.24,Dialogue,,0,0,0,,Ochii aceia!
-Dialogue: 99,0:22:10.60,0:22:11.89,Dialogue,,0,0,0,,Mi-e frică.
-Dialogue: 99,0:22:11.89,0:22:12.52,Dialogue,,0,0,0,,Ce s-a întâmplat?
-Dialogue: 99,0:22:12.52,0:22:16.82,Dialogue,,0,0,0,,Ce coșmar!\NM-a atacat un vampir.
-Dialogue: 99,0:22:16.82,0:22:20.28,Dialogue,,0,0,0,,N-a fost un coșmar. Erai cât pe ce să fii ucisă de...
-Dialogue: 99,0:22:21.24,0:22:23.20,Dialogue,,0,0,0,,Cine ești!?
-Dialogue: 99,0:22:23.20,0:22:24.24,Dialogue,,0,0,0,,Kousaburo Kuki.
-Dialogue: 99,0:22:25.70,0:22:29.37,Dialogue,,0,0,0,,Lucrez temporar\Npentru guvernul francez.
-Dialogue: 99,0:22:29.37,0:22:31.45,Dialogue,,0,0,0,,Deși, de fapt...
-Dialogue: 99,0:22:31.45,0:22:36.84,Dialogue,,0,0,0,,nu lucrez niciodată pentru nimeni\Nîn afară de mine, în interesul meu.
-Dialogue: 99,0:22:36.84,0:22:39.42,Dialogue,,0,0,0,,...Unde? Unde sunt acum?
-Dialogue: 99,0:22:39.42,0:22:42.63,Dialogue,,0,0,0,,Ești în cel mai sigur loc.
-Dialogue: 99,0:22:51.14,0:22:54.73,Dialogue,,0,0,0,,Oricum, bea asta și liniștește-te.
-Dialogue: 99,0:22:54.73,0:22:58.40,Dialogue,,0,0,0,,Stai liniștită. N-am făcut nimic în afară să te aduc aici.
-Dialogue: 99,0:22:58.40,0:23:01.15,Dialogue,,0,0,0,,Sunt aici ca să te protejez.
-Dialogue: 99,0:23:01.15,0:23:02.78,Dialogue,,0,0,0,,Sunt de partea ta.
-Dialogue: 99,0:23:20.17,0:23:22.46,Dialogue,,0,0,0,,Sunați-l pe domnul Lasaar.
-Dialogue: 99,0:23:22.88,0:23:23.76,Dialogue,,0,0,0,,Da, domnule!
-Dialogue: 99,0:23:23.76,0:23:25.68,Dialogue,,0,0,0,,Doctorul Bran a fost ucis?
-Dialogue: 99,0:23:25.68,0:23:30.06,Dialogue,,0,0,0,,Și nu doar el, ci și cei cinci bărbați din camera ta...
-Dialogue: 99,0:23:30.06,0:23:30.85,Dialogue,,0,0,0,,Toți?
-Dialogue: 99,0:23:30.85,0:23:31.35,Dialogue,,0,0,0,,Așa este.
-Dialogue: 99,0:23:31.35,0:23:35.94,Dialogue,,0,0,0,,Monstrul acela a făcut totul de unul singur.
-Dialogue: 99,0:23:35.94,0:23:39.61,Dialogue,,0,0,0,,N-au avut nici măcar\Nocazia să-și scoată armele.
-Dialogue: 99,0:23:40.44,0:23:41.44,Dialogue,,0,0,0,,Kou!
-Dialogue: 99,0:23:43.44,0:23:44.44,Dialogue,,0,0,0,,Kou?
-Dialogue: 99,0:23:44.44,0:23:48.62,Dialogue,,0,0,0,,Monsieur Kousaburo, de ce mă urmărește vampirul?
-Dialogue: 99,0:23:48.62,0:23:51.08,Dialogue,,0,0,0,,Asta vreau și eu să aflu.
-Dialogue: 99,0:23:51.08,0:23:54.75,Dialogue,,0,0,0,,Trebuie să-mi spui de ce\Nai devenit pacienta doctorului Bran.
-Dialogue: 99,0:23:59.38,0:24:02.00,Dialogue,,0,0,0,,Totul a început acum vreo șase luni.
-Dialogue: 99,0:24:02.00,0:24:07.97,Dialogue,,0,0,0,,Nici măcar nu mi-am dat seama, dar am început\Nsă sufăr de o isterie cumplită.
-Dialogue: 99,0:24:07.97,0:24:11.72,Dialogue,,0,0,0,,Nimeni nu-i putea găsi cauza.
-Dialogue: 99,0:24:11.72,0:24:15.43,Dialogue,,0,0,0,,Dar un doctor m-a trimis la doctorul Bran.
-Dialogue: 99,0:24:15.43,0:24:17.44,Dialogue,,0,0,0,,Ce ți-a spus?
-Dialogue: 99,0:24:17.44,0:24:21.19,Dialogue,,0,0,0,,Că descoperise cauza, dar\Nnu era pregătit să-mi spună rezultatul.
-Dialogue: 99,0:24:21.19,0:24:24.53,Dialogue,,0,0,0,,A rugat un savant japonez să studieze din nou cazul.
-Dialogue: 99,0:24:24.53,0:24:25.44,Dialogue,,0,0,0,,Japonez?
-Dialogue: 99,0:24:25.44,0:24:27.40,Dialogue,,0,0,0,,Shimamura Jinji.
-Dialogue: 99,0:24:27.40,0:24:29.53,Dialogue,,0,0,0,,Recunosc numele acesta.
-Dialogue: 99,0:24:29.53,0:24:34.29,Dialogue,,0,0,0,,Este o autoritate în biologie moleculară și laureat Nobel.
-Dialogue: 99,0:24:34.29,0:24:36.29,Dialogue,,0,0,0,,Asta trebuie să fie!
-Dialogue: 99,0:24:36.29,0:24:40.29,Dialogue,,0,0,0,,Doctorul Bran trebuie să fi\Nașteptat un telefon de la doctorul Shimamura.
-Dialogue: 99,0:24:40.29,0:24:45.26,Dialogue,,0,0,0,,Doctorul Bran a trimis o mostră din sângele meu\Nși documentele doctorului Shimamura.
-Dialogue: 99,0:24:45.26,0:24:48.17,Dialogue,,0,0,0,,Mi-a spus să nu ies până nu primește răspunsul.
-Dialogue: 99,0:24:48.17,0:24:51.80,Dialogue,,0,0,0,,Kou, ce trebuie să fac?
-Dialogue: 99,0:24:51.80,0:24:54.10,Dialogue,,0,0,0,,Oricum ar fi, trebuie să ne grăbim și să plecăm de aici.
-Dialogue: 99,0:24:54.10,0:24:54.85,Dialogue,,0,0,0,,Așa, îmbrăcată?
-Dialogue: 99,0:25:14.62,0:25:16.08,Dialogue,,0,0,0,,Fugi!
-Dialogue: 99,0:25:18.08,0:25:18.71,Dialogue,,0,0,0,,Grăbește-te!
-Dialogue: 99,0:25:19.58,0:25:20.25,Dialogue,,0,0,0,,Stai!
-Dialogue: 99,0:25:30.68,0:25:32.51,Dialogue,,0,0,0,,Ce-ai făcut?
-Dialogue: 99,0:25:32.51,0:25:35.26,Dialogue,,0,0,0,,Există cineva aici în care poți avea încredere?
-Dialogue: 99,0:25:35.26,0:25:40.19,Dialogue,,0,0,0,,Mătușa mea, Girvert Baseer. Ea este managera mea.
-Dialogue: 99,0:25:44.02,0:25:45.40,Dialogue,,0,0,0,,I-am pierdut!
-Dialogue: 99,0:25:45.40,0:25:46.11,Dialogue,,0,0,0,,La naiba!
-Dialogue: 99,0:25:49.03,0:25:51.53,Dialogue,,0,0,0,,O voi suna pe Girvert.
-Dialogue: 99,0:25:51.53,0:25:56.41,Dialogue,,0,0,0,,Nu, nu o face. CIA trebuie s-o supravegheze.
-Dialogue: 99,0:25:56.41,0:25:59.20,Dialogue,,0,0,0,,O voi contacta mâine.
-Dialogue: 99,0:25:59.20,0:26:00.75,Dialogue,,0,0,0,,Atunci ce facem în seara asta?
-Dialogue: 99,0:26:00.75,0:26:04.75,Dialogue,,0,0,0,,Am un prieten bun la care putem sta.
+Dialogue: 99,0:01:47.00,0:01:48.05,Dialogue,,0,0,0,,Nu am idee, domnule.
+Dialogue: 99,0:01:48.05,0:01:49.67,Dialogue,,0,0,0,,Nu știm de ce ne-au atacat.
+Dialogue: 99,0:01:50.61,0:01:53.34,Dialogue,,0,0,0,,Verawesaldy...
+Dialogue: 99,0:02:15.91,0:02:20.37,Dialogue,,0,0,0,,{\i1}NASA încearcă să trimită mesaje către \Nalte ființe inteligente din spațiu...
+Dialogue: 99,0:02:20.37,0:02:25.54,Dialogue,,0,0,0,,{\i1}la o distanță de până la 8.000 de ani-lumină, \Nîn cadrul proiectului Prometeu.
+Dialogue: 99,0:02:25.54,0:02:32.26,Dialogue,,0,0,0,,{\i1}Dar proiectul a fost practic abandonat \Ndin cauza distrugerii unei baze NASA
+Dialogue: 99,0:02:32.26,0:02:34.43,Dialogue,,0,0,0,,{\i1}de către trupe de \Ngherilă necunoscute.
+Dialogue: 99,0:02:34.43,0:02:37.60,Dialogue,,0,0,0,,{\i1}Incidentul a avut \Nloc acum zece zile.
+Dialogue: 99,0:02:37.60,0:02:39.97,Dialogue,,0,0,0,,{\i1}În ciuda unei anchete \Nample conduse de FBI...
+Dialogue: 99,0:02:39.97,0:02:44.31,Dialogue,,0,0,0,,{\i1}nu s-a descoperit nimic \Ndespre trupele de gherilă.
+Dialogue: 99,0:02:45.59,0:02:47.65,Dialogue,,0,0,0,,{\i1}Să trecem la \Nurmătoarea știre.
+Dialogue: 99,0:02:50.09,0:02:51.47,Dialogue,,0,0,0,,{\i1}Ajută-mă, Honda!
+Dialogue: 99,0:02:51.47,0:02:52.15,Dialogue,,0,0,0,,Mariana?
+Dialogue: 99,0:02:52.15,0:02:53.45,Dialogue,,0,0,0,,{\i1}O să mă omoare!
+Dialogue: 99,0:02:52.53,0:02:53.45,Dialogue Overlap,,0,0,0,,Tu ești?
+Dialogue: 99,0:02:53.69,0:02:56.66,Dialogue,,0,0,0,,{\i1}Nu! Oprește-te! Nu!
+Dialogue: 99,0:03:08.15,0:03:09.42,Dialogue,,0,0,0,,Mariana!
+Dialogue: 99,0:03:24.52,0:03:27.06,Dialogue,,0,0,0,,Sadist nenorocit!
+Dialogue: 99,0:04:29.66,0:04:32.67,Dialogue,,0,0,0,,{\i1}O crimă. Tocmai am ucis pe cineva.
+Dialogue: 99,0:04:33.26,0:04:37.38,Dialogue,,0,0,0,,{\i1}Dar cum a reușit poliția să ajungă \Natât de repede la fața locului?
+Dialogue: 99,0:04:38.15,0:04:39.38,Dialogue,,0,0,0,,Bună, străinule!
+Dialogue: 99,0:04:40.96,0:04:43.63,Dialogue,,0,0,0,,Nu cred că e o idee atât \Nde bună să mergi acasă.
+Dialogue: 99,0:04:45.39,0:04:49.48,Dialogue,,0,0,0,,Te-a căutat divizia specială a poliției. \NPăreau hotărâți să te salte.
+Dialogue: 99,0:04:49.73,0:04:53.15,Dialogue,,0,0,0,,Încearcă să ai grijă.
+Dialogue: 99,0:04:53.15,0:04:54.77,Dialogue,,0,0,0,,Atât voiam să-ți transmit.
+Dialogue: 99,0:04:55.78,0:04:57.86,Dialogue,,0,0,0,,Deci pe mine mă așteptai.
+Dialogue: 99,0:04:58.24,0:04:59.35,Dialogue,,0,0,0,,Cam așa ceva.
+Dialogue: 99,0:04:59.35,0:05:01.15,Dialogue,,0,0,0,,Scuze că a trebuit \Nsă înduri acest frig.
+Dialogue: 99,0:05:01.15,0:05:03.37,Dialogue,,0,0,0,,Ce anume ai făcut?
+Dialogue: 99,0:05:04.04,0:05:05.16,Dialogue,,0,0,0,,Nu am făcut-o pentru bani.
+Dialogue: 99,0:05:05.40,0:05:07.66,Dialogue,,0,0,0,,Nu ai avut niciun client în \Nseara asta din cauza mea, nu?
+Dialogue: 99,0:05:07.66,0:05:08.38,Dialogue,,0,0,0,,Nu...
+Dialogue: 99,0:05:08.38,0:05:09.97,Dialogue,,0,0,0,,Doar ia-i.
+Dialogue: 99,0:05:14.01,0:05:15.92,Dialogue,,0,0,0,,Nu ai vrea să vii la mine?
+Dialogue: 99,0:05:20.22,0:05:23.73,Dialogue,,0,0,0,,Hei, încetează! Mă doare!
+Dialogue: 99,0:05:25.89,0:05:28.80,Dialogue,,0,0,0,,Luați-o pe această \Ntârfă de aici!
+Dialogue: 99,0:05:28.80,0:05:30.43,Dialogue,,0,0,0,,Dă-mi drumul, nemernicule!
+Dialogue: 99,0:05:31.38,0:05:34.71,Dialogue,,0,0,0,,Du-te și linge-ți nevasta în dos!
+Dialogue: 99,0:05:42.20,0:05:44.41,Dialogue,,0,0,0,,Am spus să-mi dai dru—
+Dialogue: 99,0:06:55.15,0:06:56.69,Dialogue,,0,0,0,,Unde sunt?
+Dialogue: 99,0:06:58.14,0:06:59.23,Dialogue,,0,0,0,,La naiba!
+Dialogue: 99,0:07:00.29,0:07:01.39,Dialogue,,0,0,0,,Cine-i acolo?
+Dialogue: 99,0:07:02.21,0:07:04.24,Dialogue,,0,0,0,,Arată-te!
+Dialogue: 99,0:07:04.24,0:07:05.81,Dialogue,,0,0,0,,{\i1}Cum te simți?
+Dialogue: 99,0:07:05.81,0:07:07.74,Dialogue,,0,0,0,,Dați-mi drumul de aici!
+Dialogue: 99,0:07:07.74,0:07:11.69,Dialogue,,0,0,0,,{\i1}Văd că ești plin de \Nenergie. Asta e bine.
+Dialogue: 99,0:07:11.69,0:07:16.25,Dialogue,,0,0,0,,{\i1}Sunt impresionat că nu \Nți-ai pierdut abilitățile...
+Dialogue: 99,0:07:16.25,0:07:19.21,Dialogue,,0,0,0,,{\i1}deși te scalzi în alcool \Nieftin și prostituate.
+Dialogue: 99,0:07:21.15,0:07:24.25,Dialogue,,0,0,0,,Înainte să fii pus la \Npământ de un tranchilizant...
+Dialogue: 99,0:07:24.25,0:07:26.84,Dialogue,,0,0,0,,ai reușit să omori cinci \Nprofesioniști în câteva secunde.
+Dialogue: 99,0:07:26.84,0:07:29.22,Dialogue,,0,0,0,,Foarte impresionant, \Ndomnule Honda.
+Dialogue: 99,0:07:29.72,0:07:34.08,Dialogue,,0,0,0,,Nu, permite-mi să-ți \Nspun pe numele adevărat.
+Dialogue: 99,0:07:37.18,0:07:38.56,Dialogue,,0,0,0,,Kuki Kousaburo.
+Dialogue: 99,0:07:39.43,0:07:40.85,Dialogue,,0,0,0,,{\i1}Ești surprins, nu?
+Dialogue: 99,0:07:40.85,0:07:44.02,Dialogue,,0,0,0,,{\i1}Dar noi știm totul despre tine.
+Dialogue: 99,0:07:44.02,0:07:49.12,Dialogue,,0,0,0,,{\i1}Ai terminat școala de pregătire \Npentru KGB ca șef de promoție.
+Dialogue: 99,0:07:49.12,0:07:51.96,Dialogue,,0,0,0,,{\i1}Ai făcut parte dintr-o organizație \Nteroristă internațională.
+Dialogue: 99,0:07:51.96,0:07:54.08,Dialogue,,0,0,0,,{\i1}Iar cu poliția pe urmele tale...
+Dialogue: 99,0:07:54.08,0:07:57.97,Dialogue,,0,0,0,,{\i1}te-ai folosit de un pașaport \Nfals ca să părăsești Japonia.
+Dialogue: 99,0:07:57.97,0:08:00.71,Dialogue,,0,0,0,,Faci parte din SIECS, nu?
+Dialogue: 99,0:08:00.71,0:08:02.09,Dialogue,,0,0,0,,Așa este.
+Dialogue: 99,0:08:02.09,0:08:07.22,Dialogue,,0,0,0,,Eu sunt George Lasaar, \Ndirectorul adjunct.
+Dialogue: 99,0:08:07.73,0:08:10.92,Dialogue,,0,0,0,,Îmi pare rău că \Nnu putem da mâna.
+Dialogue: 99,0:08:10.92,0:08:13.22,Dialogue,,0,0,0,,{\i1}Ce vrei de la mine?
+Dialogue: 99,0:08:13.22,0:08:15.10,Dialogue,,0,0,0,,Nimic foarte complicat.
+Dialogue: 99,0:08:15.10,0:08:19.90,Dialogue,,0,0,0,,Vreau doar să duci la bun sfârșit \No misiune secretă pentru mine.
+Dialogue: 99,0:08:20.21,0:08:21.31,Dialogue,,0,0,0,,Și dacă refuz?
+Dialogue: 99,0:08:29.82,0:08:32.58,Dialogue,,0,0,0,,{\i1}Chiar dacă vei reuși să fugi...
+Dialogue: 99,0:08:32.58,0:08:35.04,Dialogue,,0,0,0,,{\i1}tot vei avea un mandat de \Narestare pe numele tău...
+Dialogue: 99,0:08:35.04,0:08:37.85,Dialogue,,0,0,0,,{\i1}pentru uciderea unei \Nprostituate și a proxenetului ei.
+Dialogue: 99,0:08:37.85,0:08:41.79,Dialogue,,0,0,0,,{\i1}Ai mai ucis și doi \Npolițiști aflați în misiune.
+Dialogue: 99,0:08:42.38,0:08:45.13,Dialogue,,0,0,0,,{\i1}Domnule Kuki, \Nvei fi condamnat la moarte.
+Dialogue: 99,0:08:45.40,0:08:48.85,Dialogue,,0,0,0,,Ai folosit-o pe Mariana \Nca să ajungi la mine.
+Dialogue: 99,0:08:48.85,0:08:53.59,Dialogue,,0,0,0,,{\i1}E așa de ușor să determini un \Nproxenet să-și omoare prostituata.
+Dialogue: 99,0:08:53.59,0:08:55.47,Dialogue,,0,0,0,,Ești un adevărat gunoi!
+Dialogue: 99,0:09:01.75,0:09:07.57,Dialogue,,0,0,0,,{\i1}Nu ai de ales decât \Nsă devii câinele meu!
+Dialogue: 99,0:09:08.36,0:09:10.95,Dialogue,,0,0,0,,Nu! Încetează!
+Dialogue: 99,0:09:10.95,0:09:13.45,Dialogue,,0,0,0,,Voi face orice! Încetează!
+Dialogue: 99,0:09:20.98,0:09:22.58,Dialogue,,0,0,0,,Ia să te vedem.
+Dialogue: 99,0:09:22.58,0:09:25.09,Dialogue,,0,0,0,,Arăți exact ca o păpușă stricată.
+Dialogue: 99,0:09:25.88,0:09:29.28,Dialogue,,0,0,0,,Te-ai dat bătut după \Ndouăsprezece electroșocuri.
+Dialogue: 99,0:09:29.28,0:09:32.05,Dialogue,,0,0,0,,Nu-i rău.
+Dialogue: 99,0:09:32.05,0:09:36.89,Dialogue,,0,0,0,,Dar am avut pe cineva care \Na rezistat la douăzeci...
+Dialogue: 99,0:09:36.89,0:09:39.31,Dialogue,,0,0,0,,deși apoi și-a pierdut mințile.
+Dialogue: 99,0:09:41.93,0:09:46.50,Dialogue,,0,0,0,,Șefu', tipul ăsta e inutil.
+Dialogue: 99,0:09:46.50,0:09:48.32,Dialogue,,0,0,0,,Lăsați-ne pe noi să \Nne ocupăm de misiune.
+Dialogue: 99,0:09:48.32,0:09:52.89,Dialogue,,0,0,0,,Așa vezi tu lucruri? \NEu cred că e destul de capabil.
+Dialogue: 99,0:09:52.89,0:09:53.57,Dialogue,,0,0,0,,Are dreptate!
+Dialogue: 99,0:09:55.87,0:09:57.74,Dialogue,,0,0,0,,Nu dau eu colțul așa ușor.
+Dialogue: 99,0:09:58.53,0:09:59.54,Dialogue,,0,0,0,,Ne mai vedem.
+Dialogue: 99,0:10:06.99,0:10:07.88,Dialogue,,0,0,0,,La naiba!
+Dialogue: 99,0:10:08.60,0:10:10.42,Dialogue,,0,0,0,,Nenorocitul ăsta...
+Dialogue: 99,0:10:27.84,0:10:28.86,Dialogue,,0,0,0,,Sunt eu.
+Dialogue: 99,0:10:35.30,0:10:40.91,Dialogue,,0,0,0,,{\i1}Acum că sunt căutat și de \Npoliție și de serviciile secrete...
+Dialogue: 99,0:10:40.91,0:10:45.04,Dialogue,,0,0,0,,{\i1}singurul loc unde mă pot \Nascunde este la Muraki, în Paris.
+Dialogue: 99,0:10:46.18,0:10:50.63,Dialogue,,0,0,0,,{\i1}Amândoi am făcut parte din trupe \Nde gherile pe când eram în Japonia.
+Dialogue: 99,0:10:50.63,0:10:52.62,Dialogue,,0,0,0,,{\i1}Nu am idee ce caută el aici.
+Dialogue: 99,0:10:55.49,0:10:58.91,Dialogue,,0,0,0,,{\i1}Poate e căutat de Interpol.
+Dialogue: 99,0:10:59.51,0:11:02.31,Dialogue,,0,0,0,,{\i1}Dar amândoi avem \Nun lucru în comun.
+Dialogue: 99,0:11:03.09,0:11:10.15,Dialogue,,0,0,0,,{\i1}Ne dorim din adâncul sufletului...
+Dialogue: 99,0:11:10.15,0:11:12.90,Dialogue,,0,0,0,,{\i1}să distrugem orașul Tokyo.
+Dialogue: 99,0:11:30.61,0:11:31.63,Dialogue,,0,0,0,,Nu voi uita acest favor.
+Dialogue: 99,0:11:38.63,0:11:41.92,Dialogue,,0,0,0,,Doar banii și o armă \Nte vor proteja de acum.
+Dialogue: 99,0:11:41.92,0:11:43.31,Dialogue,,0,0,0,,Guvernul Corto.
+Dialogue: 99,0:11:43.61,0:11:45.48,Dialogue,,0,0,0,,Știi de ce am venit la tine?
+Dialogue: 99,0:11:51.61,0:11:53.06,Dialogue,,0,0,0,,Deci ai citit articolul.
+Dialogue: 99,0:11:53.06,0:11:56.27,Dialogue,,0,0,0,,„S. Honda e responsabil de uciderea \Nunei prostituate și a proxenetului ei.”
+Dialogue: 99,0:11:56.27,0:12:01.28,Dialogue,,0,0,0,,Nenorocitul de Lasaar a pus poliția pe urmele \Nmele ca să mă forțeze să lucrez pentru el.
+Dialogue: 99,0:12:01.61,0:12:03.32,Dialogue,,0,0,0,,Îți mulțumesc pentru tot ajutorul.
+Dialogue: 99,0:12:03.32,0:12:05.70,Dialogue,,0,0,0,,Ți-aș putea împrumuta și paltonul?
+Dialogue: 99,0:12:07.31,0:12:09.68,Dialogue,,0,0,0,,Ți-l voi da înapoi mâine, \Ncu tot cu banii împrumutați.
+Dialogue: 99,0:12:12.69,0:12:16.51,Dialogue,,0,0,0,,Ai grijă de tine, Muraki.
+Dialogue: 99,0:12:38.21,0:12:40.12,Dialogue,,0,0,0,,Domnule Lasaar!
+Dialogue: 99,0:12:41.37,0:12:42.99,Dialogue,,0,0,0,,Ai face mai bine să \Nîncepi să ciripești.
+Dialogue: 99,0:12:51.61,0:12:53.13,Dialogue,,0,0,0,,Ce vrei să spui?
+Dialogue: 99,0:12:53.13,0:12:55.18,Dialogue,,0,0,0,,Spune-mi tot despre misiune.
+Dialogue: 99,0:12:55.18,0:12:56.55,Dialogue,,0,0,0,,Deci vei accepta?
+Dialogue: 99,0:12:58.47,0:13:00.95,Dialogue,,0,0,0,,Mai întâi, spune-mi despre misiune.
+Dialogue: 99,0:13:00.95,0:13:03.25,Dialogue,,0,0,0,,Apoi voi vedea dacă accept sau nu.
+Dialogue: 99,0:13:03.25,0:13:04.47,Dialogue,,0,0,0,,Hei!
+Dialogue: 99,0:13:05.43,0:13:09.94,Dialogue,,0,0,0,,Charlie Milan? Adică Sângerosul \NCharlie, acel dement din CIA?
+Dialogue: 99,0:13:09.94,0:13:14.48,Dialogue,,0,0,0,,Exact. Nu-l suport pe \NSângerosul Charlie!
+Dialogue: 99,0:13:14.85,0:13:18.06,Dialogue,,0,0,0,,Țara noastră are relații \Nindependente cu Statele Unite.
+Dialogue: 99,0:13:18.06,0:13:20.96,Dialogue,,0,0,0,,De asta a trebuit să tolerez...
+Dialogue: 99,0:13:20.96,0:13:25.20,Dialogue,,0,0,0,,tot ce făceau în țara noastră indivizii \Ncare lucrau pentru biroul CIA din Paris.
+Dialogue: 99,0:13:25.20,0:13:27.20,Dialogue,,0,0,0,,Dar lucrurile s-au schimbat...
+Dialogue: 99,0:13:27.20,0:13:31.21,Dialogue,,0,0,0,,de când a devenit șeful \Nde echipă al Proiectului D.
+Dialogue: 99,0:13:32.46,0:13:35.52,Dialogue,,0,0,0,,Ignoră tot ce-i spun și \Nface doar ce-l taie capul.
+Dialogue: 99,0:13:35.52,0:13:39.30,Dialogue,,0,0,0,,Se comportă de parcă \NParisul ar fi colonia sa.
+Dialogue: 99,0:13:40.10,0:13:43.18,Dialogue,,0,0,0,,Ce pune la cale CIA-ul în Paris?
+Dialogue: 99,0:13:43.18,0:13:44.30,Dialogue,,0,0,0,,Nu știu cu exactitate...
+Dialogue: 99,0:13:44.91,0:13:48.64,Dialogue,,0,0,0,,dar are legătură cu \Nincidentul de la baza NASA.
+Dialogue: 99,0:13:48.64,0:13:50.48,Dialogue,,0,0,0,,Am auzit despre el.
+Dialogue: 99,0:13:50.48,0:13:52.80,Dialogue,,0,0,0,,Poate părea o glumă proastă...
+Dialogue: 99,0:13:52.80,0:13:58.15,Dialogue,,0,0,0,,dar litera „D” din numele \Nproiectului vine de la „Dracula”.
+Dialogue: 99,0:13:58.54,0:14:00.15,Dialogue,,0,0,0,,Dracula?
+Dialogue: 99,0:14:00.15,0:14:03.45,Dialogue,,0,0,0,,Probabil ți-ai dat deja seama \Nce vreau să faci pentru mine.
+Dialogue: 99,0:14:04.55,0:14:07.10,Dialogue,,0,0,0,,Vă place să țineți totul secret...
+Dialogue: 99,0:14:07.10,0:14:11.01,Dialogue,,0,0,0,,și să vă folosiți de câini ca mine \Nca să vă rezolvați problemele.
+Dialogue: 99,0:14:11.01,0:14:14.42,Dialogue,,0,0,0,,Nu vă pasă ce se întâmplă, \Ncât timp fundul vostru e în siguranță.
+Dialogue: 99,0:14:15.53,0:14:18.16,Dialogue,,0,0,0,,Exact cum mă așteptam, \Nești foarte ager la minte.
+Dialogue: 99,0:14:18.71,0:14:25.22,Dialogue,,0,0,0,,V-Vreau să afli la ce lucrează \NCIA-ul și să intri în posesia lui.
+Dialogue: 99,0:14:26.43,0:14:27.96,Dialogue,,0,0,0,,Ai fost sincer cu mine.
+Dialogue: 99,0:14:29.54,0:14:31.18,Dialogue,,0,0,0,,Bun. Voi accepta.
+Dialogue: 99,0:14:32.69,0:14:34.50,Dialogue,,0,0,0,,Dar am două condiții.
+Dialogue: 99,0:14:34.50,0:14:38.84,Dialogue,,0,0,0,,Prima: asigură-te că poliția știe \Ncă nu eu am comis acea crimă.
+Dialogue: 99,0:14:38.84,0:14:40.62,Dialogue,,0,0,0,,Foarte bine. Și a doua condiție?
+Dialogue: 99,0:14:40.62,0:14:42.75,Dialogue,,0,0,0,,Vreau 200.000 de franci.
+Dialogue: 99,0:14:42.75,0:14:43.24,Dialogue,,0,0,0,,Poftim?
+Dialogue: 99,0:14:43.24,0:14:45.49,Dialogue,,0,0,0,,Și îi vreau acum, înțelegi?
+Dialogue: 99,0:14:46.08,0:14:48.44,Dialogue,,0,0,0,,Bine, ți-i voi da mâine.
+Dialogue: 99,0:14:48.44,0:14:53.04,Dialogue,,0,0,0,,De acum înainte, te voi contacta \Nfolosind un nume de cod.
+Dialogue: 99,0:14:54.05,0:14:55.50,Dialogue,,0,0,0,,Nume meu de cod?
+Dialogue: 99,0:14:56.17,0:14:57.79,Dialogue,,0,0,0,,Dacă ei folosesc \Nnumele „Dracula”...
+Dialogue: 99,0:14:58.34,0:15:00.72,Dialogue,,0,0,0,,atunci eu voi fi „Liliacul”.
+Dialogue: 99,0:15:15.79,0:15:17.16,Dialogue,,0,0,0,,Tu trebuie să fii domnul Liliac.
+Dialogue: 99,0:15:17.92,0:15:21.94,Dialogue,,0,0,0,,După cum a fost stabilit, domnul Lasaar \Nm-a trimis pe mine să vă aduc banii.
+Dialogue: 99,0:15:23.18,0:15:23.94,Dialogue,,0,0,0,,Oh?
+Dialogue: 99,0:15:24.57,0:15:27.73,Dialogue,,0,0,0,,Nu mă așteptam ca o femeie atât \Nde frumoasă să lucreze pentru el.
+Dialogue: 99,0:15:29.20,0:15:30.34,Dialogue,,0,0,0,,Îți mulțumesc.
+Dialogue: 99,0:15:30.34,0:15:31.95,Dialogue,,0,0,0,,Îmi poți spune Margareta.
+Dialogue: 99,0:15:34.51,0:15:36.87,Dialogue,,0,0,0,,Camera asta miroase \Nputernic a bărbat.
+Dialogue: 99,0:15:38.04,0:15:40.04,Dialogue,,0,0,0,,Asta se va schimba curând.
+Dialogue: 99,0:15:44.18,0:15:45.97,Dialogue,,0,0,0,,Nu vrei să verifici ce e înăuntru?
+Dialogue: 99,0:15:46.43,0:15:47.63,Dialogue,,0,0,0,,Mai târziu.
+Dialogue: 99,0:15:48.02,0:15:50.39,Dialogue,,0,0,0,,Acum vreau să te verific pe tine.
+Dialogue: 99,0:15:52.93,0:15:55.42,Dialogue,,0,0,0,,Înainte de asta, \Nam un mesaj de la Lasaar.
+Dialogue: 99,0:15:55.93,0:16:01.44,Dialogue,,0,0,0,,CIA crede că gherilele de la \Nbază erau vampiri adevărați.
+Dialogue: 99,0:16:01.72,0:16:03.23,Dialogue,,0,0,0,,Vampiri adevărați?
+Dialogue: 99,0:16:03.55,0:16:07.95,Dialogue,,0,0,0,,Cadavrul unui agent \NCIA a fost găsit în râu.
+Dialogue: 99,0:16:07.95,0:16:10.95,Dialogue,,0,0,0,,Un agent CIA sau unul \Ndintre oamenii lui Lasaar?
+Dialogue: 99,0:16:14.06,0:16:16.76,Dialogue,,0,0,0,,Avea urme de mușcături la gât...
+Dialogue: 99,0:16:16.76,0:16:20.00,Dialogue,,0,0,0,,și nu mai avea nicio \Npicătură de sânge în corp.
+Dialogue: 99,0:16:31.82,0:16:36.50,Dialogue,,0,0,0,,Hotelul în care stă \NSângerosul Charlie este...
+Dialogue: 99,0:16:36.50,0:16:37.85,Dialogue,,0,0,0,,Mai târziu.
+Dialogue: 99,0:16:38.90,0:16:43.64,Dialogue,,0,0,0,,Bărbații orientali au fost \Nmereu foarte interesați de mine.
+Dialogue: 99,0:16:59.16,0:17:01.09,Dialogue,,0,0,0,,Agenți CIA...
+Dialogue: 99,0:17:03.16,0:17:04.34,Dialogue,,0,0,0,,Ce se petrece?
+Dialogue: 99,0:17:06.99,0:17:11.28,Dialogue,,0,0,0,,Aceea este Lamia Vindaw. \NE cazată la acest hotel.
+Dialogue: 99,0:17:13.99,0:17:16.56,Dialogue,,0,0,0,,Ah, dacă țin bine \Nminte, acea fată...
+Dialogue: 99,0:17:17.06,0:17:18.21,Dialogue,,0,0,0,,Nu e cumva Kiki?
+Dialogue: 99,0:17:18.21,0:17:20.39,Dialogue,,0,0,0,,Deci o știți.
+Dialogue: 99,0:17:36.63,0:17:41.38,Dialogue,,0,0,0,,E așa de frumoasă. \NAm toate albumele ei foto.
+Dialogue: 99,0:17:41.38,0:17:42.08,Dialogue,,0,0,0,,Oh?
+Dialogue: 99,0:17:42.42,0:17:46.50,Dialogue,,0,0,0,,Provine dintr-o familie nobilă. \NDe asta este atât de elegantă.
+Dialogue: 99,0:17:46.83,0:17:47.67,Dialogue,,0,0,0,,Știi multe despre ea.
+Dialogue: 99,0:17:47.67,0:17:50.20,Dialogue,,0,0,0,,Da! Știu totul despre ea!
+Dialogue: 99,0:17:50.20,0:17:54.72,Dialogue,,0,0,0,,Dar s-a retras din activitate acum \Nșase luni și nu am nicio idee de ce.
+Dialogue: 99,0:17:55.16,0:17:56.60,Dialogue,,0,0,0,,Poate doar a luat o pauză.
+Dialogue: 99,0:18:03.51,0:18:04.44,Dialogue,,0,0,0,,{\i1}Eu sunt.
+Dialogue: 99,0:18:04.44,0:18:05.52,Dialogue,,0,0,0,,Liliacule?
+Dialogue: 99,0:18:05.52,0:18:08.69,Dialogue,,0,0,0,,Îți așteptam telefonul. \NAm vești pentru tine.
+Dialogue: 99,0:18:09.44,0:18:14.77,Dialogue,,0,0,0,,Ce caută CIA aici? \NO supraveghează pe Kiki?
+Dialogue: 99,0:18:14.77,0:18:20.41,Dialogue,,0,0,0,,{\i1}A spus că a luat o pauză și se odihnește, \Ndar adevăratul motiv este altul.
+Dialogue: 99,0:18:20.41,0:18:26.04,Dialogue,,0,0,0,,Este tratată de un doctor \Ncare locuiește lângă hotel.
+Dialogue: 99,0:18:26.74,0:18:30.05,Dialogue,,0,0,0,,Numele lui este Jan Lui Bran, \No autoritate în domeniul sângelui...
+Dialogue: 99,0:18:30.05,0:18:34.05,Dialogue,,0,0,0,,și directorul Laboratorului \NNațional de Cercetare a Sângelui.
+Dialogue: 99,0:18:34.34,0:18:35.64,Dialogue,,0,0,0,,Sângelui?
+Dialogue: 99,0:18:35.64,0:18:40.40,Dialogue,,0,0,0,,{\i1}Liliacule, omul meu care a obținut această \Ninformație a fost eliminat de Charlie.
+Dialogue: 99,0:18:40.40,0:18:43.70,Dialogue,,0,0,0,,{\i1}E al patrulea. Să nu \Ncomiți nicio greșeală.
+Dialogue: 99,0:18:45.08,0:18:48.90,Dialogue,,0,0,0,,Nu-ți face griji pentru mine. \NDoar dă-mi adresa unde locuiește.
+Dialogue: 99,0:18:53.91,0:18:59.14,Dialogue,,0,0,0,,{\i1}Îl supraveghez pe \Ndoctorul Lui Bran.
+Dialogue: 99,0:18:59.14,0:19:02.91,Dialogue,,0,0,0,,{\i1}Nu și-a părăsit camera \Nîn ultimele cinci zile.
+Dialogue: 99,0:19:03.66,0:19:07.24,Dialogue,,0,0,0,,{\i1}Probabil așteaptă un \Ntelefon de la cineva.
+Dialogue: 99,0:19:35.45,0:19:36.24,Dialogue,,0,0,0,,{\i1}La naiba!
+Dialogue: 99,0:19:50.59,0:19:51.21,Dialogue,,0,0,0,,Domnule!
+Dialogue: 99,0:19:56.64,0:19:57.59,Dialogue,,0,0,0,,Domnule...
+Dialogue: 99,0:19:58.05,0:19:59.43,Dialogue,,0,0,0,,Lamia!
+Dialogue: 99,0:19:59.43,0:20:01.03,Dialogue,,0,0,0,,Ce s-a întâmplat?
+Dialogue: 99,0:20:01.03,0:20:06.09,Dialogue,,0,0,0,,E în pericol... \NAcel vampir de temut...
+Dialogue: 99,0:20:06.09,0:20:10.69,Dialogue,,0,0,0,,Vrei să spui că va fi \Natacată de acel monstru?
+Dialogue: 99,0:20:11.09,0:20:17.40,Dialogue,,0,0,0,,Sângele... Sângele \NLamiei se trezește...
+Dialogue: 99,0:21:02.53,0:21:03.98,Dialogue,,0,0,0,,{\i1}Acei ochi!
+Dialogue: 99,0:22:10.63,0:22:11.82,Dialogue,,0,0,0,,Sunt speriată.
+Dialogue: 99,0:22:11.82,0:22:12.73,Dialogue,,0,0,0,,Ce s-a întâmplat?
+Dialogue: 99,0:22:12.73,0:22:14.73,Dialogue,,0,0,0,,Am avut un coșmar!
+Dialogue: 99,0:22:14.73,0:22:16.82,Dialogue,,0,0,0,,Unul în care am fost \Natacată de un vampir.
+Dialogue: 99,0:22:17.44,0:22:18.70,Dialogue,,0,0,0,,Nu a fost un coșmar.
+Dialogue: 99,0:22:18.70,0:22:20.32,Dialogue,,0,0,0,,Aproape ai fost \Nomorâtă de unul.
+Dialogue: 99,0:22:21.32,0:22:23.05,Dialogue,,0,0,0,,Cine ești tu?!
+Dialogue: 99,0:22:23.05,0:22:24.24,Dialogue,,0,0,0,,Kuki Kousaburo.
+Dialogue: 99,0:22:25.99,0:22:28.61,Dialogue,,0,0,0,,Lucrez temporar \Npentru guvernul francez.
+Dialogue: 99,0:22:28.61,0:22:29.41,Dialogue,,0,0,0,,Ce?
+Dialogue: 99,0:22:29.41,0:22:30.66,Dialogue,,0,0,0,,Deși...
+Dialogue: 99,0:22:32.05,0:22:36.84,Dialogue,,0,0,0,,lucrez mereu pentru \Nmine și în interesul meu.
+Dialogue: 99,0:22:37.21,0:22:39.61,Dialogue,,0,0,0,,Unde... Unde sunt?
+Dialogue: 99,0:22:39.61,0:22:42.64,Dialogue,,0,0,0,,Ești în cel mai sigur loc din lume.
+Dialogue: 99,0:22:51.24,0:22:54.24,Dialogue,,0,0,0,,Oricum, bea asta și liniștește-te.
+Dialogue: 99,0:22:54.98,0:22:56.27,Dialogue,,0,0,0,,Nu-ți face griji.
+Dialogue: 99,0:22:56.27,0:22:58.53,Dialogue,,0,0,0,,Nu am făcut nimic altceva \Ndecât să te aduc aici.
+Dialogue: 99,0:22:58.53,0:23:01.15,Dialogue,,0,0,0,,Nu te-am atins nici \Nmăcar cu un deget.
+Dialogue: 99,0:23:01.15,0:23:02.82,Dialogue,,0,0,0,,Sunt aici ca să te protejez.
+Dialogue: 99,0:23:20.23,0:23:22.78,Dialogue,,0,0,0,,Sună-l pe domnul Lasaar.
+Dialogue: 99,0:23:22.78,0:23:23.86,Dialogue,,0,0,0,,Am înțeles!
+Dialogue: 99,0:23:23.86,0:23:25.68,Dialogue,,0,0,0,,Doctorul Bran a fost ucis?
+Dialogue: 99,0:23:25.99,0:23:30.25,Dialogue,,0,0,0,,Și nu doar el, ci și cei cinci \Nbărbați care te păzeau...
+Dialogue: 99,0:23:30.25,0:23:30.84,Dialogue,,0,0,0,,Toți cinci?
+Dialogue: 99,0:23:30.84,0:23:31.35,Dialogue,,0,0,0,,Da.
+Dialogue: 99,0:23:31.58,0:23:36.05,Dialogue,,0,0,0,,Acel monstru i-a \Neliminat de unul singur.
+Dialogue: 99,0:23:36.05,0:23:40.44,Dialogue,,0,0,0,,Nu au reușit nici măcar \Nsă-și scoată armele.
+Dialogue: 99,0:23:40.77,0:23:41.44,Dialogue,,0,0,0,,Kou!
+Dialogue: 99,0:23:43.44,0:23:44.37,Dialogue,,0,0,0,,Kou?
+Dialogue: 99,0:23:44.37,0:23:48.50,Dialogue,,0,0,0,,Domnule Kousaburo, \Nde ce e vampirul pe urmele mele?
+Dialogue: 99,0:23:48.50,0:23:50.13,Dialogue,,0,0,0,,Și eu vreau să aflu asta.
+Dialogue: 99,0:23:50.13,0:23:54.40,Dialogue,,0,0,0,,Trebuie să-mi spui de ce ai \Ndevenit pacienta doctorului Bran.
+Dialogue: 99,0:23:59.41,0:24:02.22,Dialogue,,0,0,0,,Totul a început acum șase luni.
+Dialogue: 99,0:24:02.22,0:24:07.80,Dialogue,,0,0,0,,Înainte să-mi dau seama, începusem \Nsă am manifestări isterice puternice.
+Dialogue: 99,0:24:08.35,0:24:11.81,Dialogue,,0,0,0,,Nimeni nu a putut afla cauza.
+Dialogue: 99,0:24:11.81,0:24:15.65,Dialogue,,0,0,0,,Dar un doctor mi-a făcut \Ncunoștință cu doctorul Bran.
+Dialogue: 99,0:24:15.65,0:24:17.32,Dialogue,,0,0,0,,Iar el ce a spus?
+Dialogue: 99,0:24:17.32,0:24:20.79,Dialogue,,0,0,0,,Că a descoperit cauza, dar nu era pregătit să-mi spună care este.
+Dialogue: 99,0:24:20.79,0:24:24.53,Dialogue,,0,0,0,,A rugat un savant japonez \Nsă studieze din nou cazul.
+Dialogue: 99,0:24:24.53,0:24:25.35,Dialogue,,0,0,0,,Un savant japonez?
+Dialogue: 99,0:24:25.35,0:24:27.40,Dialogue,,0,0,0,,Cred că-l chema \NShimamura Jinji.
+Dialogue: 99,0:24:27.82,0:24:29.49,Dialogue,,0,0,0,,Am mai auzit numele.
+Dialogue: 99,0:24:29.49,0:24:34.29,Dialogue,,0,0,0,,O autoritate în biologie moleculară \Nși un laureat la Premiul Nobel.
+Dialogue: 99,0:24:34.80,0:24:36.17,Dialogue,,0,0,0,,Am înțeles acum!
+Dialogue: 99,0:24:36.17,0:24:40.29,Dialogue,,0,0,0,,Doctorul Bran aștepta un \Ntelefon de la doctorul Shimamura.
+Dialogue: 99,0:24:40.78,0:24:45.34,Dialogue,,0,0,0,,Doctorul Bran a trimis o mostră cu sângele \Nmeu și documentele doctorului Shimamura.
+Dialogue: 99,0:24:45.34,0:24:48.17,Dialogue,,0,0,0,,Mi-a spus să nu ies până \Nnu primește rezultatele.
+Dialogue: 99,0:24:48.17,0:24:50.45,Dialogue,,0,0,0,,Kou, ce ar trebui să fac?
+Dialogue: 99,0:24:51.93,0:24:53.98,Dialogue,,0,0,0,,În orice caz, trebuie să ne \Ngrăbim și să plecăm de aici.
+Dialogue: 99,0:24:53.98,0:24:54.68,Dialogue,,0,0,0,,Îmbrăcată așa?
+Dialogue: 99,0:25:14.86,0:25:15.87,Dialogue,,0,0,0,,Ia-o la fugă!
+Dialogue: 99,0:25:18.38,0:25:18.96,Dialogue,,0,0,0,,Grăbește-te!
+Dialogue: 99,0:25:19.72,0:25:20.25,Dialogue,,0,0,0,,Stați pe loc!
+Dialogue: 99,0:25:30.60,0:25:32.64,Dialogue,,0,0,0,,A-Ai idee ce tocmai ai făcut?
+Dialogue: 99,0:25:32.64,0:25:35.26,Dialogue,,0,0,0,,Ai vreo persoană în \Ncare poți avea încredere?
+Dialogue: 99,0:25:35.26,0:25:40.14,Dialogue,,0,0,0,,Da, mătușa mea, Girvert Baseer. \NEa este și managera mea.
+Dialogue: 99,0:25:44.26,0:25:45.31,Dialogue,,0,0,0,,I-am pierdut!
+Dialogue: 99,0:25:45.31,0:25:46.31,Dialogue,,0,0,0,,La naiba!
+Dialogue: 99,0:25:49.16,0:25:51.58,Dialogue,,0,0,0,,O voi suna pe Girvert.
+Dialogue: 99,0:25:51.58,0:25:56.93,Dialogue,,0,0,0,,Nu face asta. Probabil \Ne supravegheată de CIA.
+Dialogue: 99,0:25:56.93,0:25:59.22,Dialogue,,0,0,0,,O voi contacta eu mâine.
+Dialogue: 99,0:25:59.22,0:26:00.63,Dialogue,,0,0,0,,Atunci ce vom face în seara asta?
+Dialogue: 99,0:26:00.63,0:26:04.75,Dialogue,,0,0,0,,Am un prieten bun \Nla care putem sta.
 Dialogue: 99,0:26:15.39,0:26:16.22,Dialogue,,0,0,0,,Girvert!
-Dialogue: 99,0:26:16.55,0:26:17.14,Dialogue,,0,0,0,,Lamia...
-Dialogue: 99,0:26:17.93,0:26:19.02,Dialogue,,0,0,0,,Girvert!
-Dialogue: 99,0:26:19.02,0:26:21.02,Dialogue,,0,0,0,,Lamia!
-Dialogue: 99,0:26:21.89,0:26:23.48,Dialogue,,0,0,0,,Ești bine?
-Dialogue: 99,0:26:23.48,0:26:24.31,Dialogue,,0,0,0,,Da!
-Dialogue: 99,0:26:24.31,0:26:28.53,Dialogue,,0,0,0,,Monsieur Kuki, cum v-aș putea\Nmulțumi că ați protejat-o pe Lamia?
-Dialogue: 99,0:26:28.53,0:26:31.49,Dialogue,,0,0,0,,Ce voiai să-mi arăți?
-Dialogue: 99,0:26:31.49,0:26:34.36,Dialogue,,0,0,0,,Poftim.
-Dialogue: 99,0:26:34.36,0:26:36.53,Dialogue,,0,0,0,,Kiki, ai putea ieși puțin din cameră?
-Dialogue: 99,0:26:36.53,0:26:37.37,Dialogue,,0,0,0,,De ce?
-Dialogue: 99,0:26:37.37,0:26:38.12,Dialogue,,0,0,0,,Te voi chema înapoi în curând.
-Dialogue: 99,0:26:38.12,0:26:39.79,Dialogue,,0,0,0,,Ce s-a întâmplat, Girvert?
-Dialogue: 99,0:26:39.79,0:26:40.58,Dialogue,,0,0,0,,Shimamura!
-Dialogue: 99,0:26:41.41,0:26:43.54,Dialogue,,0,0,0,,Este răspunsul de la Shimamura?
-Dialogue: 99,0:26:43.54,0:26:45.54,Dialogue,,0,0,0,,Fă ce-ți spun!
-Dialogue: 99,0:26:45.54,0:26:49.75,Dialogue,,0,0,0,,Acela trebuie să fie rezultatul analizei mostrei mele de sânge.
-Dialogue: 99,0:26:50.09,0:26:51.51,Dialogue,,0,0,0,,Lamia, te rog, calmează-te.
-Dialogue: 99,0:26:51.51,0:26:52.67,Dialogue,,0,0,0,,Eu sunt pacienta.
-Dialogue: 99,0:26:52.67,0:26:54.97,Dialogue,,0,0,0,,Am dreptul să știu.
-Dialogue: 99,0:26:54.97,0:26:59.18,Dialogue,,0,0,0,,Trebuie să fi făcut o greșeală.\NNu lua în serios, Lamia!
-Dialogue: 99,0:26:59.18,0:27:02.23,Dialogue,,0,0,0,,Taci din gură!
-Dialogue: 99,0:27:02.23,0:27:05.35,Dialogue,,0,0,0,,Alca-clorură E2...
-Dialogue: 99,0:27:17.95,0:27:20.41,Dialogue,,0,0,0,,Ce este alca-clorura E2?
-Dialogue: 99,0:27:22.16,0:27:28.00,Dialogue,,0,0,0,,Numele unei proteine speciale\Nextrase din sângele Lamiei.
-Dialogue: 99,0:27:28.00,0:27:29.67,Dialogue,,0,0,0,,Ce înseamnă?
-Dialogue: 99,0:27:29.67,0:27:32.71,Dialogue,,0,0,0,,Este numele dat de el celui de-al treilea acid nucleic.
-Dialogue: 99,0:27:32.71,0:27:34.97,Dialogue,,0,0,0,,Al treilea acid nucleic?
-Dialogue: 99,0:27:34.97,0:27:39.35,Dialogue,,0,0,0,,Este complet diferit de\Nacidul nucleic normal din sângele uman.
-Dialogue: 99,0:27:39.35,0:27:43.93,Dialogue,,0,0,0,,Poartă informația genetică\Ncare alcătuiește corpul uman, dar al ei...
-Dialogue: 99,0:27:43.93,0:27:47.94,Dialogue,,0,0,0,,Au descoperit că în corpul ei există...
-Dialogue: 99,0:27:47.94,0:27:52.69,Dialogue,,0,0,0,,un prototip de organism viu care nu se găsește pe Pământ.
-Dialogue: 99,0:27:53.61,0:27:58.20,Dialogue,,0,0,0,,Un prototip de organism viu care nu se găsește pe Pământ?
-Dialogue: 99,0:27:58.20,0:27:59.28,Dialogue,,0,0,0,,Nu!
-Dialogue: 99,0:28:00.28,0:28:01.91,Dialogue,,0,0,0,,Nu!
+Dialogue: 99,0:26:16.50,0:26:17.14,Dialogue,,0,0,0,,Lamia...
+Dialogue: 99,0:26:17.87,0:26:18.97,Dialogue,,0,0,0,,Girvert!
+Dialogue: 99,0:26:18.97,0:26:19.43,Dialogue,,0,0,0,,Lamia!
+Dialogue: 99,0:26:21.97,0:26:23.53,Dialogue,,0,0,0,,Ești bine?
+Dialogue: 99,0:26:23.53,0:26:24.35,Dialogue,,0,0,0,,Da!
+Dialogue: 99,0:26:24.35,0:26:28.81,Dialogue,,0,0,0,,Domnule Kuki, cum vă pot mulțumi \Npentru că ați protejat-o pe Lamia?
+Dialogue: 99,0:26:28.81,0:26:31.49,Dialogue,,0,0,0,,Ați spus că voiați \Nsă-mi arătați ceva.
+Dialogue: 99,0:26:31.91,0:26:33.74,Dialogue,,0,0,0,,Vă rog să aruncați o privire.
+Dialogue: 99,0:26:34.36,0:26:36.41,Dialogue,,0,0,0,,Kiki, ne-ai putea lăsa puțin singuri?
+Dialogue: 99,0:26:36.41,0:26:37.25,Dialogue,,0,0,0,,De ce?
+Dialogue: 99,0:26:37.25,0:26:38.08,Dialogue,,0,0,0,,Nu va dura mult.
+Dialogue: 99,0:26:38.08,0:26:39.71,Dialogue,,0,0,0,,Ce s-a întâmplat, Girvert?
+Dialogue: 99,0:26:39.71,0:26:40.58,Dialogue,,0,0,0,,Shimamura!
+Dialogue: 99,0:26:41.41,0:26:43.54,Dialogue,,0,0,0,,A venit răspunsul \Nlui Shimamura?
+Dialogue: 99,0:26:43.54,0:26:45.56,Dialogue,,0,0,0,,Fă ce-ți spun!
+Dialogue: 99,0:26:45.56,0:26:49.97,Dialogue,,0,0,0,,Acelea trebuie să fie rezultatele \Nanalizei probei mele de sânge.
+Dialogue: 99,0:26:49.97,0:26:51.51,Dialogue,,0,0,0,,Lamia, te rog, liniștește-te.
+Dialogue: 99,0:26:51.51,0:26:55.77,Dialogue,,0,0,0,,Eu sunt pacienta. \NAm dreptul să știu.
+Dialogue: 99,0:26:55.77,0:26:59.18,Dialogue,,0,0,0,,Probabil sunt greșite. \NNu le lua în serios, Lamia!
+Dialogue: 99,0:26:59.18,0:27:00.22,Dialogue,,0,0,0,,Nu mai spune nimic!
+Dialogue: 99,0:27:02.54,0:27:05.02,Dialogue,,0,0,0,,Alca-clorură E2...
+Dialogue: 99,0:27:18.01,0:27:20.39,Dialogue,,0,0,0,,Ce este alca-clorură E2?
+Dialogue: 99,0:27:22.41,0:27:28.26,Dialogue,,0,0,0,,Denumirea unei proteine \Nspeciale găsite în sângele Lamiei.
+Dialogue: 99,0:27:28.26,0:27:29.65,Dialogue,,0,0,0,,Ce înseamnă asta?
+Dialogue: 99,0:27:29.65,0:27:32.88,Dialogue,,0,0,0,,E denumirea dată de doctor \Ncelui de-al treilea acid nucleic.
+Dialogue: 99,0:27:32.88,0:27:34.97,Dialogue,,0,0,0,,Al treilea acid nucleic?
+Dialogue: 99,0:27:35.24,0:27:37.78,Dialogue,,0,0,0,,E complet diferit de cei doi acizi \Nnucleici din sângele oamenilor.
+Dialogue: 99,0:27:37.78,0:27:41.50,Dialogue,,0,0,0,,Acizii conțin informația \Ngenetică a corpului uman...
+Dialogue: 99,0:27:42.46,0:27:43.93,Dialogue,,0,0,0,,dar în cazul ei...
+Dialogue: 99,0:27:44.78,0:27:47.94,Dialogue,,0,0,0,,Au descoperit că în corpul ei există...
+Dialogue: 99,0:27:48.31,0:27:52.69,Dialogue,,0,0,0,,prototipul unui organism viu \Nce nu se găsește pe Pământ.
+Dialogue: 99,0:27:53.59,0:27:57.61,Dialogue,,0,0,0,,Prototipul unui organism viu \Nce nu se găsește pe Pământ?
+Dialogue: 99,0:27:58.36,0:27:59.28,Dialogue,,0,0,0,,Nu!
+Dialogue: 99,0:28:00.49,0:28:02.12,Dialogue,,0,0,0,,Nu!
 Dialogue: 99,0:28:02.12,0:28:04.20,Dialogue,,0,0,0,,Nu! Nu! Nu asta!
-Dialogue: 99,0:28:04.70,0:28:05.71,Dialogue,,0,0,0,,Lamia...
-Dialogue: 99,0:28:05.71,0:28:10.71,Dialogue,,0,0,0,,O altă formă de viață în sângele meu?
-Dialogue: 99,0:28:10.71,0:28:12.42,Dialogue,,0,0,0,,Nu!
-Dialogue: 99,0:28:14.76,0:28:16.51,Dialogue,,0,0,0,,Lamia!
-Dialogue: 99,0:28:17.59,0:28:19.51,Dialogue,,0,0,0,,Ușor, Lamia!
-Dialogue: 99,0:28:20.18,0:28:22.43,Dialogue,,0,0,0,,Tu ești tot tu!
-Dialogue: 99,0:28:48.75,0:28:51.04,Dialogue,,0,0,0,,El e!
-Dialogue: 99,0:28:56.63,0:28:57.67,Dialogue,,0,0,0,,Stai!
-Dialogue: 99,0:28:57.67,0:29:02.18,Dialogue,,0,0,0,,Trebuie să fi venit să-i muști lui Kiki gâtul!\NDar n-o să te las!
-Dialogue: 99,0:29:09.52,0:29:10.85,Dialogue,,0,0,0,,Nenorocitule!
-Dialogue: 99,0:29:36.96,0:29:37.59,Dialogue,,0,0,0,,Imposibil!
-Dialogue: 99,0:30:17.00,0:30:18.46,Dialogue,,0,0,0,,Monsieur, sunteți bine?
-Dialogue: 99,0:30:18.46,0:30:20.01,Dialogue,,0,0,0,,Ei bine...
-Dialogue: 99,0:30:20.01,0:30:21.76,Dialogue,,0,0,0,,Cum se simte Kiki?
-Dialogue: 99,0:30:21.76,0:30:24.34,Dialogue,,0,0,0,,E foarte șocată. E vina mea.
-Dialogue: 99,0:30:24.34,0:30:27.06,Dialogue,,0,0,0,,Ar fi trebuit să țin scrisorile...
-Dialogue: 99,0:30:27.06,0:30:28.85,Dialogue,,0,0,0,,departe de privirea ei.
-Dialogue: 99,0:30:28.85,0:30:31.64,Dialogue,,0,0,0,,Nu e vina ta. Kiki trebuia să afle.
-Dialogue: 99,0:30:31.64,0:30:34.02,Dialogue,,0,0,0,,Oricum, ar fi mai bine să plecăm.
-Dialogue: 99,0:30:34.02,0:30:38.65,Dialogue,,0,0,0,,Mă întorc să iau lucrurile Lamiei.
-Dialogue: 99,0:30:38.65,0:30:42.70,Dialogue,,0,0,0,,Eu rămân cu ea.
-Dialogue: 99,0:30:42.70,0:30:46.16,Dialogue,,0,0,0,,Voi lăsa un mesaj\Nla recepție dacă trebuie să plecăm.
-Dialogue: 99,0:30:46.16,0:30:47.41,Dialogue,,0,0,0,,Bine.
-Dialogue: 99,0:30:58.50,0:31:02.05,Dialogue,,0,0,0,,Kou, ține-mă în brațe! Mi-e frică!
-Dialogue: 99,0:31:03.30,0:31:05.43,Dialogue,,0,0,0,,Să te țin ca pe o prostituată?
-Dialogue: 99,0:31:05.43,0:31:06.68,Dialogue,,0,0,0,,Doar ține-mă.
-Dialogue: 99,0:31:21.98,0:31:24.82,Dialogue,,0,0,0,,Ești sigură că nu ai febră?\NCorpul îți arde.
-Dialogue: 99,0:31:24.82,0:31:29.28,Dialogue,,0,0,0,,Este un simptom.\NTrebuie să fie alca-clorura E2.
-Dialogue: 99,0:31:29.28,0:31:33.04,Dialogue,,0,0,0,,Devine tot mai activă în corpul meu. O simt!
-Dialogue: 99,0:31:33.08,0:31:34.25,Dialogue,,0,0,0,,Nu vorbi!
-Dialogue: 99,0:31:34.25,0:31:38.38,Dialogue,,0,0,0,,Kou, eu chiar...
-Dialogue: 99,0:31:38.38,0:31:43.13,Dialogue,,0,0,0,,Nu mai spune nimic. Tu și cu mine suntem la fel.
-Dialogue: 99,0:31:43.13,0:31:45.01,Dialogue,,0,0,0,,Asta nu schimbă nimic.
-Dialogue: 99,0:31:45.01,0:31:46.22,Dialogue,,0,0,0,,Kou!
-Dialogue: 99,0:31:53.85,0:31:57.10,Dialogue,,0,0,0,,Bat! Așteptam să mă suni!
-Dialogue: 99,0:31:57.10,0:32:01.69,Dialogue,,0,0,0,,Nu mă deranjează că-i omori\Noamenii lui Charlie, dar predă-mi-o pe Kiki!
-Dialogue: 99,0:32:01.69,0:32:03.03,Dialogue,,0,0,0,,Refuz.
-Dialogue: 99,0:32:03.03,0:32:03.69,Dialogue,,0,0,0,,Ce?
-Dialogue: 99,0:32:03.69,0:32:09.07,Dialogue,,0,0,0,,Am spus că nu o voi preda pe Kiki nimănui...\Nnici ție, nici CIA-ului.
-Dialogue: 99,0:32:09.07,0:32:14.37,Dialogue,,0,0,0,,Unde este? Nu pot negocia\Ncu Charlie dacă nu știu.
-Dialogue: 99,0:32:14.37,0:32:16.96,Dialogue,,0,0,0,,Intenționezi să faci o înțelegere cu el?
-Dialogue: 99,0:32:16.96,0:32:19.88,Dialogue,,0,0,0,,Nu te privește.
-Dialogue: 99,0:32:19.88,0:32:23.75,Dialogue,,0,0,0,,Predă-mi-o pe Kiki.\NAtunci îți garantez că vei rămâne în viață.
-Dialogue: 99,0:32:24.63,0:32:28.51,Dialogue,,0,0,0,,Nu am nevoie de ajutorul tău.\NMă pot descurca singur. Așa sunt eu.
-Dialogue: 99,0:32:28.51,0:32:30.30,Dialogue,,0,0,0,,Stai!
-Dialogue: 99,0:32:37.56,0:32:39.44,Dialogue,,0,0,0,,PPSH-42.
-Dialogue: 99,0:32:39.44,0:32:43.02,Dialogue,,0,0,0,,Asta chiar îți trezește amintiri, nu?
-Dialogue: 99,0:32:43.02,0:32:45.07,Dialogue,,0,0,0,,Sunt impresionat că ai făcut rost de ea.
-Dialogue: 99,0:32:45.07,0:32:46.53,Dialogue,,0,0,0,,Îți place?
-Dialogue: 99,0:32:48.61,0:32:50.03,Dialogue,,0,0,0,,Monsieur Kuki.
-Dialogue: 99,0:32:50.03,0:32:51.66,Dialogue,,0,0,0,,Ați venit.
-Dialogue: 99,0:32:51.66,0:32:52.91,Dialogue,,0,0,0,,Unde ai fost?
-Dialogue: 99,0:32:52.91,0:32:53.66,Dialogue,,0,0,0,,Să cumpăr asta.
-Dialogue: 99,0:32:53.66,0:32:55.33,Dialogue,,0,0,0,,Ai auzit vestea?
-Dialogue: 99,0:32:55.33,0:32:56.91,Dialogue,,0,0,0,,Ce veste?
-Dialogue: 99,0:32:56.91,0:32:58.83,Dialogue,,0,0,0,,Citește asta.
-Dialogue: 99,0:33:00.29,0:33:04.50,Dialogue,,0,0,0,,Kiki a auzit la știri, la radio,\Ncă fratele ei fusese răpit.
-Dialogue: 99,0:33:05.00,0:33:09.72,Dialogue,,0,0,0,,Am încercat s-o conving să aștepte,\Ndar n-a vrut să asculte.
-Dialogue: 99,0:33:09.72,0:33:14.89,Dialogue,,0,0,0,,O voi însoți la casă\Nși voi face tot ce pot ca s-o protejez.
-Dialogue: 99,0:33:14.89,0:33:17.60,Dialogue,,0,0,0,,Muraki! Trebuie să fie Lasaar.
-Dialogue: 99,0:33:17.60,0:33:20.98,Dialogue,,0,0,0,,E o capcană. Sunt în pericol.
-Dialogue: 99,0:33:20.98,0:33:24.27,Dialogue,,0,0,0,,Repede, trebuie să-i salvăm. Adu-mi o mașină!
-Dialogue: 99,0:33:24.27,0:33:25.73,Dialogue,,0,0,0,,Am o idee mai bună.
-Dialogue: 99,0:33:30.61,0:33:33.03,Dialogue,,0,0,0,,Sunt impresionat că ai așa ceva.
-Dialogue: 99,0:33:33.03,0:33:37.08,Dialogue,,0,0,0,,Ai încredere în mine. Pot zbura\Npe ruta asta cu ochii închiși.
+Dialogue: 99,0:28:04.78,0:28:05.71,Dialogue,,0,0,0,,Lamia...
+Dialogue: 99,0:28:06.07,0:28:10.71,Dialogue,,0,0,0,,Există o altă formă de \Nviață în sângele meu?
+Dialogue: 99,0:28:10.71,0:28:12.38,Dialogue,,0,0,0,,Nu!
+Dialogue: 99,0:28:14.64,0:28:15.82,Dialogue,,0,0,0,,Lamia!
+Dialogue: 99,0:28:17.85,0:28:19.51,Dialogue,,0,0,0,,Liniștește-te, Lamia!
+Dialogue: 99,0:28:20.18,0:28:22.59,Dialogue,,0,0,0,,Ești aceeași persoană, orice ar fi!
+Dialogue: 99,0:28:48.85,0:28:50.09,Dialogue,,0,0,0,,{\i1}El e!
+Dialogue: 99,0:28:56.73,0:28:57.67,Dialogue,,0,0,0,,Stai pe loc!
+Dialogue: 99,0:28:58.11,0:29:01.48,Dialogue,,0,0,0,,Poate ai venit ca s-o muști de \Ngât pe Kiki, dar nu te voi lăsa!
+Dialogue: 99,0:29:09.44,0:29:11.15,Dialogue,,0,0,0,,Nenorocitule!
+Dialogue: 99,0:29:37.03,0:29:37.55,Dialogue,,0,0,0,,Imposibil!
+Dialogue: 99,0:30:17.06,0:30:18.46,Dialogue,,0,0,0,,Domnule, sunteți bine?
+Dialogue: 99,0:30:18.46,0:30:19.58,Dialogue,,0,0,0,,Ei bine...
+Dialogue: 99,0:30:20.29,0:30:21.23,Dialogue,,0,0,0,,Cum mai este Kiki?
+Dialogue: 99,0:30:21.78,0:30:24.36,Dialogue,,0,0,0,,Foarte șocată. \NE numai vina mea.
+Dialogue: 99,0:30:24.36,0:30:28.88,Dialogue,,0,0,0,,Nu ar fi trebuit să pomenesc de \Nacele documente în preajma ei.
+Dialogue: 99,0:30:28.88,0:30:31.64,Dialogue,,0,0,0,,Nu e vina dumneavoastră. \NKiki trebuia să afle.
+Dialogue: 99,0:30:32.22,0:30:34.02,Dialogue,,0,0,0,,Oricum, ar fi mai bine \Nsă plecăm de aici.
+Dialogue: 99,0:30:34.79,0:30:38.65,Dialogue,,0,0,0,,Voi merge să iau \Nlucrurile Lamiei.
+Dialogue: 99,0:30:39.11,0:30:42.74,Dialogue,,0,0,0,,Eu voi rămâne cu ea.
+Dialogue: 99,0:30:42.74,0:30:46.56,Dialogue,,0,0,0,,Voi lăsa un mesaj la recepție dacă \Nvom fi nevoiți să plecăm mai repede.
+Dialogue: 99,0:30:46.56,0:30:47.41,Dialogue,,0,0,0,,Bine.
+Dialogue: 99,0:30:58.68,0:31:00.31,Dialogue,,0,0,0,,Kou, ia-mă în brațe!
+Dialogue: 99,0:31:00.31,0:31:02.08,Dialogue,,0,0,0,,Sunt speriată! \NSunt foarte speriată!
+Dialogue: 99,0:31:03.29,0:31:05.43,Dialogue,,0,0,0,,Să te iau în brațe \Nca pe o prostituată?
+Dialogue: 99,0:31:05.43,0:31:06.50,Dialogue,,0,0,0,,Taci și ia-mă în brațe!
+Dialogue: 99,0:31:22.13,0:31:23.94,Dialogue,,0,0,0,,Ești sigură că nu ai febră?
+Dialogue: 99,0:31:23.94,0:31:25.13,Dialogue,,0,0,0,,Ești foarte fierbinte.
+Dialogue: 99,0:31:25.13,0:31:28.33,Dialogue,,0,0,0,,E un simptom. Probabil \Ncauzat de alca-clorura E2.
+Dialogue: 99,0:31:29.37,0:31:33.08,Dialogue,,0,0,0,,Devine tot mai activă în corpul meu. O simt!
+Dialogue: 99,0:31:33.08,0:31:34.13,Dialogue,,0,0,0,,Nu vorbi!
+Dialogue: 99,0:31:34.13,0:31:35.04,Dialogue,,0,0,0,,Kou...
+Dialogue: 99,0:31:36.15,0:31:38.46,Dialogue,,0,0,0,,sunt foarte...
+Dialogue: 99,0:31:38.46,0:31:39.79,Dialogue,,0,0,0,,Nu mai spune nimic.
+Dialogue: 99,0:31:39.79,0:31:43.05,Dialogue,,0,0,0,,Amândoi suntem la fel.
+Dialogue: 99,0:31:43.05,0:31:44.05,Dialogue,,0,0,0,,Asta nu schimbă nimic.
+Dialogue: 99,0:31:44.93,0:31:46.07,Dialogue,,0,0,0,,Kou!
+Dialogue: 99,0:31:53.92,0:31:57.30,Dialogue,,0,0,0,,{\i1}Liliacule! \NAșteptam telefonul tău!
+Dialogue: 99,0:31:57.30,0:32:01.69,Dialogue,,0,0,0,,{\i1}Nu mă deranjează că-i elimini oamenii \Nlui Charlie, dar adu-mi-o pe Kiki!
+Dialogue: 99,0:32:02.13,0:32:02.91,Dialogue,,0,0,0,,Refuz.
+Dialogue: 99,0:32:02.91,0:32:03.69,Dialogue,,0,0,0,,Poftim?
+Dialogue: 99,0:32:04.43,0:32:09.37,Dialogue,,0,0,0,,Kiki va rămâne cu mine. \NNu ți-o voi da nici ție și nici CIA-ului.
+Dialogue: 99,0:32:09.37,0:32:11.01,Dialogue,,0,0,0,,{\i1}Unde este ea acum?
+Dialogue: 99,0:32:11.01,0:32:14.37,Dialogue,,0,0,0,,{\i1}Nu pot face o înțelegere \Ncu Charlie dacă nu știu asta.
+Dialogue: 99,0:32:14.85,0:32:17.28,Dialogue,,0,0,0,,Vrei să faci o înțelegere cu Charlie?
+Dialogue: 99,0:32:17.28,0:32:19.88,Dialogue,,0,0,0,,{\i1}Nu te privește asta.
+Dialogue: 99,0:32:20.38,0:32:23.79,Dialogue,,0,0,0,,{\i1}Adu-mi-o pe Kiki și-ți garantez \Ncă vei rămâne în viață.
+Dialogue: 99,0:32:24.62,0:32:28.51,Dialogue,,0,0,0,,Nu am nevoie de ajutorul tău. Pot avea \Ngrijă de mine și singur. Așa sunt eu.
+Dialogue: 99,0:32:28.51,0:32:29.40,Dialogue,,0,0,0,,Așteaptă!
+Dialogue: 99,0:32:37.94,0:32:39.53,Dialogue,,0,0,0,,PPSH-42.
+Dialogue: 99,0:32:39.53,0:32:42.27,Dialogue,,0,0,0,,Îți trezește amintiri, nu-i așa?
+Dialogue: 99,0:32:43.35,0:32:45.03,Dialogue,,0,0,0,,Sunt impresionat că ai așa ceva.
+Dialogue: 99,0:32:45.03,0:32:46.53,Dialogue,,0,0,0,,Îți place?
+Dialogue: 99,0:32:48.79,0:32:49.95,Dialogue,,0,0,0,,Domnule Kuki.
+Dialogue: 99,0:32:49.95,0:32:51.24,Dialogue,,0,0,0,,Aici erați.
+Dialogue: 99,0:32:51.79,0:32:52.79,Dialogue,,0,0,0,,Unde ați fost?
+Dialogue: 99,0:32:52.79,0:32:53.66,Dialogue,,0,0,0,,Să cumpăr o armă.
+Dialogue: 99,0:32:54.08,0:32:55.34,Dialogue,,0,0,0,,Ați auzit ce s-a întâmplat?
+Dialogue: 99,0:32:55.34,0:32:57.15,Dialogue,,0,0,0,,Ce anume?
+Dialogue: 99,0:32:57.15,0:32:58.83,Dialogue,,0,0,0,,Citiți asta.
+Dialogue: 99,0:33:00.35,0:33:03.48,Dialogue,,0,0,0,,{\i1}Kiki a auzit la știrile de la \Nradio că fratele ei fusese răpit.
+Dialogue: 99,0:33:05.07,0:33:09.82,Dialogue,,0,0,0,,{\i1}Am încercat s-o conving să aștepte, \Ndar n-a vrut să mă asculte.
+Dialogue: 99,0:33:09.82,0:33:14.89,Dialogue,,0,0,0,,{\i1}O voi însoți acasă la ea și \Nvoi face tot ce pot ca s-o protejez.
+Dialogue: 99,0:33:14.89,0:33:17.56,Dialogue,,0,0,0,,Acel Muraki! \NAsta e mâna lui Lasaar.
+Dialogue: 99,0:33:17.90,0:33:20.86,Dialogue,,0,0,0,,Le-a întins o capcană. \NSunt în pericol.
+Dialogue: 99,0:33:20.86,0:33:24.61,Dialogue,,0,0,0,,Repede, trebuie să-i salvăm. \NFă-mi rost de o mașină!
+Dialogue: 99,0:33:24.61,0:33:25.73,Dialogue,,0,0,0,,Am o idee mai bună.
+Dialogue: 99,0:33:30.90,0:33:33.10,Dialogue,,0,0,0,,Sunt impresionat că ai așa ceva.
+Dialogue: 99,0:33:33.10,0:33:37.08,Dialogue,,0,0,0,,Crede-mă, pot zbura pe \Nruta asta cu ochii închiși.
 Dialogue: 99,0:33:39.87,0:33:40.83,Dialogue,,0,0,0,,O lumină?
-Dialogue: 99,0:33:40.83,0:33:44.84,Dialogue,,0,0,0,,La fel ca tine, pot face asta cu ochii închiși.
-Dialogue: 99,0:33:48.42,0:33:50.38,Dialogue,,0,0,0,,Uită-te acolo!
-Dialogue: 99,0:34:07.65,0:34:07.98,Dialogue,,0,0,0,,Muraki!
-Dialogue: 99,0:34:16.99,0:34:18.49,Dialogue,,0,0,0,,Sunt de la CIA?
-Dialogue: 99,0:34:18.49,0:34:21.04,Dialogue,,0,0,0,,Așa este. Este o operațiune comună CIA-SDECE.
-Dialogue: 99,0:34:21.04,0:34:22.08,Dialogue,,0,0,0,,Unde este Kiki?
-Dialogue: 99,0:34:22.08,0:34:23.87,Dialogue,,0,0,0,,Kiki e la etajul al doilea.
-Dialogue: 99,0:34:29.09,0:34:30.55,Dialogue,,0,0,0,,Ai grijă!
-Dialogue: 99,0:34:30.55,0:34:32.13,Dialogue,,0,0,0,,Să nu mori.
-Dialogue: 99,0:34:32.13,0:34:33.93,Dialogue,,0,0,0,,Nici tu.
-Dialogue: 99,0:35:26.60,0:35:28.48,Dialogue,,0,0,0,,Unde e Kiki?
-Dialogue: 99,0:35:30.82,0:35:34.32,Dialogue,,0,0,0,,Ți-o amintești pe Brigit? I-ai zdrobit fața.
-Dialogue: 99,0:35:34.32,0:35:39.58,Dialogue,,0,0,0,,Nu-și mai putea câștiga existența,\Nașa că s-a aruncat pe fereastră și s-a sinucis.
-Dialogue: 99,0:35:40.08,0:35:42.95,Dialogue,,0,0,0,,Ia asta. E de la ea.
-Dialogue: 99,0:35:45.29,0:35:46.79,Dialogue,,0,0,0,,Unde este?
-Dialogue: 99,0:35:46.79,0:35:50.04,Dialogue,,0,0,0,,Bloody Charlie a luat-o cu el.
-Dialogue: 99,0:35:50.04,0:35:51.38,Dialogue,,0,0,0,,Vrei să spui că nu e aici?
-Dialogue: 99,0:35:53.59,0:35:57.55,Dialogue,,0,0,0,,Pentru că a venit de bunăvoie,\Nșeful meu și Charlie au făcut o înțelegere.
-Dialogue: 99,0:35:57.55,0:36:02.56,Dialogue,,0,0,0,,CIA o vrea drept momeală pentru\Ngherilele care au atacat baza NASA.
-Dialogue: 99,0:36:02.56,0:36:08.69,Dialogue,,0,0,0,,Vampirii aceia îi râvnesc sângele.\NAșa că șeful meu i-a predat-o lui Charlie.
-Dialogue: 99,0:36:08.69,0:36:10.15,Dialogue,,0,0,0,,Vrei să spui că Kiki...
-Dialogue: 99,0:36:10.15,0:36:12.32,Dialogue,,0,0,0,,În schimb...
-Dialogue: 99,0:36:12.32,0:36:18.86,Dialogue,,0,0,0,,Charlie i-a dat șefului meu informații despre activitățile CIA în Europa.
-Dialogue: 99,0:36:19.87,0:36:21.87,Dialogue,,0,0,0,,Kiki...
-Dialogue: 99,0:36:32.21,0:36:35.97,Dialogue,,0,0,0,,Opriți-vă, monsieur! Să facem o înțelegere.
-Dialogue: 99,0:36:40.47,0:36:43.76,Dialogue,,0,0,0,,Vă mai dau două sute de mii, nu,\Ntrei sute de mii de franci.
-Dialogue: 99,0:36:43.76,0:36:46.89,Dialogue,,0,0,0,,În schimb, părăsiți țara.
-Dialogue: 99,0:36:46.89,0:36:49.69,Dialogue,,0,0,0,,Desigur, vă garantez viața.
-Dialogue: 99,0:36:49.69,0:36:52.36,Dialogue,,0,0,0,,C-Cum vi se pare, monsieur?
-Dialogue: 99,0:36:52.36,0:36:53.40,Dialogue,,0,0,0,,Este o ofertă foarte generoasă...
-Dialogue: 99,0:36:53.40,0:36:54.15,Dialogue,,0,0,0,,N-Nu-i așa...?
-Dialogue: 99,0:36:54.15,0:36:55.78,Dialogue,,0,0,0,,Dar mai am o condiție.
-Dialogue: 99,0:36:55.78,0:36:58.11,Dialogue,,0,0,0,,Vă rog! Atât vă pot oferi!
-Dialogue: 99,0:36:58.11,0:37:01.16,Dialogue,,0,0,0,,Unde a dus-o Bloody Charlie pe Kiki?
-Dialogue: 99,0:37:01.16,0:37:02.45,Dialogue,,0,0,0,,Nu știu.
-Dialogue: 99,0:37:05.08,0:37:06.16,Dialogue,,0,0,0,,Mâine!
-Dialogue: 99,0:37:08.21,0:37:14.55,Dialogue,,0,0,0,,Vor pleca în SUA\Nde la baza aeriană cu un avion special B-52.
+Dialogue: 99,0:33:40.83,0:33:44.84,Dialogue,,0,0,0,,La fel ca tine, și eu pot \Nface asta cu ochii închiși.
+Dialogue: 99,0:33:48.75,0:33:49.30,Dialogue,,0,0,0,,Privește!
+Dialogue: 99,0:34:07.53,0:34:07.98,Dialogue,,0,0,0,,Muraki!
+Dialogue: 99,0:34:16.99,0:34:18.37,Dialogue,,0,0,0,,Sunt de la CIA?
+Dialogue: 99,0:34:18.37,0:34:20.77,Dialogue,,0,0,0,,Așa este. E o operațiune \Nla comun a CIA și SIECS.
+Dialogue: 99,0:34:21.33,0:34:22.05,Dialogue,,0,0,0,,Unde este Kiki?
+Dialogue: 99,0:34:22.05,0:34:23.92,Dialogue,,0,0,0,,La al doilea etaj.
+Dialogue: 99,0:34:29.40,0:34:30.51,Dialogue,,0,0,0,,Acoperă-mă!
+Dialogue: 99,0:34:30.77,0:34:32.13,Dialogue,,0,0,0,,Să nu mori.
+Dialogue: 99,0:34:32.46,0:34:33.93,Dialogue,,0,0,0,,Nici tu.
+Dialogue: 99,0:35:26.73,0:35:28.22,Dialogue,,0,0,0,,Unde e Kiki?
+Dialogue: 99,0:35:31.29,0:35:34.03,Dialogue,,0,0,0,,Ți-o mai amintești pe Brigit, femeia pe care ai lovit-o în față?
+Dialogue: 99,0:35:34.03,0:35:39.37,Dialogue,,0,0,0,,Nu-și mai putea câștiga existența, așa că s-a sinucis sărind pe fereastră.
+Dialogue: 99,0:35:40.04,0:35:42.06,Dialogue,,0,0,0,,Asta este pentru ea.
+Dialogue: 99,0:35:45.33,0:35:46.93,Dialogue,,0,0,0,,Unde este Kiki?
+Dialogue: 99,0:35:46.93,0:35:50.23,Dialogue,,0,0,0,,Sângerosul Charlie a luat-o cu el.
+Dialogue: 99,0:35:50.23,0:35:51.38,Dialogue,,0,0,0,,Vrei să spui că nu e aici?
+Dialogue: 99,0:35:53.82,0:35:57.76,Dialogue,,0,0,0,,Pentru că a venit de bunăvoie, \Nșeful meu și Charlie au făcut o înțelegere.
+Dialogue: 99,0:35:57.76,0:36:01.92,Dialogue,,0,0,0,,CIA vrea s-o folosească drept momeală \Npentru gherilele care au atacat baza NASA.
+Dialogue: 99,0:36:02.58,0:36:08.69,Dialogue,,0,0,0,,Acei vampiri vor sângele ei, \Ndeci șeful meu i-a predat-o lui Charlie.
+Dialogue: 99,0:36:08.69,0:36:10.15,Dialogue,,0,0,0,,Deci Kiki...
+Dialogue: 99,0:36:10.15,0:36:12.84,Dialogue,,0,0,0,,În schimb...
+Dialogue: 99,0:36:12.84,0:36:19.87,Dialogue,,0,0,0,,Charlie i-a dat șefului meu informații \Ndespre activitățile CIA-ului în Europa.
+Dialogue: 99,0:36:20.37,0:36:21.54,Dialogue,,0,0,0,,Kiki...
+Dialogue: 99,0:36:32.36,0:36:33.89,Dialogue,,0,0,0,,Ați câștigat, domnule!
+Dialogue: 99,0:36:35.27,0:36:36.67,Dialogue,,0,0,0,,Haideți să facem o înțelegere.
+Dialogue: 99,0:36:40.71,0:36:43.74,Dialogue,,0,0,0,,Vă mai dau două sute de mii... \Nnu, trei sute de mii de franci.
+Dialogue: 99,0:36:43.74,0:36:46.84,Dialogue,,0,0,0,,În schimb, vă rog să părăsiți țara.
+Dialogue: 99,0:36:46.84,0:36:49.69,Dialogue,,0,0,0,,Desigur, vă garantez și \Ncă nu veți păți nimic.
+Dialogue: 99,0:36:49.69,0:36:52.28,Dialogue,,0,0,0,,C-Ce spune, domnule?
+Dialogue: 99,0:36:52.28,0:36:53.32,Dialogue,,0,0,0,,Ce ofertă generoasă...
+Dialogue: 99,0:36:53.32,0:36:54.15,Dialogue,,0,0,0,,N-Nu-i așa?
+Dialogue: 99,0:36:54.46,0:36:55.78,Dialogue,,0,0,0,,Dar mai am o condiție.
+Dialogue: 99,0:36:55.78,0:36:58.11,Dialogue,,0,0,0,,Vă rog! Asta e tot ce vă pot oferi!
+Dialogue: 99,0:36:58.11,0:37:01.20,Dialogue,,0,0,0,,Unde a dus-o Sângerosul \NCharlie pe Kiki?
+Dialogue: 99,0:37:01.20,0:37:02.45,Dialogue,,0,0,0,,N-Nu știu.
+Dialogue: 99,0:37:05.41,0:37:06.16,Dialogue,,0,0,0,,Mâine!
+Dialogue: 99,0:37:08.46,0:37:14.59,Dialogue,,0,0,0,,V-Vor pleca spre SUA cu un avion \Nspecial B-52 de la baza aeriană.
 Dialogue: 99,0:37:59.01,0:37:59.80,Dialogue,,0,0,0,,Tu!
-Dialogue: 99,0:38:02.26,0:38:04.72,Dialogue,,0,0,0,,Te rog, ia loc.
-Dialogue: 99,0:38:04.72,0:38:05.93,Dialogue,,0,0,0,,Ce vrei de la mine?
-Dialogue: 99,0:38:05.93,0:38:09.81,Dialogue,,0,0,0,,Mă numesc Mircha și vreau să încheiem o înțelegere.
-Dialogue: 99,0:38:09.81,0:38:13.27,Dialogue,,0,0,0,,Ne luptăm cu un adversar redutabil,\Niar eu vreau ajutorul tău.
-Dialogue: 99,0:38:13.27,0:38:16.94,Dialogue,,0,0,0,,Nici vorbă. Nu voi ajuta\Nun vampir însetat de sânge ca tine.
-Dialogue: 99,0:38:19.11,0:38:20.49,Dialogue,,0,0,0,,Ce ți se pare atât de amuzant?
-Dialogue: 99,0:38:20.49,0:38:23.61,Dialogue,,0,0,0,,Tu, care mă numești însetat de sânge!
-Dialogue: 99,0:38:24.41,0:38:28.41,Dialogue,,0,0,0,,Eu ucid doar ca să mă apăr\Nși aleg pe cine omor.
-Dialogue: 99,0:38:28.41,0:38:32.75,Dialogue,,0,0,0,,Eu ucid doar spioni nenorociți și polițiști.\NTu măcelărești pe toată lumea.
-Dialogue: 99,0:38:32.75,0:38:35.04,Dialogue,,0,0,0,,Să fiu blestemat dacă nu-ți place!
-Dialogue: 99,0:38:35.04,0:38:39.26,Dialogue,,0,0,0,,Ucid ca să mă apăr, la fel ca tine.
-Dialogue: 99,0:38:39.26,0:38:42.76,Dialogue,,0,0,0,,N-am timp de scuzele tale.
-Dialogue: 99,0:38:42.76,0:38:47.05,Dialogue,,0,0,0,,Trebuie s-o recuperez pe Kiki de la CIA!
-Dialogue: 99,0:38:47.05,0:38:49.47,Dialogue,,0,0,0,,Și noi o vrem.
-Dialogue: 99,0:38:49.47,0:38:51.77,Dialogue,,0,0,0,,Ca să-i sugeți sângele?
-Dialogue: 99,0:38:51.77,0:38:56.31,Dialogue,,0,0,0,,Nu. Îl slujim și luptăm pentru Verawe, zeul nostru vampir.
-Dialogue: 99,0:38:57.23,0:39:02.32,Dialogue,,0,0,0,,Timp de 5.000 de ani, familia noastră s-a ascuns\Nîn munții Transilvaniei...
-Dialogue: 99,0:39:02.32,0:39:04.66,Dialogue,,0,0,0,,așteptând trezirea lui Verawe.
-Dialogue: 99,0:39:04.66,0:39:05.87,Dialogue,,0,0,0,,Și ce legătură are asta cu mine?
-Dialogue: 99,0:39:05.87,0:39:09.24,Dialogue,,0,0,0,,Dacă ești curios în privința\Nsecretelor ascunse în trupul lui Kiki...
-Dialogue: 99,0:39:09.24,0:39:10.95,Dialogue,,0,0,0,,taci și ascultă.
-Dialogue: 99,0:39:12.79,0:39:17.67,Dialogue,,0,0,0,,De la începutul lumii,\Nsupercivilizațiile a două planete...
-Dialogue: 99,0:39:17.67,0:39:21.17,Dialogue,,0,0,0,,s-au aflat într-o confruntare continuă.
-Dialogue: 99,0:39:21.17,0:39:26.51,Dialogue,,0,0,0,,Civilizația Larusa, care se închina unui zeu drept...
-Dialogue: 99,0:39:26.51,0:39:30.10,Dialogue,,0,0,0,,și Gagoal, care se închina unui zeu malefic.
-Dialogue: 99,0:39:30.10,0:39:33.81,Dialogue,,0,0,0,,Civilizația Gagoal era\Nmaterialistă și distructivă.
-Dialogue: 99,0:39:33.81,0:39:39.19,Dialogue,,0,0,0,,În schimb, civilizația Larusa era una\Na păcii și a armoniei cu natura.
-Dialogue: 99,0:39:39.19,0:39:44.45,Dialogue,,0,0,0,,Larusa a inventat un dispozitiv pentru călătoria\Nîn timp și între stele.
-Dialogue: 99,0:39:44.45,0:39:47.87,Dialogue,,0,0,0,,L-au realizat folosind forțe spirituale în locul științei.
-Dialogue: 99,0:39:47.87,0:39:52.70,Dialogue,,0,0,0,,Ambele civilizații au reușit\Nsă obțină nemurirea.
-Dialogue: 99,0:39:52.70,0:39:56.17,Dialogue,,0,0,0,,Gagoal a reușit prin crearea unor dispozitive.
-Dialogue: 99,0:39:56.17,0:40:01.55,Dialogue,,0,0,0,,Larusa a reușit conviețuind cu\Nun organism viu fluid numit Zoruka.
-Dialogue: 99,0:40:01.55,0:40:05.97,Dialogue,,0,0,0,,Este un organism extrem de activ\Nîn interiorul trupurilor lor.
-Dialogue: 99,0:40:05.97,0:40:10.51,Dialogue,,0,0,0,,Când cele două civilizații\Ns-au întâlnit...
-Dialogue: 99,0:40:16.48,0:40:21.90,Dialogue,,0,0,0,,conflictul a devenit inevitabil,\Niar un război galactic uriaș a izbucnit.
-Dialogue: 99,0:40:22.98,0:40:25.15,Dialogue,,0,0,0,,Apoi, acum cinci mii de ani...
-Dialogue: 99,0:40:25.15,0:40:29.91,Dialogue,,0,0,0,,una dintre navele spațiale Larusa\Ns-a prăbușit pe Pământ.
-Dialogue: 99,0:40:29.91,0:40:34.29,Dialogue,,0,0,0,,La bord se afla regele Larusa,\Ncare luptase pe linia frontului.
-Dialogue: 99,0:40:37.46,0:40:40.58,Dialogue,,0,0,0,,Numele lui era Verawesaldy!
-Dialogue: 99,0:40:40.58,0:40:42.75,Dialogue,,0,0,0,,{\i1}Verawesaldy!{\i0}
-Dialogue: 99,0:40:42.75,0:40:46.26,Dialogue,,0,0,0,,Verawe a devenit regele continentului Mu.
-Dialogue: 99,0:40:46.26,0:40:47.80,Dialogue,,0,0,0,,Mu?
-Dialogue: 99,0:40:47.80,0:40:52.81,Dialogue,,0,0,0,,Verawe a încercat să transplanteze Zoruka\Nîn trupurile locuitorilor din Mu...
-Dialogue: 99,0:40:52.81,0:40:55.10,Dialogue,,0,0,0,,dar a eșuat.
-Dialogue: 99,0:40:55.10,0:41:01.11,Dialogue,,0,0,0,,În cele din urmă, a descoperit că\Ncea mai bună metodă de a transplanta Zoruka...
-Dialogue: 99,0:41:01.11,0:41:04.23,Dialogue,,0,0,0,,era injectarea salivei sale...
-Dialogue: 99,0:41:04.23,0:41:07.19,Dialogue,,0,0,0,,în corpul uman.
-Dialogue: 99,0:41:07.24,0:41:10.82,Dialogue,,0,0,0,,Cu alte cuvinte, sugerea sângelui.
-Dialogue: 99,0:41:12.91,0:41:13.87,Dialogue,,0,0,0,,Pot să pun o întrebare?
-Dialogue: 99,0:41:13.87,0:41:15.29,Dialogue,,0,0,0,,Orice.
-Dialogue: 99,0:41:15.29,0:41:18.58,Dialogue,,0,0,0,,De ce ați atacat baza NASA?
-Dialogue: 99,0:41:19.21,0:41:24.67,Dialogue,,0,0,0,,A fost construită pentru a răspunde unui impuls\Ndin constelația Lebăda XII.
-Dialogue: 99,0:41:24.67,0:41:27.09,Dialogue,,0,0,0,,Care era scopul vostru?
-Dialogue: 99,0:41:27.09,0:41:31.64,Dialogue,,0,0,0,,În epoca Mu, Verawe a încercat să\Nia legătura cu locuitorii planetei sale.
-Dialogue: 99,0:41:31.64,0:41:35.31,Dialogue,,0,0,0,,A construit un turn și a transmis de acolo impulsul său spiritual.
-Dialogue: 99,0:41:35.31,0:41:39.44,Dialogue,,0,0,0,,Acesta a fost interceptat de Gagoali,\Ncare au atacat și au distrus Mu.
-Dialogue: 99,0:41:39.44,0:41:44.02,Dialogue,,0,0,0,,Impulsul din\Nconstelația Lebăda XII este o capcană Gagoal.
-Dialogue: 99,0:41:44.02,0:41:49.45,Dialogue,,0,0,0,,Ei încearcă să găsească alte\Norganisme vii, precum oamenii.
-Dialogue: 99,0:41:49.45,0:41:54.45,Dialogue,,0,0,0,,Dacă ar descoperi Pământul, Gagoalii ar invada și i-ar înrobi pe oameni.
-Dialogue: 99,0:41:54.45,0:41:59.12,Dialogue,,0,0,0,,Spui că ați distrus baza\Nca să salvați Pământul de o invazie Gagoal.
-Dialogue: 99,0:41:59.12,0:42:03.17,Dialogue,,0,0,0,,Dar ce legătură are Kiki?\NCe este atât de special la ea?
-Dialogue: 99,0:42:03.17,0:42:05.46,Dialogue,,0,0,0,,Sângele ei trebuie să fie diferit de al tău.
-Dialogue: 99,0:42:05.46,0:42:08.92,Dialogue,,0,0,0,,Nu, sângele Lamiei este cheia salvării planetei!
-Dialogue: 99,0:42:09.17,0:42:11.80,Dialogue,,0,0,0,,Avem nevoie de el pentru a-l trezi pe Verawe.
-Dialogue: 99,0:42:11.80,0:42:16.68,Dialogue,,0,0,0,,În sângele ei există Zoruka, foarte activ.
-Dialogue: 99,0:42:16.68,0:42:22.02,Dialogue,,0,0,0,,Trebuie injectat în\Ncorpul lui Verawe pentru a-l trezi.
-Dialogue: 99,0:42:22.02,0:42:26.36,Dialogue,,0,0,0,,Numai Lamia îl poate trezi pe regele nostru, Verawe.
-Dialogue: 99,0:42:27.73,0:42:31.90,Dialogue,,0,0,0,,Voi coopera cu voi,\Ndar numai ca s-o recuperez!
-Dialogue: 99,0:42:50.67,0:42:52.38,Dialogue,,0,0,0,,La naiba, e o capcană!
+Dialogue: 99,0:38:02.30,0:38:04.64,Dialogue,,0,0,0,,Ia loc, te rog.
+Dialogue: 99,0:38:04.64,0:38:05.93,Dialogue,,0,0,0,,Ce vrei de la mine?
+Dialogue: 99,0:38:05.93,0:38:10.03,Dialogue,,0,0,0,,Numele meu este Mircha și \Nvreau să facem o înțelegere.
+Dialogue: 99,0:38:10.03,0:38:13.27,Dialogue,,0,0,0,,Ne luptăm cu un adversar redutabil, \Ndeci aș dori ajutorul tău.
+Dialogue: 99,0:38:13.27,0:38:14.99,Dialogue,,0,0,0,,Nici gând.
+Dialogue: 99,0:38:14.99,0:38:16.94,Dialogue,,0,0,0,,Nu voi ajuta un vampir \Nînsetat de sânge ca tine.
+Dialogue: 99,0:38:19.11,0:38:20.41,Dialogue,,0,0,0,,Ce e așa amuzant?
+Dialogue: 99,0:38:20.41,0:38:23.70,Dialogue,,0,0,0,,Tu, numindu-mă vampir \Nînsetat de sânge!
+Dialogue: 99,0:38:24.43,0:38:28.81,Dialogue,,0,0,0,,Eu ucid doar ca să mă \Napăr și aleg pe cine elimin.
+Dialogue: 99,0:38:28.81,0:38:32.60,Dialogue,,0,0,0,,Eu omor doar spioni și polițiști \Ncorupți. Tu ucizi pe oricine.
+Dialogue: 99,0:38:32.60,0:38:35.04,Dialogue,,0,0,0,,Poți să mă blestemi \Ndacă nu-ți convine!
+Dialogue: 99,0:38:35.04,0:38:39.26,Dialogue,,0,0,0,,Ucid ca să mă apăr, \Nla fel ca tine.
+Dialogue: 99,0:38:39.26,0:38:42.07,Dialogue,,0,0,0,,N-am timp de scuzele tale.
+Dialogue: 99,0:38:42.07,0:38:47.05,Dialogue,,0,0,0,,Trebuie s-o salvez pe \NKiki din ghearele CIA!
+Dialogue: 99,0:38:47.05,0:38:49.58,Dialogue,,0,0,0,,Și noi o vrem.
+Dialogue: 99,0:38:49.58,0:38:51.93,Dialogue,,0,0,0,,Ca să-i sugeți sângele?
+Dialogue: 99,0:38:51.93,0:38:56.36,Dialogue,,0,0,0,,Nu. Noi îl slujim și luptăm \Npentru Verawe, zeul nostru vampir.
+Dialogue: 99,0:38:57.26,0:39:02.39,Dialogue,,0,0,0,,Timp de 5.000 de ani, familia noastră \Ns-a ascuns în munții Transilvaniei...
+Dialogue: 99,0:39:02.39,0:39:04.67,Dialogue,,0,0,0,,așteptând trezirea lui Verawe.
+Dialogue: 99,0:39:04.67,0:39:05.87,Dialogue,,0,0,0,,Și ce legătură are asta cu mine?
+Dialogue: 99,0:39:06.19,0:39:09.26,Dialogue,,0,0,0,,Dacă vrei să afli secretele ce \Nse ascund în trupul lui Kiki...
+Dialogue: 99,0:39:09.26,0:39:10.95,Dialogue,,0,0,0,,taci și ascultă.
+Dialogue: 99,0:39:12.83,0:39:16.15,Dialogue,,0,0,0,,Încă de la începuturile timpului,
+Dialogue: 99,0:39:16.15,0:39:20.85,Dialogue,,0,0,0,,două supercivilizații de pe două planete \Ndiferite au fost într-o continuă confruntare.
+Dialogue: 99,0:39:21.59,0:39:26.85,Dialogue,,0,0,0,,Civilizația Larusa, \Ncare venera un zeu drept...
+Dialogue: 99,0:39:26.85,0:39:30.15,Dialogue,,0,0,0,,și civilizația Gagoal, \Ncare venera un zeu malefic.
+Dialogue: 99,0:39:30.15,0:39:33.66,Dialogue,,0,0,0,,Civilizația Gagoal era \Nmaterialistă și distructivă.
+Dialogue: 99,0:39:33.66,0:39:39.46,Dialogue,,0,0,0,,Pe de altă parte, civilizația Larusa era \Nuna pașnică și în armonie cu natura.
+Dialogue: 99,0:39:39.46,0:39:44.72,Dialogue,,0,0,0,,Larusa a inventat un dispozitiv \Npentru călătoria în timp și între stele.
+Dialogue: 99,0:39:44.72,0:39:47.91,Dialogue,,0,0,0,,L-au creat folosind forțe \Nspirituale în locul științei.
+Dialogue: 99,0:39:47.91,0:39:52.85,Dialogue,,0,0,0,,Ambele civilizații au \Nreușit să obțină nemurirea.
+Dialogue: 99,0:39:52.85,0:39:56.11,Dialogue,,0,0,0,,Gagoal prin crearea \Nunor dispozitive,
+Dialogue: 99,0:39:56.11,0:40:01.43,Dialogue,,0,0,0,,iar Larusa prin conviețuirea cu un \Norganism fluid viu numit Zoruka.
+Dialogue: 99,0:40:01.43,0:40:05.93,Dialogue,,0,0,0,,Acest organism e foarte \Nactiv în trupurile lor.
+Dialogue: 99,0:40:05.93,0:40:10.64,Dialogue,,0,0,0,,Când cele două \Ncivilizații s-au întâlnit...
+Dialogue: 99,0:40:16.57,0:40:21.94,Dialogue,,0,0,0,,conflictul era inevitabil, iar astfel \Na izbucnit un mare război intergalactic.
+Dialogue: 99,0:40:23.01,0:40:24.09,Dialogue,,0,0,0,,Acum cinci mii de ani...
+Dialogue: 99,0:40:24.09,0:40:29.97,Dialogue,,0,0,0,,una dintre navele spațiale \Nlaruse s-a prăbușit pe Pământ.
+Dialogue: 99,0:40:29.97,0:40:33.69,Dialogue,,0,0,0,,La bord se afla regele Larusiei, \Ncare luptase în prima linie.
+Dialogue: 99,0:40:37.46,0:40:40.63,Dialogue,,0,0,0,,Numele lui era Verawesaldy!
+Dialogue: 99,0:40:40.89,0:40:42.80,Dialogue,,0,0,0,,Verawesaldy!
+Dialogue: 99,0:40:43.22,0:40:46.32,Dialogue,,0,0,0,,Verawe a devenit \Nregele continentului Mu.
+Dialogue: 99,0:40:46.32,0:40:47.86,Dialogue,,0,0,0,,Mu?
+Dialogue: 99,0:40:47.86,0:40:52.69,Dialogue,,0,0,0,,Verawe a încercat să transfere organismul \NZoruka în trupurile celor din Mu...
+Dialogue: 99,0:40:52.69,0:40:54.22,Dialogue,,0,0,0,,dar nu a reușit.
+Dialogue: 99,0:40:55.10,0:41:01.18,Dialogue,,0,0,0,,Într-un final, a descoperit că \Nsingura metodă viabilă era...
+Dialogue: 99,0:41:01.18,0:41:04.21,Dialogue,,0,0,0,,prin injectarea salivei sale...
+Dialogue: 99,0:41:04.21,0:41:07.24,Dialogue,,0,0,0,,în trupul oamenilor.
+Dialogue: 99,0:41:07.56,0:41:10.36,Dialogue,,0,0,0,,Cu alte cuvinte, \Nsuptul sângelui.
+Dialogue: 99,0:41:12.83,0:41:13.87,Dialogue,,0,0,0,,Pot să te întreb ceva?
+Dialogue: 99,0:41:13.87,0:41:15.38,Dialogue,,0,0,0,,Spune.
+Dialogue: 99,0:41:15.38,0:41:18.37,Dialogue,,0,0,0,,De ce ați atacat baza NASA?
+Dialogue: 99,0:41:19.28,0:41:25.61,Dialogue,,0,0,0,,A fost construită pentru a răspunde la \Nfrecvențele venite din constelația Lebăda XII.
+Dialogue: 99,0:41:25.61,0:41:27.13,Dialogue,,0,0,0,,Care a fost obiectivul vostru?
+Dialogue: 99,0:41:27.55,0:41:31.65,Dialogue,,0,0,0,,În epoca Mu, Verawe a încercat să ia \Nlegătura cu locuitorii de pe planeta sa.
+Dialogue: 99,0:41:31.65,0:41:35.31,Dialogue,,0,0,0,,A construit un turn și a transmis \Nde acolo frecvența sa spirituală.
+Dialogue: 99,0:41:35.31,0:41:39.48,Dialogue,,0,0,0,,Dar acesta a fost interceptat de Gagoali, \Ncare au atacat și distrus continentul Mu.
+Dialogue: 99,0:41:39.71,0:41:44.12,Dialogue,,0,0,0,,Frecvența venită din constelația \NLebăda XII e o capcană a Gagoalilor.
+Dialogue: 99,0:41:44.12,0:41:49.49,Dialogue,,0,0,0,,Aceștia încearcă să găsească alte \Norganisme vii, așa cum sunt oamenii.
+Dialogue: 99,0:41:49.74,0:41:54.74,Dialogue,,0,0,0,,Dacă ar descoperi Pământul, Gagoalii \Nl-ar invada și i-ar înrobi pe oameni.
+Dialogue: 99,0:41:54.74,0:41:59.20,Dialogue,,0,0,0,,Deci ați distrus baza ca să salvați \NPământul de invazia Gagoalilor.
+Dialogue: 99,0:41:59.20,0:42:03.45,Dialogue,,0,0,0,,Dar ce legătură are Kiki? \NCe e atât de special la ea?
+Dialogue: 99,0:42:03.45,0:42:05.50,Dialogue,,0,0,0,,Sângele ei e diferit de al vostru.
+Dialogue: 99,0:42:05.50,0:42:08.96,Dialogue,,0,0,0,,Nu, sângele Lamiei este \Ncheia salvării acestei planete!
+Dialogue: 99,0:42:09.49,0:42:11.12,Dialogue,,0,0,0,,Avem nevoie de el pentru \Na-l trezi pe Verawe.
+Dialogue: 99,0:42:11.12,0:42:15.82,Dialogue,,0,0,0,,În sângele ei există un \NZoruka foarte puternic.
+Dialogue: 99,0:42:15.82,0:42:21.47,Dialogue,,0,0,0,,Trebuie injectat în trupul \Nlui Verawe pentru a-l trezi.
+Dialogue: 99,0:42:22.14,0:42:26.43,Dialogue,,0,0,0,,Lamia e singura care-l poate \Ntrezi pe regele nostru, Verawe.
+Dialogue: 99,0:42:27.79,0:42:31.94,Dialogue,,0,0,0,,Voi coopera cu voi, \Ndar numai ca s-o salvez pe Kiki!
+Dialogue: 99,0:42:50.67,0:42:52.42,Dialogue,,0,0,0,,La naiba, e o capcană!
 Dialogue: 99,0:43:20.41,0:43:20.95,Dialogue,,0,0,0,,Acum!
-Dialogue: 99,0:44:20.30,0:44:22.81,Dialogue,,0,0,0,,De-acum totul depinde de tine!
-Dialogue: 99,0:44:33.82,0:44:35.90,Dialogue,,0,0,0,,Domnule Kuki...
-Dialogue: 99,0:44:38.16,0:44:40.99,Dialogue,,0,0,0,,Bloody Charlie! Unde este Kuki?
-Dialogue: 99,0:44:40.99,0:44:43.95,Dialogue,,0,0,0,,A fost sedată.
-Dialogue: 99,0:44:43.95,0:44:48.71,Dialogue,,0,0,0,,Domnule Kuki, i-am ordonat\Npilotului să zboare la altitudine joasă.
-Dialogue: 99,0:44:48.71,0:44:55.05,Dialogue,,0,0,0,,Nu vom urca mai sus până când\Nnu vei fi aruncat din avionul acesta.
-Dialogue: 99,0:45:34.59,0:45:35.13,Dialogue,,0,0,0,,Kiki!
-Dialogue: 99,0:45:37.59,0:45:40.72,Dialogue,,0,0,0,,D-Domnișoară Vindaw! Înapoi în compartiment!
-Dialogue: 99,0:45:41.39,0:45:42.55,Dialogue,,0,0,0,,Nu vreau.
-Dialogue: 99,0:45:43.89,0:45:47.81,Dialogue,,0,0,0,,P-Puneți mâna pe ea! Dar nu o răniți.\NEste o mostră prețioasă.
-Dialogue: 99,0:45:58.03,0:46:00.53,Dialogue,,0,0,0,,Ș-Șefu'! Împușcați-o! Vă rog!
-Dialogue: 99,0:46:00.53,0:46:02.49,Dialogue,,0,0,0,,M-Monstru!
-Dialogue: 99,0:46:05.62,0:46:07.12,Dialogue,,0,0,0,,Tu, micuțule...
-Dialogue: 99,0:46:19.63,0:46:20.55,Dialogue,,0,0,0,,Kiki...
-Dialogue: 99,0:46:23.18,0:46:24.22,Dialogue,,0,0,0,,La pământ!
-Dialogue: 99,0:46:37.82,0:46:39.90,Dialogue,,0,0,0,,Kiki, fugi!
-Dialogue: 99,0:46:55.83,0:46:57.04,Dialogue,,0,0,0,,Kiki!
-Dialogue: 99,0:47:34.16,0:47:36.21,Dialogue,,0,0,0,,Vino aici, te rog.
-Dialogue: 99,0:47:30.66,0:47:31.08,Dialogue,,0,0,0,,Kiki...
-Dialogue: 99,0:47:47.80,0:47:50.14,Dialogue,,0,0,0,,Kou, te iubesc.
-Dialogue: 99,0:48:15.33,0:48:16.71,Dialogue,,0,0,0,,Kiki...
-Dialogue: 99,0:48:21.55,0:48:23.05,Dialogue,,0,0,0,,Ce s-a întâmplat?
-Dialogue: 99,0:48:24.05,0:48:28.01,Dialogue,,0,0,0,,Erai plin de sânge și pe moarte.
-Dialogue: 99,0:48:28.01,0:48:32.06,Dialogue,,0,0,0,,Am vrut să te ajut cumva.
-Dialogue: 99,0:48:32.06,0:48:36.43,Dialogue,,0,0,0,,În acel moment, am auzit o\Nvoce slabă în adâncul minții mele.
-Dialogue: 99,0:48:36.43,0:48:42.19,Dialogue,,0,0,0,,Îmi spunea să te mușc de gât\Nca și cum te-aș săruta...
-Dialogue: 99,0:48:42.19,0:48:45.03,Dialogue,,0,0,0,,și să-mi injectez saliva în corpul tău.
-Dialogue: 99,0:48:46.99,0:48:51.58,Dialogue,,0,0,0,,Atunci aveai să fii salvat.
-Dialogue: 99,0:48:52.28,0:48:54.58,Dialogue,,0,0,0,,Erau doi piloți.
-Dialogue: 99,0:48:54.58,0:48:58.42,Dialogue,,0,0,0,,Când privirile ni s-au întâlnit, n-au mai putut să se miște.
-Dialogue: 99,0:48:58.42,0:49:00.67,Dialogue,,0,0,0,,Atunci mi-am dat seama de puterea mea.
-Dialogue: 99,0:49:00.67,0:49:06.55,Dialogue,,0,0,0,,Am puterea de a controla mințile altor oameni.
-Dialogue: 99,0:49:06.55,0:49:10.43,Dialogue,,0,0,0,,Știi ce ți s-a întâmplat?
-Dialogue: 99,0:49:10.43,0:49:13.76,Dialogue,,0,0,0,,Nu chiar. Dar cred că nu e ceva rău.
-Dialogue: 99,0:49:13.76,0:49:15.81,Dialogue,,0,0,0,,Nu, nu este.
-Dialogue: 99,0:49:15.81,0:49:18.35,Dialogue,,0,0,0,,Ce vom face?
-Dialogue: 99,0:49:18.35,0:49:23.27,Dialogue,,0,0,0,,Trebuie să mergem în Transilvania.\NN-ai de ales.
-Dialogue: 99,0:49:23.27,0:49:25.78,Dialogue,,0,0,0,,Eu? În Transilvania? De ce?
-Dialogue: 99,0:49:25.78,0:49:29.03,Dialogue,,0,0,0,,Pentru că sângele tău poate salva Pământul.
-Dialogue: 99,0:49:30.99,0:49:35.08,Dialogue,,0,0,0,,Bine, voi merge, atât timp cât vii și tu cu mine.
-Dialogue: 99,0:49:36.41,0:49:39.50,Dialogue,,0,0,0,,Desigur că voi veni. {\i1}Așa să fie.{\i0}
-Dialogue: 99,0:49:39.50,0:49:41.79,Dialogue,,0,0,0,,Ce-ai spus?
-Dialogue: 99,0:49:41.79,0:49:45.46,Dialogue,,0,0,0,,Am spus: „Așa să fie.”
-Dialogue: 0,0:49:45.46,0:49:48.47,Dialogue,,0,0,0,,
-Dialogue: 0,0:49:48.47,0:49:51.47,Dialogue,,0,0,0,,
-Dialogue: 0,0:49:51.47,0:49:54.47,Dialogue,,0,0,0,,
-Dialogue: 0,0:49:54.47,0:49:54.47,Dialogue,,0,0,0,,
-Dialogue: 0,0:49:54.47,0:49:54.47,Dialogue,,0,0,0,,
-Dialogue: 0,0:49:54.47,0:49:54.47,Dialogue,,0,0,0,,
-Dialogue: 0,0:49:54.47,0:49:54.47,Dialogue,,0,0,0,,
-Dialogue: 0,0:49:54.47,0:49:54.47,Dialogue,,0,0,0,,
-Dialogue: 0,0:49:54.47,0:49:54.47,Dialogue,,0,0,0,,
-Dialogue: 0,0:49:54.47,0:49:54.47,Dialogue,,0,0,0,,
-Dialogue: 0,0:49:54.47,0:49:57.47,Dialogue,,0,0,0,,
-Dialogue: 0,0:49:57.47,0:50:00.48,Dialogue,,0,0,0,,
-Dialogue: 0,0:50:00.48,0:50:03.48,Dialogue,,0,0,0,,
-Dialogue: 99,0:01:20.81,0:01:22.98,Dialogue,,0,0,0,,Verawesaldy!
-Dialogue: 99,0:01:31.86,0:01:35.33,Dialogue,,0,0,0,,So there's no conjecture about the guerrillas?
-Dialogue: 99,0:01:35.33,0:01:36.58,Dialogue,,0,0,0,,No, but...
-Dialogue: 99,0:01:36.58,0:01:37.37,Dialogue,,0,0,0,,But what?
-Dialogue: 99,0:01:37.37,0:01:42.08,Dialogue,,0,0,0,,One guerrilla shouted something odd before she blew herself up.
-Dialogue: 99,0:01:42.08,0:01:43.67,Dialogue,,0,0,0,,What did she shout?
-Dialogue: 99,0:01:43.67,0:01:45.67,Dialogue,,0,0,0,,{\i1}"Verawesaldy."{\i0}
-Dialogue: 99,0:01:45.67,0:01:47.00,Dialogue,,0,0,0,,What does it mean?
-Dialogue: 99,0:01:47.00,0:01:47.92,Dialogue,,0,0,0,,I've no idea, sir.
-Dialogue: 99,0:01:47.92,0:01:49.63,Dialogue,,0,0,0,,We've no idea why they attacked.
-Dialogue: 99,0:01:50.59,0:01:53.47,Dialogue,,0,0,0,,Verawesaldy...
-Dialogue: 99,0:02:15.87,0:02:20.33,Dialogue,,0,0,0,,NASA tries to send messages from\NEarth to other intelligent beings...
-Dialogue: 99,0:02:20.33,0:02:25.54,Dialogue,,0,0,0,,up to 8,000 light years away in space,\Nin the Prometheus Project.
-Dialogue: 99,0:02:25.54,0:02:28.96,Dialogue,,0,0,0,,But the scheme was practically abandoned...
-Dialogue: 99,0:02:28.96,0:02:34.38,Dialogue,,0,0,0,,due to the destruction of a NASA base\Nby unknown guerrilla troops.
-Dialogue: 99,0:02:34.38,0:02:37.60,Dialogue,,0,0,0,,That incident was ten days ago.
-Dialogue: 99,0:02:37.60,0:02:39.93,Dialogue,,0,0,0,,Despite an intensive FBI search...
-Dialogue: 99,0:02:39.93,0:02:44.48,Dialogue,,0,0,0,,nothing has been discovered\Nabout this guerrilla troop.
-Dialogue: 99,0:02:45.14,0:02:48.61,Dialogue,,0,0,0,,Now to the next news.
-Dialogue: 99,0:02:49.94,0:02:51.44,Dialogue,,0,0,0,,Help, Honda!
-Dialogue: 99,0:02:51.44,0:02:52.11,Dialogue,,0,0,0,,Marianne?
-Dialogue: 99,0:02:52.11,0:02:52.61,Dialogue,,0,0,0,,I'm going to be killed!
-Dialogue: 99,0:02:52.61,0:02:53.74,Dialogue,,0,0,0,,Is that you?
-Dialogue: 99,0:02:53.74,0:02:56.41,Dialogue,,0,0,0,,No! Don't! No!
-Dialogue: 99,0:03:08.04,0:03:09.38,Dialogue,,0,0,0,,Marianne!
-Dialogue: 99,0:03:24.48,0:03:27.27,Dialogue,,0,0,0,,Bloody sadist!
-Dialogue: 99,0:04:29.62,0:04:33.09,Dialogue,,0,0,0,,Murder. I just committed a murder.
-Dialogue: 99,0:04:33.09,0:04:37.55,Dialogue,,0,0,0,,But how come the police\Nwere on the scene so quickly?
-Dialogue: 99,0:04:37.92,0:04:39.55,Dialogue,,0,0,0,,Hey, you!
-Dialogue: 99,0:04:40.80,0:04:44.26,Dialogue,,0,0,0,,You'd better not go home, Kuki.
-Dialogue: 99,0:04:45.39,0:04:49.44,Dialogue,,0,0,0,,The Special Police were looking\Nfor you. They looked so wild.
-Dialogue: 99,0:04:49.44,0:04:54.73,Dialogue,,0,0,0,,You'd better watch out.\NI just wanted to tell you that.
-Dialogue: 99,0:04:55.78,0:04:57.82,Dialogue,,0,0,0,,So you've been waiting for me.
-Dialogue: 99,0:04:57.82,0:04:59.40,Dialogue,,0,0,0,,Yeah.
-Dialogue: 99,0:04:59.40,0:05:00.99,Dialogue,,0,0,0,,Sorry, it must have been cold.
-Dialogue: 99,0:05:00.99,0:05:03.32,Dialogue,,0,0,0,,What have you done?
-Dialogue: 99,0:05:03.95,0:05:05.12,Dialogue,,0,0,0,,I don't need that.
-Dialogue: 99,0:05:05.12,0:05:07.62,Dialogue,,0,0,0,,Becasue of me, I bet you\Ndidn't get any clients tonight.
-Dialogue: 99,0:05:07.62,0:05:08.45,Dialogue,,0,0,0,,Don't...
-Dialogue: 99,0:05:08.45,0:05:10.67,Dialogue,,0,0,0,,Just take it.
-Dialogue: 99,0:05:13.96,0:05:15.88,Dialogue,,0,0,0,,Come back to my place.
-Dialogue: 99,0:05:20.17,0:05:23.55,Dialogue,,0,0,0,,Hey, stop that! Ouch!
-Dialogue: 99,0:05:25.85,0:05:28.72,Dialogue,,0,0,0,,Take this bitch away!
-Dialogue: 99,0:05:28.72,0:05:30.39,Dialogue,,0,0,0,,Leave it, asshole!
-Dialogue: 99,0:05:30.39,0:05:34.31,Dialogue,,0,0,0,,Go home and lick your wife's ass!
-Dialogue: 99,0:05:42.15,0:05:44.57,Dialogue,,0,0,0,,I said, hands off!
-Dialogue: 99,0:06:55.06,0:06:57.65,Dialogue,,0,0,0,,Where am I?
-Dialogue: 99,0:06:57.65,0:06:59.19,Dialogue,,0,0,0,,Oh, shit!
-Dialogue: 99,0:07:00.19,0:07:03.99,Dialogue,,0,0,0,,Who's there? Show yourself!
-Dialogue: 99,0:07:03.99,0:07:05.86,Dialogue,,0,0,0,,How do you feel?
-Dialogue: 99,0:07:05.86,0:07:07.70,Dialogue,,0,0,0,,Take this off! Let me out of here!
-Dialogue: 99,0:07:07.70,0:07:11.62,Dialogue,,0,0,0,,I see you're in vigorous spirits. That's good.
-Dialogue: 99,0:07:11.62,0:07:16.25,Dialogue,,0,0,0,,I've been impressed that\Nyour talents haven't spoiled...
-Dialogue: 99,0:07:16.25,0:07:19.21,Dialogue,,0,0,0,,despite the cheap liquor and prostitutes.
-Dialogue: 99,0:07:20.92,0:07:24.30,Dialogue,,0,0,0,,Before the tranquilizer gun got you...
-Dialogue: 99,0:07:24.30,0:07:27.05,Dialogue,,0,0,0,,you killed five professionals in seconds.
-Dialogue: 99,0:07:27.05,0:07:29.18,Dialogue,,0,0,0,,Truly astonishing, Mr. Honda.
-Dialogue: 99,0:07:29.18,0:07:34.18,Dialogue,,0,0,0,,No, let me call you by your real name.
-Dialogue: 99,0:07:36.98,0:07:39.36,Dialogue,,0,0,0,,Kousaburo Kuki.
-Dialogue: 99,0:07:39.36,0:07:43.65,Dialogue,,0,0,0,,You're surprised, aren't you?\NWell, we know all about you.
-Dialogue: 99,0:07:43.65,0:07:48.99,Dialogue,,0,0,0,,You graduated top of your KGB training school.
-Dialogue: 99,0:07:48.99,0:07:51.99,Dialogue,,0,0,0,,You were in an international\Nterrorist organization.
-Dialogue: 99,0:07:51.99,0:07:53.95,Dialogue,,0,0,0,,With the police searching for you...
-Dialogue: 99,0:07:54.16,0:07:57.79,Dialogue,,0,0,0,,you fled Japan on a false passport.
-Dialogue: 99,0:07:57.79,0:08:00.67,Dialogue,,0,0,0,,You must be from SDECE, right?
-Dialogue: 99,0:07:57.79,0:08:00.67,Dialogue,,0,0,0,,{\fs14\an8}SDECE ({\i1}Service de documentation extérieure et de contre-espionnage{\i0}) -\NFrance's intelligence agency from 1944 to 1982
-Dialogue: 99,0:08:00.67,0:08:07.17,Dialogue,,0,0,0,,That's right. I'm George Lasaar, the sub chief.
-Dialogue: 99,0:08:07.17,0:08:10.76,Dialogue,,0,0,0,,Pity I can't shake hands with you.
-Dialogue: 99,0:08:10.76,0:08:13.14,Dialogue,,0,0,0,,What do you want from me?
-Dialogue: 99,0:08:13.14,0:08:15.06,Dialogue,,0,0,0,,It's not hard to understand.
-Dialogue: 99,0:08:15.06,0:08:19.85,Dialogue,,0,0,0,,You will undertake a secret\Nmission under my secret orders.
-Dialogue: 99,0:08:19.85,0:08:21.27,Dialogue,,0,0,0,,And if I refuse?
-Dialogue: 99,0:08:29.61,0:08:32.12,Dialogue,,0,0,0,,Even if you run away...
-Dialogue: 99,0:08:32.12,0:08:34.83,Dialogue,,0,0,0,,there's still a warrant out for your arrest...
-Dialogue: 99,0:08:34.83,0:08:38.83,Dialogue,,0,0,0,,for the murder of a prostitute and her pimp.
-Dialogue: 99,0:08:38.83,0:08:41.75,Dialogue,,0,0,0,,You also murdered two policemen on duty.
-Dialogue: 99,0:08:41.75,0:08:45.09,Dialogue,,0,0,0,,Monsieur Kuki you are sentenced to death.
-Dialogue: 99,0:08:45.09,0:08:48.63,Dialogue,,0,0,0,,You used Marianne to get me.
-Dialogue: 99,0:08:48.63,0:08:53.47,Dialogue,,0,0,0,,Giving a pimp a stimulant and making\Nhim kill his whore... It's so easy.
-Dialogue: 99,0:08:53.47,0:08:55.43,Dialogue,,0,0,0,,That's dirty, you bloody fag!
-Dialogue: 99,0:09:01.48,0:09:07.36,Dialogue,,0,0,0,,You have no choice but to become my servant!
-Dialogue: 99,0:09:08.32,0:09:10.95,Dialogue,,0,0,0,,Stop! Don't!
-Dialogue: 99,0:09:10.95,0:09:13.45,Dialogue,,0,0,0,,I'll do anything! Just stop!
-Dialogue: 99,0:09:21.00,0:09:22.54,Dialogue,,0,0,0,,Well, well.
-Dialogue: 99,0:09:22.54,0:09:25.25,Dialogue,,0,0,0,,You look like a broken doll.
-Dialogue: 99,0:09:25.80,0:09:29.34,Dialogue,,0,0,0,,Monsieur Kuki, you gave up after the twelfth shock.
-Dialogue: 99,0:09:29.34,0:09:32.01,Dialogue,,0,0,0,,Not a bad effort.
-Dialogue: 99,0:09:32.01,0:09:36.81,Dialogue,,0,0,0,,There was a man who went through 20 shocks...
-Dialogue: 99,0:09:36.81,0:09:39.27,Dialogue,,0,0,0,,But he went crazy.
-Dialogue: 99,0:09:42.27,0:09:48.28,Dialogue,,0,0,0,,This man is useless.\NPlease let us do it instead of him.
-Dialogue: 99,0:09:48.28,0:09:52.66,Dialogue,,0,0,0,,You think so? I think he is still capable.
-Dialogue: 99,0:09:52.66,0:09:54.49,Dialogue,,0,0,0,,That's right!
-Dialogue: 99,0:09:55.87,0:09:58.29,Dialogue,,0,0,0,,You thought I was finished?
-Dialogue: 99,0:09:58.29,0:09:59.50,Dialogue,,0,0,0,,See you.
-Dialogue: 99,0:10:06.79,0:10:07.84,Dialogue,,0,0,0,,Shit!
-Dialogue: 99,0:10:08.63,0:10:10.13,Dialogue,,0,0,0,,That damn Kuki...
-Dialogue: 99,0:10:27.61,0:10:29.73,Dialogue,,0,0,0,,It's me.
-Dialogue: 99,0:10:34.95,0:10:40.62,Dialogue,,0,0,0,,Now that the police and the\Nsecret service are looking for me...
-Dialogue: 99,0:10:40.62,0:10:45.58,Dialogue,,0,0,0,,I can only find shelter\Nat Muraki's place here in Paris.
-Dialogue: 99,0:10:45.58,0:10:50.59,Dialogue,,0,0,0,,Muraki and I were involved\Nin a guerrilla movement in Japan.
-Dialogue: 99,0:10:50.59,0:10:54.93,Dialogue,,0,0,0,,I've no idea what he's doing here.
-Dialogue: 99,0:10:54.93,0:10:59.47,Dialogue,,0,0,0,,Maybe he is being hunted by police from many countries.
-Dialogue: 99,0:10:59.47,0:11:02.81,Dialogue,,0,0,0,,One thing is certain between us.
-Dialogue: 99,0:11:02.81,0:11:10.11,Dialogue,,0,0,0,,Both of us shared a strong desire...
-Dialogue: 99,0:11:10.11,0:11:12.78,Dialogue,,0,0,0,,to destroy the city of Tokyo.
-Dialogue: 99,0:11:30.50,0:11:32.25,Dialogue,,0,0,0,,I'll never forget.
-Dialogue: 99,0:11:38.55,0:11:41.72,Dialogue,,0,0,0,,Only money and a gun will protect you now.
-Dialogue: 99,0:11:41.72,0:11:43.31,Dialogue,,0,0,0,,Corto Government.
-Dialogue: 99,0:11:43.31,0:11:46.60,Dialogue,,0,0,0,,You know what brought me to you
-Dialogue: 99,0:11:51.48,0:11:53.15,Dialogue,,0,0,0,,So you read this.
-Dialogue: 99,0:11:53.15,0:11:56.20,Dialogue,,0,0,0,,The murder of a prostitute\Nand her pimp by S. Honda.
-Dialogue: 99,0:11:56.20,0:12:01.24,Dialogue,,0,0,0,,Lasaar, that fag, set the police on me\Nto pressure me into working for him.
-Dialogue: 99,0:12:01.24,0:12:03.37,Dialogue,,0,0,0,,Can I borrow your coat?
-Dialogue: 99,0:12:03.37,0:12:06.91,Dialogue,,0,0,0,,Thanks a lot.
-Dialogue: 99,0:12:07.29,0:12:10.08,Dialogue,,0,0,0,,I'll return your money and the coat tomorrow.
-Dialogue: 99,0:12:12.59,0:12:16.47,Dialogue,,0,0,0,,Muraki, please take care.
-Dialogue: 99,0:12:38.07,0:12:39.82,Dialogue,,0,0,0,,Mr. Lasaar!
-Dialogue: 99,0:12:40.91,0:12:42.99,Dialogue,,0,0,0,,Now, why don't you tell me everything?
-Dialogue: 99,0:12:51.42,0:12:53.25,Dialogue,,0,0,0,,What do you want me to tell you?
-Dialogue: 99,0:12:53.25,0:12:55.30,Dialogue,,0,0,0,,About the job.
-Dialogue: 99,0:12:55.30,0:12:56.51,Dialogue,,0,0,0,,So you've decided to do it?
-Dialogue: 99,0:12:58.42,0:13:03.26,Dialogue,,0,0,0,,First tell me about this job.\NThen I'll decide if I'll do it.
-Dialogue: 99,0:13:03.26,0:13:04.43,Dialogue,,0,0,0,,Hey!
-Dialogue: 99,0:13:05.39,0:13:09.89,Dialogue,,0,0,0,,Charlie Milan?\NYou mean Bloody Charlie, the CIA hit man?
-Dialogue: 99,0:13:09.89,0:13:14.44,Dialogue,,0,0,0,,That's right. I can't stand Bloody Charlie!
-Dialogue: 99,0:13:14.44,0:13:18.61,Dialogue,,0,0,0,,There are independent relations\Nbetween our county and the US.
-Dialogue: 99,0:13:18.61,0:13:20.95,Dialogue,,0,0,0,,That's why I had to tolerate...
-Dialogue: 99,0:13:20.95,0:13:25.16,Dialogue,,0,0,0,,what the CIA Paris office\Nwas doing in our county.
-Dialogue: 99,0:13:25.16,0:13:27.16,Dialogue,,0,0,0,,But everything has changed...
-Dialogue: 99,0:13:27.16,0:13:31.42,Dialogue,,0,0,0,,since he came here as chief of Project Team D.
-Dialogue: 99,0:13:32.42,0:13:36.13,Dialogue,,0,0,0,,He ignores me and does exactly as he likes.
-Dialogue: 99,0:13:36.13,0:13:39.26,Dialogue,,0,0,0,,He behaves as if Paris is his colony.
-Dialogue: 99,0:13:40.17,0:13:43.14,Dialogue,,0,0,0,,What is the CIA up to in Paris?
-Dialogue: 99,0:13:43.14,0:13:48.60,Dialogue,,0,0,0,,I don't know exactly, but it's to do\Nwith the incident at the NASA base.
-Dialogue: 99,0:13:48.60,0:13:50.43,Dialogue,,0,0,0,,I heard about it.
-Dialogue: 99,0:13:50.43,0:13:53.77,Dialogue,,0,0,0,,It sounds like a joke...
-Dialogue: 99,0:13:53.77,0:13:58.11,Dialogue,,0,0,0,,but the code name ''D'' used for\Nthe project stands for ''Dracula.''
-Dialogue: 99,0:13:58.11,0:14:00.11,Dialogue,,0,0,0,,{\i1}Dracula...{\i0}
-Dialogue: 99,0:14:00.11,0:14:03.32,Dialogue,,0,0,0,,You must have figured out\Nwhat I want you to do.
-Dialogue: 99,0:14:04.49,0:14:07.03,Dialogue,,0,0,0,,You guys like to keep things quiet...
-Dialogue: 99,0:14:07.03,0:14:10.79,Dialogue,,0,0,0,,and use dogs like me to solve your problems.
-Dialogue: 99,0:14:10.79,0:14:14.38,Dialogue,,0,0,0,,You don't care what happens as long as you're safe.
-Dialogue: 99,0:14:15.46,0:14:18.63,Dialogue,,0,0,0,,As expected, you're very quick.
-Dialogue: 99,0:14:18.63,0:14:22.67,Dialogue,,0,0,0,,I want you to find out\Nwhat the CIA is doing here...
-Dialogue: 99,0:14:22.67,0:14:25.18,Dialogue,,0,0,0,,and get ahold of whatever they're after.
-Dialogue: 99,0:14:26.35,0:14:28.56,Dialogue,,0,0,0,,You've been honest.
-Dialogue: 99,0:14:29.35,0:14:31.14,Dialogue,,0,0,0,,All right. I accept.
-Dialogue: 99,0:14:32.60,0:14:34.44,Dialogue,,0,0,0,,But I have two conditions.
-Dialogue: 99,0:14:34.44,0:14:38.77,Dialogue,,0,0,0,,First, you make sure the police\Nknow that I'm innocent of that murder.
-Dialogue: 99,0:14:38.77,0:14:40.78,Dialogue,,0,0,0,,Very well, and the other?
-Dialogue: 99,0:14:40.78,0:14:42.74,Dialogue,,0,0,0,,I want 200 thousand francs.
-Dialogue: 99,0:14:42.74,0:14:43.32,Dialogue,,0,0,0,,What?
-Dialogue: 99,0:14:43.32,0:14:45.45,Dialogue,,0,0,0,,And I want it now, okay?
-Dialogue: 99,0:14:46.16,0:14:48.95,Dialogue,,0,0,0,,Fine, I'll pay you tomorrow.
-Dialogue: 99,0:14:48.95,0:14:53.00,Dialogue,,0,0,0,,From now on, I shall\Ncontact you by your code name.
-Dialogue: 99,0:14:54.04,0:14:57.79,Dialogue,,0,0,0,,My code name. They're using ''Dracula.''
-Dialogue: 99,0:14:58.38,0:15:01.30,Dialogue,,0,0,0,,So I'll call myself ''Bat.''
-Dialogue: 99,0:15:15.35,0:15:17.81,Dialogue,,0,0,0,,You must be Mr. Bat.
-Dialogue: 99,0:15:17.81,0:15:22.11,Dialogue,,0,0,0,,As promised, Mr. Lasaar\Nsent me to give you your money.
-Dialogue: 99,0:15:23.90,0:15:27.87,Dialogue,,0,0,0,,I didn't expect a beautiful\Nwoman like you, from him.
-Dialogue: 99,0:15:28.91,0:15:31.91,Dialogue,,0,0,0,,Thank you. Call me Marguerite.
-Dialogue: 99,0:15:34.37,0:15:37.04,Dialogue,,0,0,0,,This room smells of men
-Dialogue: 99,0:15:38.00,0:15:40.21,Dialogue,,0,0,0,,Not anymore.
-Dialogue: 99,0:15:44.13,0:15:45.92,Dialogue,,0,0,0,,Won't you check what's inside?
-Dialogue: 99,0:15:46.51,0:15:47.59,Dialogue,,0,0,0,,Later.
-Dialogue: 99,0:15:47.59,0:15:50.60,Dialogue,,0,0,0,,I want to check the inside of your clothes.
-Dialogue: 99,0:15:52.89,0:15:55.93,Dialogue,,0,0,0,,Before we begin, I've a message.
-Dialogue: 99,0:15:55.93,0:16:01.40,Dialogue,,0,0,0,,The CIA is convinced the guerrillas\Nat the base were real vampires.
-Dialogue: 99,0:16:01.40,0:16:03.19,Dialogue,,0,0,0,,Real vampires?
-Dialogue: 99,0:16:03.19,0:16:07.91,Dialogue,,0,0,0,,The dead body of a CIA agent\Nwas found at the river.
-Dialogue: 99,0:16:07.91,0:16:10.91,Dialogue,,0,0,0,,A CIA agent or one of Lasaar's men?
-Dialogue: 99,0:16:13.33,0:16:16.79,Dialogue,,0,0,0,,His neck was bitten...
-Dialogue: 99,0:16:16.79,0:16:20.46,Dialogue,,0,0,0,,and all the blood had been drained from the body.
-Dialogue: 99,0:16:31.76,0:16:36.48,Dialogue,,0,0,0,,The name of the hotel\Nwhere Bloody Charlie is staying...
-Dialogue: 99,0:16:36.48,0:16:37.85,Dialogue,,0,0,0,,Later.
-Dialogue: 99,0:16:39.35,0:16:44.44,Dialogue,,0,0,0,,Oriental men have always taken\Na deep interest in me.
-Dialogue: 99,0:16:59.12,0:17:01.21,Dialogue,,0,0,0,,CIA agents...
-Dialogue: 99,0:17:03.00,0:17:04.29,Dialogue,,0,0,0,,What's that?
-Dialogue: 99,0:17:06.84,0:17:11.34,Dialogue,,0,0,0,,That's Lamia Vindaw.\NShe's staying at this hotel.
-Dialogue: 99,0:17:13.97,0:17:16.56,Dialogue,,0,0,0,,Oh that girl, if I recall correctly...
-Dialogue: 99,0:17:17.10,0:17:18.14,Dialogue,,0,0,0,,Isn't she Kiki?
-Dialogue: 99,0:17:18.14,0:17:20.39,Dialogue,,0,0,0,,So you're familiar with her.
-Dialogue: 99,0:17:36.54,0:17:42.25,Dialogue,,0,0,0,,She's really something.\NI've got all her photograph books.
-Dialogue: 99,0:17:42.50,0:17:46.50,Dialogue,,0,0,0,,She's from a noble family.\NThat's why she's so elegant.
-Dialogue: 99,0:17:46.50,0:17:47.67,Dialogue,,0,0,0,,You know a lot about her.
-Dialogue: 99,0:17:47.67,0:17:50.17,Dialogue,,0,0,0,,Yes! I know everything about her!
-Dialogue: 99,0:17:50.17,0:17:54.68,Dialogue,,0,0,0,,But she stopped working about\Nsix months ago, and I don't know why.
-Dialogue: 99,0:17:54.68,0:17:56.68,Dialogue,,0,0,0,,She's taking a rest.
-Dialogue: 99,0:18:03.44,0:18:04.56,Dialogue,,0,0,0,,It's me.
-Dialogue: 99,0:18:04.56,0:18:05.52,Dialogue,,0,0,0,,Bat?
-Dialogue: 99,0:18:05.52,0:18:08.69,Dialogue,,0,0,0,,I've been waiting for your call.\NI have news for you.
-Dialogue: 99,0:18:09.44,0:18:14.53,Dialogue,,0,0,0,,What is the CIA doing?\NAre they watching over Kiki?
-Dialogue: 99,0:18:14.53,0:18:20.41,Dialogue,,0,0,0,,She's said to be resting,\Nbut that's not the real reason.
-Dialogue: 99,0:18:20.41,0:18:26.04,Dialogue,,0,0,0,,She's been having treatment from\Na doctor who lives near the hotel.
-Dialogue: 99,0:18:26.71,0:18:30.05,Dialogue,,0,0,0,,He's Jan Lui Bran, an authority on blood...
-Dialogue: 99,0:18:30.05,0:18:34.05,Dialogue,,0,0,0,,and head of the national\Nblood research laboratory.
-Dialogue: 99,0:18:34.05,0:18:35.55,Dialogue,,0,0,0,,Blood?
-Dialogue: 99,0:18:35.55,0:18:40.39,Dialogue,,0,0,0,,Bat, my man who got this\Ninformation has been killed by Charlie.
-Dialogue: 99,0:18:40.39,0:18:44.23,Dialogue,,0,0,0,,It's the fourth time. Don't make mistakes.
-Dialogue: 99,0:18:45.02,0:18:48.90,Dialogue,,0,0,0,,Don't worry about me. Just give me his address.
-Dialogue: 99,0:18:53.57,0:18:57.74,Dialogue,,0,0,0,,I have been watching Dr. Lui Bran.
-Dialogue: 99,0:18:59.08,0:19:03.58,Dialogue,,0,0,0,,He hasn't left his room for five days.
-Dialogue: 99,0:19:03.58,0:19:07.13,Dialogue,,0,0,0,,He must be expecting\Na phone call from someone.
-Dialogue: 99,0:19:35.45,0:19:37.16,Dialogue,,0,0,0,,No!
-Dialogue: 99,0:19:50.71,0:19:51.17,Dialogue,,0,0,0,,Monsieur!
-Dialogue: 99,0:19:56.76,0:19:57.59,Dialogue,,0,0,0,,Monsieur...
-Dialogue: 99,0:19:57.59,0:19:59.47,Dialogue,,0,0,0,,Lamia!
-Dialogue: 99,0:19:59.47,0:20:00.97,Dialogue,,0,0,0,,What happened?
-Dialogue: 99,0:20:00.97,0:20:05.85,Dialogue,,0,0,0,,She's in danger... That fearsome vampire...
-Dialogue: 99,0:20:05.85,0:20:10.69,Dialogue,,0,0,0,,You mean she'll be attacked by that monster?
-Dialogue: 99,0:20:10.69,0:20:16.36,Dialogue,,0,0,0,,The blood... Lamia's blood awakens...
-Dialogue: 99,0:21:02.20,0:21:04.24,Dialogue,,0,0,0,,Those eyes!
-Dialogue: 99,0:22:10.60,0:22:11.89,Dialogue,,0,0,0,,I'm scared.
-Dialogue: 99,0:22:11.89,0:22:12.52,Dialogue,,0,0,0,,What's wrong?
-Dialogue: 99,0:22:12.52,0:22:16.82,Dialogue,,0,0,0,,What a nightmare!\NI was attacked by a vampire.
-Dialogue: 99,0:22:16.82,0:22:20.28,Dialogue,,0,0,0,,That was no nightmare. You were almost killed by...
-Dialogue: 99,0:22:21.24,0:22:23.20,Dialogue,,0,0,0,,Who are you!?
-Dialogue: 99,0:22:23.20,0:22:24.24,Dialogue,,0,0,0,,Kousaburo Kuki.
-Dialogue: 99,0:22:25.70,0:22:29.37,Dialogue,,0,0,0,,I'm temporarily working\Nfor the French government.
-Dialogue: 99,0:22:29.37,0:22:31.45,Dialogue,,0,0,0,,Though in fact...
-Dialogue: 99,0:22:31.45,0:22:36.84,Dialogue,,0,0,0,,I never work for anybody\Nbut myself, for my own benefit.
-Dialogue: 99,0:22:36.84,0:22:39.42,Dialogue,,0,0,0,,...Where? Where am I now?
-Dialogue: 99,0:22:39.42,0:22:42.63,Dialogue,,0,0,0,,You are in the safest place.
-Dialogue: 99,0:22:51.14,0:22:54.73,Dialogue,,0,0,0,,Anyway, drink this and relax.
-Dialogue: 99,0:22:54.73,0:22:58.40,Dialogue,,0,0,0,,Take it easy. I've done nothing except carry you.
-Dialogue: 99,0:22:58.40,0:23:01.15,Dialogue,,0,0,0,,I'm here to protect you.
-Dialogue: 99,0:23:01.15,0:23:02.78,Dialogue,,0,0,0,,I'm on your side.
-Dialogue: 99,0:23:20.17,0:23:22.46,Dialogue,,0,0,0,,Call Mr. Lasaar.
-Dialogue: 99,0:23:22.88,0:23:23.76,Dialogue,,0,0,0,,Yes sir!
-Dialogue: 99,0:23:23.76,0:23:25.68,Dialogue,,0,0,0,,Dr. Bran was killed?
-Dialogue: 99,0:23:25.68,0:23:30.06,Dialogue,,0,0,0,,And not just him, but the five men in your room...
-Dialogue: 99,0:23:30.06,0:23:30.85,Dialogue,,0,0,0,,All of them?
-Dialogue: 99,0:23:30.85,0:23:31.35,Dialogue,,0,0,0,,That's right.
-Dialogue: 99,0:23:31.35,0:23:35.94,Dialogue,,0,0,0,,That monster did it all by himself.
-Dialogue: 99,0:23:35.94,0:23:39.61,Dialogue,,0,0,0,,They didn't even have a\Nchance to take out their guns.
-Dialogue: 99,0:23:40.44,0:23:41.44,Dialogue,,0,0,0,,Kou!
-Dialogue: 99,0:23:43.44,0:23:44.44,Dialogue,,0,0,0,,Kou?
-Dialogue: 99,0:23:44.44,0:23:48.62,Dialogue,,0,0,0,,Monsieur Kousaburo, why is the vampire after me?
-Dialogue: 99,0:23:48.62,0:23:51.08,Dialogue,,0,0,0,,That's what I want to know.
-Dialogue: 99,0:23:51.08,0:23:54.75,Dialogue,,0,0,0,,You must tell me why\Nyou became Dr. Bran's client.
-Dialogue: 99,0:23:59.38,0:24:02.00,Dialogue,,0,0,0,,It started about six months ago.
-Dialogue: 99,0:24:02.00,0:24:07.97,Dialogue,,0,0,0,,I wasn't even aware, but I started\Nsuffering from terrible hysteria.
-Dialogue: 99,0:24:07.97,0:24:11.72,Dialogue,,0,0,0,,No one could find the cause.
-Dialogue: 99,0:24:11.72,0:24:15.43,Dialogue,,0,0,0,,But one doctor introduced me to Dr. Bran.
-Dialogue: 99,0:24:15.43,0:24:17.44,Dialogue,,0,0,0,,What did he say?
-Dialogue: 99,0:24:17.44,0:24:21.19,Dialogue,,0,0,0,,That he'd found the cause but\Nwasn't ready to tell me the result.
-Dialogue: 99,0:24:21.19,0:24:24.53,Dialogue,,0,0,0,,He asked a Japanese scholar to study it again.
-Dialogue: 99,0:24:24.53,0:24:25.44,Dialogue,,0,0,0,,Japanese?
-Dialogue: 99,0:24:25.44,0:24:27.40,Dialogue,,0,0,0,,Shimamura Jinji.
-Dialogue: 99,0:24:27.40,0:24:29.53,Dialogue,,0,0,0,,I recognize that name.
-Dialogue: 99,0:24:29.53,0:24:34.29,Dialogue,,0,0,0,,He's an authority on molecular biology and a Nobel laureate.
-Dialogue: 99,0:24:34.29,0:24:36.29,Dialogue,,0,0,0,,That must be it!
-Dialogue: 99,0:24:36.29,0:24:40.29,Dialogue,,0,0,0,,Monsieur Bran must have been\Nwaiting for a call from Dr. Shimamura.
-Dialogue: 99,0:24:40.29,0:24:45.26,Dialogue,,0,0,0,,Dr. Bran sent a sample of my blood\Nand the papers to Dr. Shimamura.
-Dialogue: 99,0:24:45.26,0:24:48.17,Dialogue,,0,0,0,,He told me not to go out until he'd had the reply.
-Dialogue: 99,0:24:48.17,0:24:51.80,Dialogue,,0,0,0,,Kou, what must I do?
-Dialogue: 99,0:24:51.80,0:24:54.10,Dialogue,,0,0,0,,At any rate, we must hurry and get away from here.
-Dialogue: 99,0:24:54.10,0:24:54.85,Dialogue,,0,0,0,,Looking Like this?
-Dialogue: 99,0:25:14.62,0:25:16.08,Dialogue,,0,0,0,,Run!
-Dialogue: 99,0:25:18.08,0:25:18.71,Dialogue,,0,0,0,,Hurry!
-Dialogue: 99,0:25:19.58,0:25:20.25,Dialogue,,0,0,0,,Wait!
-Dialogue: 99,0:25:30.68,0:25:32.51,Dialogue,,0,0,0,,What have you done?
-Dialogue: 99,0:25:32.51,0:25:35.26,Dialogue,,0,0,0,,Is there anyone you can trust here?
-Dialogue: 99,0:25:35.26,0:25:40.19,Dialogue,,0,0,0,,My aunt, Girvert Baseer. She's my manager.
-Dialogue: 99,0:25:44.02,0:25:45.40,Dialogue,,0,0,0,,We've lost them!
-Dialogue: 99,0:25:45.40,0:25:46.11,Dialogue,,0,0,0,,Damn!
-Dialogue: 99,0:25:49.03,0:25:51.53,Dialogue,,0,0,0,,I'll call Girvert.
-Dialogue: 99,0:25:51.53,0:25:56.41,Dialogue,,0,0,0,,No, don't. The CIA must be watching her.
-Dialogue: 99,0:25:56.41,0:25:59.20,Dialogue,,0,0,0,,I'll contact her tomorrow.
-Dialogue: 99,0:25:59.20,0:26:00.75,Dialogue,,0,0,0,,Then what are we going to do tonight?
-Dialogue: 99,0:26:00.75,0:26:04.75,Dialogue,,0,0,0,,I have a good friend we can stay with.
-Dialogue: 99,0:26:15.39,0:26:16.22,Dialogue,,0,0,0,,Girvert!
-Dialogue: 99,0:26:16.55,0:26:17.14,Dialogue,,0,0,0,,Lamia...
-Dialogue: 99,0:26:17.93,0:26:19.02,Dialogue,,0,0,0,,Girvert!
-Dialogue: 99,0:26:19.02,0:26:21.02,Dialogue,,0,0,0,,Lamia!
-Dialogue: 99,0:26:21.89,0:26:23.48,Dialogue,,0,0,0,,Are you okay?
-Dialogue: 99,0:26:23.48,0:26:24.31,Dialogue,,0,0,0,,Yeah!
-Dialogue: 99,0:26:24.31,0:26:28.53,Dialogue,,0,0,0,,Monsieur Kuki, how can I\Nthank you for protecting Lamia?
-Dialogue: 99,0:26:28.53,0:26:31.49,Dialogue,,0,0,0,,What did you want me to look at?
-Dialogue: 99,0:26:31.49,0:26:34.36,Dialogue,,0,0,0,,Have you are.
-Dialogue: 99,0:26:34.36,0:26:36.53,Dialogue,,0,0,0,,Kiki, would you step out of the room for a bit?
-Dialogue: 99,0:26:36.53,0:26:37.37,Dialogue,,0,0,0,,Why?
-Dialogue: 99,0:26:37.37,0:26:38.12,Dialogue,,0,0,0,,I'll call for you back soon.
-Dialogue: 99,0:26:38.12,0:26:39.79,Dialogue,,0,0,0,,What's wrong, Girvert?
-Dialogue: 99,0:26:39.79,0:26:40.58,Dialogue,,0,0,0,,Shimamura!
-Dialogue: 99,0:26:41.41,0:26:43.54,Dialogue,,0,0,0,,Is it the reply from Shimamura?
-Dialogue: 99,0:26:43.54,0:26:45.54,Dialogue,,0,0,0,,Do as I tell you!
-Dialogue: 99,0:26:45.54,0:26:49.75,Dialogue,,0,0,0,,That must be the result of my blood sample.
-Dialogue: 99,0:26:50.09,0:26:51.51,Dialogue,,0,0,0,,Lamia, please calm down.
-Dialogue: 99,0:26:51.51,0:26:52.67,Dialogue,,0,0,0,,I'm the client.
-Dialogue: 99,0:26:52.67,0:26:54.97,Dialogue,,0,0,0,,I've a right to know.
-Dialogue: 99,0:26:54.97,0:26:59.18,Dialogue,,0,0,0,,He must have made a mistake.\NDon't take it seriously, Lamia!
-Dialogue: 99,0:26:59.18,0:27:02.23,Dialogue,,0,0,0,,Just be quiet!
-Dialogue: 99,0:27:02.23,0:27:05.35,Dialogue,,0,0,0,,Alka-chloride E2...
-Dialogue: 99,0:27:17.95,0:27:20.41,Dialogue,,0,0,0,,What's alka-chloride E2?
-Dialogue: 99,0:27:22.16,0:27:28.00,Dialogue,,0,0,0,,The name of a special protein\Nthat was extracted from Lamia's blood.
-Dialogue: 99,0:27:28.00,0:27:29.67,Dialogue,,0,0,0,,What does it mean?
-Dialogue: 99,0:27:29.67,0:27:32.71,Dialogue,,0,0,0,,It's the name he gave the third nucleic acid.
-Dialogue: 99,0:27:32.71,0:27:34.97,Dialogue,,0,0,0,,The third nucleic acid?
-Dialogue: 99,0:27:34.97,0:27:39.35,Dialogue,,0,0,0,,It's totally different from the\Nnormal nucleic acid in human blood.
-Dialogue: 99,0:27:39.35,0:27:43.93,Dialogue,,0,0,0,,It carries genetic information that\Nmakes up the human body, but hers...
-Dialogue: 99,0:27:43.93,0:27:47.94,Dialogue,,0,0,0,,They found that in her body exists...
-Dialogue: 99,0:27:47.94,0:27:52.69,Dialogue,,0,0,0,,a prototype of a living organism not found on Earth.
-Dialogue: 99,0:27:53.61,0:27:58.20,Dialogue,,0,0,0,,A prototype of a living organism not found on Earth?
-Dialogue: 99,0:27:58.20,0:27:59.28,Dialogue,,0,0,0,,No!
-Dialogue: 99,0:28:00.28,0:28:01.91,Dialogue,,0,0,0,,No!
-Dialogue: 99,0:28:02.12,0:28:04.20,Dialogue,,0,0,0,,No! No! Not this!
-Dialogue: 99,0:28:04.70,0:28:05.71,Dialogue,,0,0,0,,Lamia...
-Dialogue: 99,0:28:05.71,0:28:10.71,Dialogue,,0,0,0,,Another kind of lifeform in my blood?
-Dialogue: 99,0:28:10.71,0:28:12.42,Dialogue,,0,0,0,, No!
-Dialogue: 99,0:28:14.76,0:28:16.51,Dialogue,,0,0,0,,Lamia!
-Dialogue: 99,0:28:17.59,0:28:19.51,Dialogue,,0,0,0,,Easy, Lamia!
-Dialogue: 99,0:28:20.18,0:28:22.43,Dialogue,,0,0,0,,You are who you are!
-Dialogue: 99,0:28:48.75,0:28:51.04,Dialogue,,0,0,0,,That's him!
-Dialogue: 99,0:28:56.63,0:28:57.67,Dialogue,,0,0,0,,Wait!
-Dialogue: 99,0:28:57.67,0:29:02.18,Dialogue,,0,0,0,,You must have come to bite Kiki's neck!\NBut I won't let you!
-Dialogue: 99,0:29:09.52,0:29:10.85,Dialogue,,0,0,0,,Bastard!
-Dialogue: 99,0:29:36.96,0:29:37.59,Dialogue,,0,0,0,,Impossible!
-Dialogue: 99,0:30:17.00,0:30:18.46,Dialogue,,0,0,0,,Monsieur, are you all right?
-Dialogue: 99,0:30:18.46,0:30:20.01,Dialogue,,0,0,0,,Well...
-Dialogue: 99,0:30:20.01,0:30:21.76,Dialogue,,0,0,0,,How's Kiki?
-Dialogue: 99,0:30:21.76,0:30:24.34,Dialogue,,0,0,0,,Very shocked. I'm to blame.
-Dialogue: 99,0:30:24.34,0:30:27.06,Dialogue,,0,0,0,,I should have kept the letters...
-Dialogue: 99,0:30:27.06,0:30:28.85,Dialogue,,0,0,0,,out of  her sight.
-Dialogue: 99,0:30:28.85,0:30:31.64,Dialogue,,0,0,0,,It's not your fault. Kiki had to know.
-Dialogue: 99,0:30:31.64,0:30:34.02,Dialogue,,0,0,0,,Anyway, we'd better leave.
-Dialogue: 99,0:30:34.02,0:30:38.65,Dialogue,,0,0,0,,I'll go back and get Lamia's stuff.
-Dialogue: 99,0:30:38.65,0:30:42.70,Dialogue,,0,0,0,,I'll stay with her.
-Dialogue: 99,0:30:42.70,0:30:46.16,Dialogue,,0,0,0,,I'll leave a message\Nat the front if we have to leave.
-Dialogue: 99,0:30:46.16,0:30:47.41,Dialogue,,0,0,0,,All right.
-Dialogue: 99,0:30:58.50,0:31:02.05,Dialogue,,0,0,0,,Kou, hold me! I'm scared!
-Dialogue: 99,0:31:03.30,0:31:05.43,Dialogue,,0,0,0,,Hold you like a prostitute?
-Dialogue: 99,0:31:05.43,0:31:06.68,Dialogue,,0,0,0,,Just hold me.
-Dialogue: 99,0:31:21.98,0:31:24.82,Dialogue,,0,0,0,,Are you sure that you don't have a fever?\NYour body's burning up.
-Dialogue: 99,0:31:24.82,0:31:29.28,Dialogue,,0,0,0,,This is a symptom.\NIt must be the alka-chloride E2.
-Dialogue: 99,0:31:29.28,0:31:33.04,Dialogue,,0,0,0,,It's becoming more vigorous in my body. I can feel it!
-Dialogue: 99,0:31:33.08,0:31:34.25,Dialogue,,0,0,0,,Don't speak!
-Dialogue: 99,0:31:34.25,0:31:38.38,Dialogue,,0,0,0,,Kou, I'm really...
-Dialogue: 99,0:31:38.38,0:31:43.13,Dialogue,,0,0,0,,Say no more. You and I are the same.
-Dialogue: 99,0:31:43.13,0:31:45.01,Dialogue,,0,0,0,,That doesn't change a thing.
-Dialogue: 99,0:31:45.01,0:31:46.22,Dialogue,,0,0,0,,Kou!
-Dialogue: 99,0:31:53.85,0:31:57.10,Dialogue,,0,0,0,,Bat! I've been waiting for your call!
-Dialogue: 99,0:31:57.10,0:32:01.69,Dialogue,,0,0,0,,I don't mind you killing\NCharlie's men, just hand over Kiki!
-Dialogue: 99,0:32:01.69,0:32:03.03,Dialogue,,0,0,0,,I refuse.
-Dialogue: 99,0:32:03.03,0:32:03.69,Dialogue,,0,0,0,,What?
-Dialogue: 99,0:32:03.69,0:32:09.07,Dialogue,,0,0,0,,I said I won't hand over Kiki to anyone...\Neither you or the CIA.
-Dialogue: 99,0:32:09.07,0:32:14.37,Dialogue,,0,0,0,,Where is she? I can't make\Na deal with Charlie if I don't know.
-Dialogue: 99,0:32:14.37,0:32:16.96,Dialogue,,0,0,0,,You intend on making a deal with him?
-Dialogue: 99,0:32:16.96,0:32:19.88,Dialogue,,0,0,0,,That's not your concern.
-Dialogue: 99,0:32:19.88,0:32:23.75,Dialogue,,0,0,0,,Just hand Kiki over.\NThen I'll guarantee your life.
-Dialogue: 99,0:32:24.63,0:32:28.51,Dialogue,,0,0,0,,I don't need your help.\NI can look after myself. That's my style.
-Dialogue: 99,0:32:28.51,0:32:30.30,Dialogue,,0,0,0,,Wait!
-Dialogue: 99,0:32:37.56,0:32:39.44,Dialogue,,0,0,0,,PPSH-42.
-Dialogue: 99,0:32:39.44,0:32:43.02,Dialogue,,0,0,0,,That really takes you back, right?
-Dialogue: 99,0:32:43.02,0:32:45.07,Dialogue,,0,0,0,,I'm impressed you got it.
-Dialogue: 99,0:32:45.07,0:32:46.53,Dialogue,,0,0,0,,Like it?
-Dialogue: 99,0:32:48.61,0:32:50.03,Dialogue,,0,0,0,,Monsieur Kuki.
-Dialogue: 99,0:32:50.03,0:32:51.66,Dialogue,,0,0,0,,You're here.
-Dialogue: 99,0:32:51.66,0:32:52.91,Dialogue,,0,0,0,,Where have you been?
-Dialogue: 99,0:32:52.91,0:32:53.66,Dialogue,,0,0,0,,Buying this.
-Dialogue: 99,0:32:53.66,0:32:55.33,Dialogue,,0,0,0,,Have you heard the news?
-Dialogue: 99,0:32:55.33,0:32:56.91,Dialogue,,0,0,0,,What news?
-Dialogue: 99,0:32:56.91,0:32:58.83,Dialogue,,0,0,0,,Read this.
-Dialogue: 99,0:33:00.29,0:33:04.50,Dialogue,,0,0,0,,Kiki heard on the radio news\Nthat her brother had been kidnapped.
-Dialogue: 99,0:33:05.00,0:33:09.72,Dialogue,,0,0,0,,I tried to persuade her to wait,\Nbut she wouldn't listen.
-Dialogue: 99,0:33:09.72,0:33:14.89,Dialogue,,0,0,0,,I'll go with her to the house\Nand do my best to protect her.
-Dialogue: 99,0:33:14.89,0:33:17.60,Dialogue,,0,0,0,,Muraki! It must be Lasaar.
-Dialogue: 99,0:33:17.60,0:33:20.98,Dialogue,,0,0,0,,It's a trap. They're in danger.
-Dialogue: 99,0:33:20.98,0:33:24.27,Dialogue,,0,0,0,,Quick, we must save them. Get me a car!
-Dialogue: 99,0:33:24.27,0:33:25.73,Dialogue,,0,0,0,,I've got a better idea.
-Dialogue: 99,0:33:30.61,0:33:33.03,Dialogue,,0,0,0,,I'm impressed that you own this.
-Dialogue: 99,0:33:33.03,0:33:37.08,Dialogue,,0,0,0,,Trust me. I could fly\Nthis route with my eyes closed.
-Dialogue: 99,0:33:39.87,0:33:40.83,Dialogue,,0,0,0,,A light?
-Dialogue: 99,0:33:40.83,0:33:44.84,Dialogue,,0,0,0,,Like you, I could do this with my eyes closed.
-Dialogue: 99,0:33:48.42,0:33:50.38,Dialogue,,0,0,0,,Look there!
-Dialogue: 99,0:34:07.65,0:34:07.98,Dialogue,,0,0,0,,Muraki!
-Dialogue: 99,0:34:16.99,0:34:18.49,Dialogue,,0,0,0,,Are they CIA?
-Dialogue: 99,0:34:18.49,0:34:21.04,Dialogue,,0,0,0,,That's right. It's a joint CIA-SDECE operation.
-Dialogue: 99,0:34:21.04,0:34:22.08,Dialogue,,0,0,0,,Where is Kiki?
-Dialogue: 99,0:34:22.08,0:34:23.87,Dialogue,,0,0,0,,Kiki's on the second floor.
-Dialogue: 99,0:34:29.09,0:34:30.55,Dialogue,,0,0,0,,Take care!
-Dialogue: 99,0:34:30.55,0:34:32.13,Dialogue,,0,0,0,,Don't die.
-Dialogue: 99,0:34:32.13,0:34:33.93,Dialogue,,0,0,0,,You either.
-Dialogue: 99,0:35:26.60,0:35:28.48,Dialogue,,0,0,0,,Where's Kiki?
-Dialogue: 99,0:35:30.82,0:35:34.32,Dialogue,,0,0,0,,Remember Brigit? You smashed up her face.
-Dialogue: 99,0:35:34.32,0:35:39.58,Dialogue,,0,0,0,,She couldn't make a living,\Nso she jumped from a window and killed herself.
-Dialogue: 99,0:35:40.08,0:35:42.95,Dialogue,,0,0,0,,Take this. It's from her.
-Dialogue: 99,0:35:45.29,0:35:46.79,Dialogue,,0,0,0,,Where is she?
-Dialogue: 99,0:35:46.79,0:35:50.04,Dialogue,,0,0,0,,Bloody Charlie took her with him.
-Dialogue: 99,0:35:50.04,0:35:51.38,Dialogue,,0,0,0,,You mean she's not here?
-Dialogue: 99,0:35:53.59,0:35:57.55,Dialogue,,0,0,0,,Because she came in voluntarily,\Nmy boss and Charlie had a deal.
-Dialogue: 99,0:35:57.55,0:36:02.56,Dialogue,,0,0,0,,The CIA want her as bait for\Nthe guerrillas who hit the NASA base.
-Dialogue: 99,0:36:02.56,0:36:08.69,Dialogue,,0,0,0,,Those vampires crave her blood.\NSo my boss handed her over to Charlie.
-Dialogue: 99,0:36:08.69,0:36:10.15,Dialogue,,0,0,0,,Do you mean Kiki...
-Dialogue: 99,0:36:10.15,0:36:12.32,Dialogue,,0,0,0,,In return...
-Dialogue: 99,0:36:12.32,0:36:18.86,Dialogue,,0,0,0,,Charlie gave my boss information on CIA activity in Europe.
-Dialogue: 99,0:36:19.87,0:36:21.87,Dialogue,,0,0,0,,Kiki...
-Dialogue: 99,0:36:32.21,0:36:35.97,Dialogue,,0,0,0,,Stop Monsieur! Let's make a deal.
-Dialogue: 99,0:36:40.47,0:36:43.76,Dialogue,,0,0,0,,I give you another two, no,\Nthree hundred thousand francs.
-Dialogue: 99,0:36:43.76,0:36:46.89,Dialogue,,0,0,0,,In exchange, you leave the county.
-Dialogue: 99,0:36:46.89,0:36:49.69,Dialogue,,0,0,0,,Of course, I'll guarantee your life.
-Dialogue: 99,0:36:49.69,0:36:52.36,Dialogue,,0,0,0,,H-How's that, Monsieur?
-Dialogue: 99,0:36:52.36,0:36:53.40,Dialogue,,0,0,0,,That's a very generous offer...
-Dialogue: 99,0:36:53.40,0:36:54.15,Dialogue,,0,0,0,,R-Right...?
-Dialogue: 99,0:36:54.15,0:36:55.78,Dialogue,,0,0,0,,But I have another condition.
-Dialogue: 99,0:36:55.78,0:36:58.11,Dialogue,,0,0,0,,Please! That's all I can give you!
-Dialogue: 99,0:36:58.11,0:37:01.16,Dialogue,,0,0,0,,Where did Bloody Charlie take Kiki?
-Dialogue: 99,0:37:01.16,0:37:02.45,Dialogue,,0,0,0,,I don't know.
-Dialogue: 99,0:37:05.08,0:37:06.16,Dialogue,,0,0,0,,Tomorrow!
-Dialogue: 99,0:37:08.21,0:37:14.55,Dialogue,,0,0,0,,They're going to the US from\Nthe air base in a special B-52 plane.
-Dialogue: 99,0:37:59.01,0:37:59.80,Dialogue,,0,0,0,,You!
-Dialogue: 99,0:38:02.26,0:38:04.72,Dialogue,,0,0,0,,Sit down, please.
-Dialogue: 99,0:38:04.72,0:38:05.93,Dialogue,,0,0,0,,What do you want with me?
-Dialogue: 99,0:38:05.93,0:38:09.81,Dialogue,,0,0,0,,My name is Mircha, and I want an agreement.
-Dialogue: 99,0:38:09.81,0:38:13.27,Dialogue,,0,0,0,,We are fighting a tough man,\Nand I want your help.
-Dialogue: 99,0:38:13.27,0:38:16.94,Dialogue,,0,0,0,,No way. I won't help\Na bloodthirsty vampire like you.
-Dialogue: 99,0:38:19.11,0:38:20.49,Dialogue,,0,0,0,,What's so funny?
-Dialogue: 99,0:38:20.49,0:38:23.61,Dialogue,,0,0,0,,You, calling me bloodthirsty!
-Dialogue: 99,0:38:24.41,0:38:28.41,Dialogue,,0,0,0,,I only kill to protect myself,\Nand I choose who to kill.
-Dialogue: 99,0:38:28.41,0:38:32.75,Dialogue,,0,0,0,,I only kill shitty spies and police.\NYou slaughter everyone.
-Dialogue: 99,0:38:32.75,0:38:35.04,Dialogue,,0,0,0,,Damn me if you don't enjoy it!
-Dialogue: 99,0:38:35.04,0:38:39.26,Dialogue,,0,0,0,,I kill to protect myself, just like you.
-Dialogue: 99,0:38:39.26,0:38:42.76,Dialogue,,0,0,0,,I've no time for your excuses.
-Dialogue: 99,0:38:42.76,0:38:47.05,Dialogue,,0,0,0,,I must get Kiki back from the CIA!
-Dialogue: 99,0:38:47.05,0:38:49.47,Dialogue,,0,0,0,,We want her too.
-Dialogue: 99,0:38:49.47,0:38:51.77,Dialogue,,0,0,0,,To suck her blood?
-Dialogue: 99,0:38:51.77,0:38:56.31,Dialogue,,0,0,0,,No. We serve and fight for Verawe, our vampire god.
-Dialogue: 99,0:38:57.23,0:39:02.32,Dialogue,,0,0,0,,For 5,000 years, our family hid\Nin the mountains of Transylvania...
-Dialogue: 99,0:39:02.32,0:39:04.66,Dialogue,,0,0,0,,awaiting the awakening of Verawe.
-Dialogue: 99,0:39:04.66,0:39:05.87,Dialogue,,0,0,0,,What's that got to do with me?
-Dialogue: 99,0:39:05.87,0:39:09.24,Dialogue,,0,0,0,,If you're curious about\Nthe secrets held within Kiki's body...
-Dialogue: 99,0:39:09.24,0:39:10.95,Dialogue,,0,0,0,,be quiet and listen.
-Dialogue: 99,0:39:12.79,0:39:17.67,Dialogue,,0,0,0,,Since the world began,\Nthe super-civilizations of two planets...
-Dialogue: 99,0:39:17.67,0:39:21.17,Dialogue,,0,0,0,,have been locked in confrontation.
-Dialogue: 99,0:39:21.17,0:39:26.51,Dialogue,,0,0,0,,The Larusa civilization who worship a righteous god...
-Dialogue: 99,0:39:26.51,0:39:30.10,Dialogue,,0,0,0,,and Gagoal, who worship an evil god.
-Dialogue: 99,0:39:30.10,0:39:33.81,Dialogue,,0,0,0,,Gagoal's civilization was\Nmaterialistic and destructive.
-Dialogue: 99,0:39:33.81,0:39:39.19,Dialogue,,0,0,0,,In contrast, Larusa's was one\Nof peace and harmony with nature.
-Dialogue: 99,0:39:39.19,0:39:44.45,Dialogue,,0,0,0,,Larusa invented a device for travel\Nthrough time and between stars.
-Dialogue: 99,0:39:44.45,0:39:47.87,Dialogue,,0,0,0,,They did it using spiritual forces instead of science.
-Dialogue: 99,0:39:47.87,0:39:52.70,Dialogue,,0,0,0,,Both civilizations succeeded\Nin achieving immortality.
-Dialogue: 99,0:39:52.70,0:39:56.17,Dialogue,,0,0,0,,Gagoal did it by creating devices.
-Dialogue: 99,0:39:56.17,0:40:01.55,Dialogue,,0,0,0,,Larusa did it by coexisting with\Na fluid living organism called Zoruka.
-Dialogue: 99,0:40:01.55,0:40:05.97,Dialogue,,0,0,0,,It is an extremely vigorous\Norganism within their bodies.
-Dialogue: 99,0:40:05.97,0:40:10.51,Dialogue,,0,0,0,,When the two civilizations\Nencountered each other...
-Dialogue: 99,0:40:16.48,0:40:21.90,Dialogue,,0,0,0,,Conflict was inevitable,\Nand a huge galactic war broke out.
-Dialogue: 99,0:40:22.98,0:40:25.15,Dialogue,,0,0,0,,Then five thousand years ago...
-Dialogue: 99,0:40:25.15,0:40:29.91,Dialogue,,0,0,0,,one of Larusa's spaceships\Ncrash-landed on Earth.
-Dialogue: 99,0:40:29.91,0:40:34.29,Dialogue,,0,0,0,,It carried the king of Larusa,\Nwho had been fighting on the front line.
-Dialogue: 99,0:40:37.46,0:40:40.58,Dialogue,,0,0,0,,His name was Verawesaldy!
-Dialogue: 99,0:40:40.58,0:40:42.75,Dialogue,,0,0,0,,{\i1}Verawesaldy!{\i0}
-Dialogue: 99,0:40:42.75,0:40:46.26,Dialogue,,0,0,0,,Verawe became king of the continent of Mu.
-Dialogue: 99,0:40:46.26,0:40:47.80,Dialogue,,0,0,0,,Mu?
-Dialogue: 99,0:40:47.80,0:40:52.81,Dialogue,,0,0,0,,Verawe tried to transplant Zoruka\Ninto the bodies of Mu's people...
-Dialogue: 99,0:40:52.81,0:40:55.10,Dialogue,,0,0,0,,but he failed.
-Dialogue: 99,0:40:55.10,0:41:01.11,Dialogue,,0,0,0,,Finally he found that the\Nbest way to transplant Zoruka...
-Dialogue: 99,0:41:01.11,0:41:04.23,Dialogue,,0,0,0,,was by injecting his saliva...
-Dialogue: 99,0:41:04.23,0:41:07.19,Dialogue,,0,0,0,,into the human body.
-Dialogue: 99,0:41:07.24,0:41:10.82,Dialogue,,0,0,0,,Or in other words, blood-sucking.
-Dialogue: 99,0:41:12.91,0:41:13.87,Dialogue,,0,0,0,,May I ask one question?
-Dialogue: 99,0:41:13.87,0:41:15.29,Dialogue,,0,0,0,,Anything.
-Dialogue: 99,0:41:15.29,0:41:18.58,Dialogue,,0,0,0,,Why did you attack the NASA base?
-Dialogue: 99,0:41:19.21,0:41:24.67,Dialogue,,0,0,0,,It was built to respond to a pulse\Nfrom the Swan Constellation Xll.
-Dialogue: 99,0:41:24.67,0:41:27.09,Dialogue,,0,0,0,,What was your purpose?
-Dialogue: 99,0:41:27.09,0:41:31.64,Dialogue,,0,0,0,,In the Mu era, Verawe tried to\Ncontact the people on his planet.
-Dialogue: 99,0:41:31.64,0:41:35.31,Dialogue,,0,0,0,,He built a tower and sent from it his spiritual pulse.
-Dialogue: 99,0:41:35.31,0:41:39.44,Dialogue,,0,0,0,,It was intercepted by the Gagoals,\Nwho attacked and destroyed Mu.
-Dialogue: 99,0:41:39.44,0:41:44.02,Dialogue,,0,0,0,,The pulse from\NSwan Constellation Xll is a Gagoal trap.
-Dialogue: 99,0:41:44.02,0:41:49.45,Dialogue,,0,0,0,,They are tying to find other\Nliving organisms, such as humans.
-Dialogue: 99,0:41:49.45,0:41:54.45,Dialogue,,0,0,0,,If they discovered Earth, the Gagoals would invade and enslave humans.
-Dialogue: 99,0:41:54.45,0:41:59.12,Dialogue,,0,0,0,,You say you destroyed the base\Nto save Earth from a Gagoal invasion.
-Dialogue: 99,0:41:59.12,0:42:03.17,Dialogue,,0,0,0,,But how is Kiki involved?\NWhat's so special about her?
-Dialogue: 99,0:42:03.17,0:42:05.46,Dialogue,,0,0,0,,Her blood must differ from yours.
-Dialogue: 99,0:42:05.46,0:42:08.92,Dialogue,,0,0,0,,No, Lamia's blood is the key to saving the planet!
-Dialogue: 99,0:42:09.17,0:42:11.80,Dialogue,,0,0,0,,We need it to awaken Verawe.
-Dialogue: 99,0:42:11.80,0:42:16.68,Dialogue,,0,0,0,,She has a vigorous Zoruka in her blood.
-Dialogue: 99,0:42:16.68,0:42:22.02,Dialogue,,0,0,0,,It must be injected into\NVerawe's body to awaken him.
-Dialogue: 99,0:42:22.02,0:42:26.36,Dialogue,,0,0,0,,Only Lamia can awaken our King Verawe.
-Dialogue: 99,0:42:27.73,0:42:31.90,Dialogue,,0,0,0,,I'll cooperate with you,\Nbut only to get her back!
-Dialogue: 99,0:42:50.67,0:42:52.38,Dialogue,,0,0,0,,Shit, it's a trap!
-Dialogue: 99,0:43:20.41,0:43:20.95,Dialogue,,0,0,0,,Now!
-Dialogue: 99,0:44:20.30,0:44:22.81,Dialogue,,0,0,0,,Now it's just up to you!
-Dialogue: 99,0:44:33.82,0:44:35.90,Dialogue,,0,0,0,,Mr. Kuki...
-Dialogue: 99,0:44:38.16,0:44:40.99,Dialogue,,0,0,0,,Bloody Charlie! Where's Kuki?
-Dialogue: 99,0:44:40.99,0:44:43.95,Dialogue,,0,0,0,,She's been sedated.
-Dialogue: 99,0:44:43.95,0:44:48.71,Dialogue,,0,0,0,,Mr. Kuki, I've ordered\Nthe pilot to fly at a low altitude.
-Dialogue: 99,0:44:48.71,0:44:55.05,Dialogue,,0,0,0,,We won't go any higher until\Nyou've been thrown out of this plane.
-Dialogue: 99,0:45:34.59,0:45:35.13,Dialogue,,0,0,0,,Kiki!
-Dialogue: 99,0:45:37.59,0:45:40.72,Dialogue,,0,0,0,,M-Miss Vindaw! Back to your compartment!
-Dialogue: 99,0:45:41.39,0:45:42.55,Dialogue,,0,0,0,,I won't.
-Dialogue: 99,0:45:43.89,0:45:47.81,Dialogue,,0,0,0,,G-Get her! But don't hurt her.\NShe's a precious sample.
-Dialogue: 99,0:45:58.03,0:46:00.53,Dialogue,,0,0,0,,B-Boss! Shoot her! Please!
-Dialogue: 99,0:46:00.53,0:46:02.49,Dialogue,,0,0,0,,Y-You monster!
-Dialogue: 99,0:46:05.62,0:46:07.12,Dialogue,,0,0,0,,You little...
-Dialogue: 99,0:46:19.63,0:46:20.55,Dialogue,,0,0,0,,Kiki...
-Dialogue: 99,0:46:23.18,0:46:24.22,Dialogue,,0,0,0,,Get down!
-Dialogue: 99,0:46:37.82,0:46:39.90,Dialogue,,0,0,0,,Kiki, run!
-Dialogue: 99,0:46:55.83,0:46:57.04,Dialogue,,0,0,0,,Kiki!
-Dialogue: 99,0:47:34.16,0:47:36.21,Dialogue,,0,0,0,,Please come here.
-Dialogue: 99,0:47:30.66,0:47:31.08,Dialogue,,0,0,0,,Kiki...
-Dialogue: 99,0:47:47.80,0:47:50.14,Dialogue,,0,0,0,,Kou, I love you.
-Dialogue: 99,0:48:15.33,0:48:16.71,Dialogue,,0,0,0,,Kiki...
-Dialogue: 99,0:48:21.55,0:48:23.05,Dialogue,,0,0,0,,What happened?
-Dialogue: 99,0:48:24.05,0:48:28.01,Dialogue,,0,0,0,,You were covered in blood and dying.
-Dialogue: 99,0:48:28.01,0:48:32.06,Dialogue,,0,0,0,,I wanted to help you somehow.
-Dialogue: 99,0:48:32.06,0:48:36.43,Dialogue,,0,0,0,,At that moment, I heard a\Nfaint voice in the back of my mind.
-Dialogue: 99,0:48:36.43,0:48:42.19,Dialogue,,0,0,0,,It told me to bite your neck\Nas if I were kissing you...
-Dialogue: 99,0:48:42.19,0:48:45.03,Dialogue,,0,0,0,,and inject my saliva into your body.
-Dialogue: 99,0:48:46.99,0:48:51.58,Dialogue,,0,0,0,,Then you would be saved.
-Dialogue: 99,0:48:52.28,0:48:54.58,Dialogue,,0,0,0,,There were two pilots.
-Dialogue: 99,0:48:54.58,0:48:58.42,Dialogue,,0,0,0,,When our eyes met, they were unable to move.
-Dialogue: 99,0:48:58.42,0:49:00.67,Dialogue,,0,0,0,,Then I realized my power.
-Dialogue: 99,0:49:00.67,0:49:06.55,Dialogue,,0,0,0,,I've got the power to control other people's minds.
-Dialogue: 99,0:49:06.55,0:49:10.43,Dialogue,,0,0,0,,Do you know what's happened to you?
-Dialogue: 99,0:49:10.43,0:49:13.76,Dialogue,,0,0,0,,Not exactly. But I believe it's not a bad thing.
-Dialogue: 99,0:49:13.76,0:49:15.81,Dialogue,,0,0,0,,No, it isn't.
-Dialogue: 99,0:49:15.81,0:49:18.35,Dialogue,,0,0,0,,What are we going to do?
-Dialogue: 99,0:49:18.35,0:49:23.27,Dialogue,,0,0,0,,We've got to go to Transylvania.\NYou've got no choice about that.
-Dialogue: 99,0:49:23.27,0:49:25.78,Dialogue,,0,0,0,,Me? To Transylvania? Why?
-Dialogue: 99,0:49:25.78,0:49:29.03,Dialogue,,0,0,0,,Because your blood can save Earth.
-Dialogue: 99,0:49:30.99,0:49:35.08,Dialogue,,0,0,0,,All right, I'll go, as long as you go with me.
-Dialogue: 99,0:49:36.41,0:49:39.50,Dialogue,,0,0,0,,Of course I will. {\i1}Let it be.{\i0}
-Dialogue: 99,0:49:39.50,0:49:41.79,Dialogue,,0,0,0,,What, did you say something?
-Dialogue: 99,0:49:41.79,0:49:45.46,Dialogue,,0,0,0,,I said, ''Let it be.''
-Dialogue: 0,0:50:03.48,0:50:06.48,Dialogue,,0,0,0,,
+Dialogue: 99,0:44:20.72,0:44:22.10,Dialogue,,0,0,0,,De acum totul depinde de tine!
+Dialogue: 99,0:44:33.93,0:44:35.86,Dialogue,,0,0,0,,Domnule Kuki...
+Dialogue: 99,0:44:38.24,0:44:40.99,Dialogue,,0,0,0,,Sângerosule Charlie! \NUnde este Kiki?
+Dialogue: 99,0:44:40.99,0:44:44.05,Dialogue,,0,0,0,,Am sedat-o, \Niar acum doarme.
+Dialogue: 99,0:44:44.05,0:44:48.73,Dialogue,,0,0,0,,Domnule Kuki, i-am ordonat \Npilotului să zboare la joasă altitudine.
+Dialogue: 99,0:44:48.73,0:44:55.14,Dialogue,,0,0,0,,Și nu vom mai urca până \Nnu te aruncă afară din avion.
+Dialogue: 99,0:45:34.56,0:45:35.17,Dialogue,,0,0,0,,Kiki!
+Dialogue: 99,0:45:37.98,0:45:40.76,Dialogue,,0,0,0,,D-Domnișoară Vindaw! \NÎntoarce-te în compartimentul tău!
+Dialogue: 99,0:45:41.58,0:45:42.59,Dialogue,,0,0,0,,Refuz.
+Dialogue: 99,0:45:43.81,0:45:45.40,Dialogue,,0,0,0,,P-Prindeți-o!
+Dialogue: 99,0:45:45.40,0:45:47.85,Dialogue,,0,0,0,,Dar aveți grijă să nu o răniți. \NE un cobai prețios.
+Dialogue: 99,0:45:58.01,0:46:00.45,Dialogue,,0,0,0,,Ș-Șefu'! Împușcați-o, vă rog!
+Dialogue: 99,0:46:00.45,0:46:02.53,Dialogue,,0,0,0,,E-Este un adevărat monstru!
+Dialogue: 99,0:46:05.85,0:46:07.12,Dialogue,,0,0,0,,Nemernico...
+Dialogue: 99,0:46:19.64,0:46:20.55,Dialogue,,0,0,0,,Kiki...
+Dialogue: 99,0:46:23.18,0:46:24.18,Dialogue,,0,0,0,,La pământ!
+Dialogue: 99,0:46:37.85,0:46:38.36,Dialogue,,0,0,0,,Kiki...
+Dialogue: 99,0:46:38.90,0:46:39.95,Dialogue,,0,0,0,,fugi!
+Dialogue: 99,0:46:55.76,0:46:57.04,Dialogue,,0,0,0,,Kiki!
+Dialogue: 99,0:47:34.23,0:47:35.38,Dialogue,,0,0,0,,Vino aici, te rog.
+Dialogue: 99,0:47:30.64,0:47:31.12,Dialogue,,0,0,0,,Kiki...
+Dialogue: 99,0:47:47.94,0:47:49.55,Dialogue,,0,0,0,,Kou, te iubesc.
+Dialogue: 99,0:48:15.40,0:48:16.47,Dialogue,,0,0,0,,Kiki...
+Dialogue: 99,0:48:21.66,0:48:23.05,Dialogue,,0,0,0,,Ce s-a întâmplat?
+Dialogue: 99,0:48:24.11,0:48:27.51,Dialogue,,0,0,0,,Erai plin de sânge și pe moarte.
+Dialogue: 99,0:48:28.30,0:48:32.38,Dialogue,,0,0,0,,Am vrut să te salvez, \Ncu orice preț.
+Dialogue: 99,0:48:32.38,0:48:36.76,Dialogue,,0,0,0,,Iar în acel moment, am auzit \No voce vagă în capul meu.
+Dialogue: 99,0:48:36.76,0:48:42.23,Dialogue,,0,0,0,,Îmi spunea să te mușc de \Ngât ca și cum te-aș săruta...
+Dialogue: 99,0:48:42.23,0:48:44.29,Dialogue,,0,0,0,,și să-mi las saliva \Nsă-ți intre în corp.
+Dialogue: 99,0:48:46.98,0:48:51.41,Dialogue,,0,0,0,,Doar așa puteai fi salvat.
+Dialogue: 99,0:48:52.38,0:48:54.20,Dialogue,,0,0,0,,Erau doi piloți în cabină.
+Dialogue: 99,0:48:54.20,0:48:58.42,Dialogue,,0,0,0,,Dar când privirile noastre s-au întâlnit, \Nn-au mai putut să se miște.
+Dialogue: 99,0:48:58.85,0:49:00.64,Dialogue,,0,0,0,,Așa mi-am dat \Nseama de puterea mea.
+Dialogue: 99,0:49:00.64,0:49:06.23,Dialogue,,0,0,0,,Pot controla mințile altor oameni.
+Dialogue: 99,0:49:06.79,0:49:09.96,Dialogue,,0,0,0,,Știi ce ți s-a întâmplat?
+Dialogue: 99,0:49:10.55,0:49:13.85,Dialogue,,0,0,0,,Nu chiar. Dar nu \Ncred că e ceva rău.
+Dialogue: 99,0:49:13.85,0:49:15.84,Dialogue,,0,0,0,,Nu, nu este.
+Dialogue: 99,0:49:15.84,0:49:18.71,Dialogue,,0,0,0,,Ce vom face acum?
+Dialogue: 99,0:49:18.71,0:49:23.38,Dialogue,,0,0,0,,Trebuie să mergem în Transilvania. \NȘi nu prea ai de ales în această privință.
+Dialogue: 99,0:49:23.38,0:49:25.78,Dialogue,,0,0,0,,Ce? În Transilvania? De ce?
+Dialogue: 99,0:49:26.07,0:49:29.03,Dialogue,,0,0,0,,Deoarece sângele tău \Npoate salva Pământul.
+Dialogue: 99,0:49:31.11,0:49:34.76,Dialogue,,0,0,0,,Bine, voi merge, \Natât timp cât vei veni și tu.
+Dialogue: 99,0:49:36.49,0:49:39.50,Dialogue,,0,0,0,,Desigur. Așa să fie.
+Dialogue: 99,0:49:39.50,0:49:41.87,Dialogue,,0,0,0,,Poți să repeți?
+Dialogue: 99,0:49:41.87,0:49:45.71,Dialogue,,0,0,0,,Am spus că vom \Nmerge împreună.
+Dialogue: 0,0:00:11.28,0:00:16.50,DedzuyaSigns,,0,0,0,,{\an2\pos(740,860)\fnLibre Franklin Medium\c&HEDC1A3&\blur0.9\fad(750,750)}St{\c&HEEC2A4&}a{\c&HEEC3A4&}t{\c&HEFC3A5&}e{\c&HF0C4A6&}l{\c&HF0C5A6&}e {\c&HF1C6A7&}U{\c&HF2C7A8&}n{\c&HF3C8A9&}it{\c&HF4C9AA&}e {\c&HF5CBAB&}a{\c&HF6CBAC&}l{\c&HF6CCAC&}e {\c&HF8CEAE&}A{\c&HF8CDAC&}m{\c&HF8CCAA&}e{\c&HF8CBA8&}r{\c&HF8CAA7&}i{\c&HF7CAA8&}c{\c&HF6CAA9&}i{\c&HF5CAAA&}i{\c&HF4CBAB&}, {\c&HF3CBAD&}D{\c&HF2CCAE&}e{\c&HF1CCAF&}ș{\c&HF0CCB0&}e{\c&HEFCCB1&}r{\c&HEFCDB2&}t{\c&HEECDB3&}u{\c&HEDCDB4&}l {\c&HEBCEB6&}A{\c&HEBCEB7&}r{\c&HEACEB8&}i{\c&HE9CFB9&}z{\c&HE8CFBA&}o{\c&HE7CFBB&}n{\c&HE7D0BC&}a
+Dialogue: 1,0:01:53.68,0:02:06.86,DedzuyaSigns,,0,0,0,,{\an7\pos(740,540)\c&H030402&\blur1\p1}m -740 -540 l 700 -540 700 540 -740 540
+Dialogue: 3,0:01:53.68,0:01:56.89,DedzuyaSigns,blue,0,0,0,,{\move(740,1280,740,540,0,2640)\fscx1250\fscy1500\frx10\fnMonda\b1\c&HE67400&\blur10\q2\t(2660,2660,\c&HFDFFE5&)\t(0,2660,\blur4)\t(0,2640,1.5\fscx250\fscy500)}Războiul vampirilor
+Dialogue: 2,0:01:56.35,0:01:56.89,DedzuyaSigns,blue outline,0,0,0,,{\pos(740,540)\fscx250\fscy500\frx10\fnMonda\b1\bord10\xshad0.001\4c&HFFEE84&\alpha&HFF&\4a&H00&\blur60\t(\bord1\blur5)\ko0}Războiul vampirilor
+Dialogue: 2,0:01:56.89,0:02:06.86,DedzuyaSigns,red,0,0,0,,{\pos(742,542)\fscx250\fscy500\frx10\fnMonda\b1\c&H010142&\blur1.5\fad(0,2500)\iclip(m 197.17 634.96 l 245.12 470.81 279.27 470.81 b 286.28 470.81 291.22 472.73 294.07 476.43 296.92 480.22 298.24 485.47 297.96 492.27 297.7 499.21 296.33 507.37 293.93 516.75 292.25 523.27 290.39 529.47 288.31 535.18 286.18 541 283.68 546.17 280.75 550.66 277.79 555.26 274.29 558.86 270.18 561.61 l 267.64 634.96 249.51 634.96 252.93 566.49 234 566.49 214.64 634.96 197.17 634.96 m 240.69 542.85 l 261.09 542.85 b 263.9 542.85 266.4 541.69 268.44 539.46 270.52 537.24 272.32 534.26 273.82 530.53 275.35 526.82 276.72 522.67 277.92 518.17 279.05 513.91 279.92 509.74 280.5 505.82 281.08 501.92 281.07 498.69 280.4 496.2 279.73 493.73 278.09 492.49 275.39 492.49 l 254.92 492.49 240.69 542.85 m 297.47 637.77 b 293.85 637.77 291.03 636.32 288.98 633.42 286.99 630.45 285.82 626.39 285.61 621.09 285.36 615.81 286.12 609.65 287.86 602.63 289.34 596.65 291.23 591.43 293.56 586.89 295.85 582.29 299.03 578.12 303.08 574.28 307.14 570.46 312.48 566.73 319.08 563.1 322.76 561.05 325.74 559.25 328.19 557.52 330.6 555.8 332.56 553.93 333.97 551.9 335.41 549.88 336.45 547.56 337.09 544.78 337.81 541.62 338.06 539.01 337.92 536.86 337.77 534.8 337.13 533.2 336.01 532.13 334.9 531.07 333.18 530.61 330.95 530.53 328.41 530.61 326.32 531.22 324.7 532.51 323.07 533.81 321.7 535.64 320.63 538.01 319.57 540.31 318.68 543.08 317.94 546.17 l 316.83 550.81 302.5 550.81 303.38 547.25 b 306.21 535.79 310.38 526.74 315.83 520.12 321.25 513.46 327.99 510.19 336 510.19 341.91 510.19 346.24 511.75 348.93 514.95 351.68 518.17 353.14 522.67 353.35 528.56 353.55 534.49 352.79 541.54 351 549.65 l 340.36 598.12 b 339.09 603.87 338.62 607.66 338.93 609.41 339.26 611.23 340.42 612.06 342.33 612.06 l 336.52 635.98 333.15 635.98 b 328.75 635.98 325.62 634.7 323.77 632.15 321.9 629.69 321.02 625.8 321.06 620.58 319.23 623.61 317.06 626.47 314.58 629.09 312.08 631.73 309.38 633.85 306.51 635.39 303.58 637.01 300.6 637.77 297.47 637.77 l 297.47 637.77 m 307.97 615.89 b 309.27 615.89 310.85 615.4 312.71 614.39 314.57 613.4 316.5 611.89 318.44 609.99 320.44 608 322.28 605.44 323.95 602.38 l 331.12 570.93 b 329.71 572.6 327.66 574.44 324.97 576.43 322.22 578.52 319.37 580.44 316.33 582.37 312.34 584.87 309.43 587.7 307.61 590.78 305.81 593.95 304.44 597.3 303.6 600.83 302.38 605.93 302.2 609.74 303.1 612.23 303.99 614.64 305.61 615.89 307.97 615.89 l 307.97 615.89 m 339.98 493.14 b 336.56 493.14 333.78 491.91 331.57 489.37 329.4 486.91 328.14 483.02 327.78 477.65 327.45 472.37 328.3 465.51 330.33 457.17 l 339.48 457.17 b 338.21 462.49 337.96 466.85 338.72 470.1 339.47 473.44 341.28 475.15 344.19 475.07 347.07 475.15 349.68 473.44 351.99 470.1 354.27 466.85 356.05 462.49 357.26 457.17 l 366.41 457.17 b 364.55 465.51 362.2 472.37 359.41 477.65 356.58 483.02 353.47 486.91 350.15 489.37 346.8 491.91 343.44 493.14 339.98 493.14 l 339.98 493.14 m 352.71 614.81 l 395.6 528.41 396.29 531.22 370.89 531.22 374.81 512.64 413.49 512.64 410.17 530.23 368.14 616.73 367.42 613.89 394.12 613.89 390.15 634.96 348.46 634.96 352.71 614.81 m 433.67 637.77 b 430.21 637.77 427.31 636.66 424.89 634.45 422.5 632.32 420.55 629.86 418.98 627.06 l 416.01 634.96 405.03 634.96 435.41 466.78 449.96 466.78 441.45 516.22 b 443.59 514.36 445.75 512.94 447.97 511.83 450.23 510.71 452.58 510.19 455.08 510.19 460.75 510.19 465.05 511.9 467.9 515.25 470.75 518.69 472.53 523.2 473.13 528.87 473.74 534.57 473.53 540.77 472.52 547.48 l 465.21 595.66 b 463.96 603.95 461.85 611.15 458.85 617.48 455.84 623.78 452.17 628.76 447.87 632.32 443.55 635.98 438.82 637.77 433.67 637.77 l 433.67 637.77 m 434.87 614.73 b 438.29 614.73 441.3 613.23 443.96 610.32 446.58 607.42 448.43 602.72 449.44 596.4 l 457.36 546.94 b 458.31 541 458.08 536.86 456.69 534.34 455.31 531.83 452.95 530.61 449.59 530.53 446.9 530.61 444.49 531.3 442.33 532.82 440.18 534.26 438.75 535.33 438.05 536.02 l 425.49 608.99 b 426.4 610.82 427.61 612.23 429.23 613.23 430.85 614.23 432.72 614.73 434.87 614.73 l 434.87 614.73 m 500.87 637.77 b 494.24 637.77 489.12 636.07 485.61 632.57 482.06 629.18 479.84 624.28 478.93 618.07 478.03 611.81 478.19 604.53 479.39 596.16 l 486.31 548.02 b 487.48 539.92 489.51 533.04 492.33 527.43 495.17 521.84 498.7 517.57 502.93 514.58 507.17 511.6 511.97 510.19 517.34 510.19 522.71 510.19 527.14 511.6 530.58 514.58 534.03 517.57 536.45 521.84 537.85 527.43 539.26 533.04 539.52 539.92 538.6 548.02 l 533.09 596.16 b 532.14 604.44 530.46 611.73 528.03 617.98 525.58 624.28 522.18 629.18 517.8 632.57 513.39 636.07 507.74 637.77 500.87 637.77 l 500.87 637.77 m 503.81 614.97 b 507.19 614.97 510.08 613.64 512.47 611.07 514.86 608.5 516.46 604.03 517.26 597.55 l 523.51 546.71 b 524.25 540.69 523.8 536.48 522.22 534.11 520.61 531.75 518.12 530.61 514.71 530.53 511.44 530.61 508.69 531.75 506.39 534.11 504.13 536.48 502.59 540.69 501.77 546.71 l 494.9 597.55 b 494.02 604.03 494.35 608.5 495.96 611.07 497.56 613.64 500.15 614.97 503.81 614.97 l 503.81 614.97 m 556.24 512.64 l 571.15 512.64 559.16 634.96 543.21 634.96 556.24 512.64 m 558.14 494.09 l 561.04 466.92 575.7 466.92 573.04 494.09 558.14 494.09 m 594.78 637.77 b 590.75 637.77 587.39 636.07 584.75 632.74 582.12 629.44 580.26 624.96 579.16 619.24 578.12 613.56 577.87 607.25 578.5 600.17 l 586.32 512.64 601.3 512.64 594.65 595.01 b 594.31 599.35 594.54 602.88 595.43 605.52 596.27 608.16 597.49 610.07 599.03 611.23 600.55 612.48 602.13 613.06 603.76 613.06 605.71 613.06 607.67 612.39 609.68 610.98 611.64 609.65 613.37 607.5 614.83 604.61 616.28 601.73 617.18 597.96 617.51 593.22 l 623.01 512.64 637.95 512.64 630.65 634.96 615.6 634.96 616.08 620.67 b 614.49 626.05 611.62 630.28 607.55 633.25 603.42 636.24 599.19 637.77 594.78 637.77 l 594.78 637.77 m 651.81 592.89 l 658.04 466.92 672.59 466.92 667.46 592.4 b 667.27 597.06 667.44 600.74 668.01 603.7 668.58 606.59 669.63 608.75 671.2 610.07 672.77 611.4 674.98 612.06 677.78 612.06 l 679.77 612.06 677.71 636.41 671.01 636.41 b 666.32 636.41 662.47 635.04 659.43 632.15 656.4 629.35 654.2 624.7 652.91 618.32 651.64 611.89 651.28 603.46 651.81 592.89 l 651.81 592.89 m 715.9 512.64 l 730.76 512.64 745.75 608.16 744.21 608.16 758.65 512.64 772.75 512.64 753.53 634.96 736.51 634.96 715.9 512.64 m 801.89 637.77 b 798.26 637.77 795.05 636.32 792.22 633.42 789.43 630.45 787.16 626.39 785.52 621.09 783.85 615.81 782.94 609.65 782.78 602.63 782.65 596.65 783.14 591.43 784.24 586.89 785.29 582.29 787.34 578.12 790.35 574.28 793.38 570.46 797.71 566.73 803.33 563.1 806.45 561.05 808.95 559.25 810.94 557.52 812.88 555.8 814.34 553.93 815.2 551.9 816.1 549.88 816.51 547.56 816.39 544.78 816.26 541.62 815.8 539.01 815.09 536.86 814.38 534.8 813.3 533.2 811.9 532.13 810.5 531.07 808.66 530.61 806.4 530.53 803.88 530.61 801.96 531.22 800.69 532.51 799.41 533.81 798.54 535.64 798.11 538.01 797.67 540.31 797.52 543.08 797.62 546.17 l 797.77 550.81 783.44 550.81 783.35 547.25 b 783.09 535.79 784.81 526.74 788.47 520.12 792.1 513.46 797.95 510.19 805.97 510.19 811.87 510.19 816.62 511.75 820.18 514.95 823.79 518.17 826.48 522.67 828.28 528.56 830.08 534.49 831.22 541.54 831.62 549.65 l 834.06 598.12 b 834.35 603.87 834.91 607.66 835.69 609.41 836.51 611.23 837.89 612.06 839.8 612.06 l 840.45 635.98 837.08 635.98 b 832.68 635.98 829.21 634.7 826.66 632.15 824.13 629.69 822.2 625.8 820.84 620.58 819.82 623.61 818.43 626.47 816.65 629.09 814.87 631.73 812.73 633.85 810.28 635.39 807.79 637.01 805.01 637.77 801.89 637.77 l 801.89 637.77 m 806.47 615.89 b 807.78 615.89 809.23 615.4 810.81 614.39 812.4 613.4 813.93 611.89 815.35 609.99 816.82 608 817.96 605.44 818.81 602.38 l 817.49 570.93 b 816.53 572.6 814.97 574.44 812.82 576.43 810.63 578.52 808.31 580.44 805.78 582.37 802.47 584.87 800.32 587.7 799.34 590.78 798.39 593.95 797.93 597.3 798.04 600.83 798.2 605.93 799.04 609.74 800.62 612.23 802.16 614.64 804.12 615.89 806.47 615.89 l 806.47 615.89 m 847.97 512.64 l 862.91 512.64 863.62 522.9 b 864.12 521.69 865.05 520.04 866.41 518.09 867.77 516.07 869.56 514.28 871.86 512.64 874.12 511.01 876.9 510.19 880.16 510.19 883.96 510.19 887.31 511.3 890.26 513.54 893.19 515.85 895.66 519.44 897.61 524.41 899.4 520.19 901.74 516.75 904.62 514.13 907.52 511.46 911.27 510.19 915.91 510.19 919.71 510.19 923.11 511.53 926.19 514.21 929.29 516.89 931.9 520.72 933.98 525.61 936.11 530.53 937.52 536.25 938.25 542.93 l 948.44 634.96 932.45 634.96 923.41 546.47 b 922.78 540.23 921.54 536.17 919.69 534.42 917.84 532.59 915.73 531.68 913.4 531.68 911.61 531.68 909.84 532.28 908.05 533.42 906.26 534.64 904.79 536.48 903.65 538.85 902.5 541.31 902.03 544.23 902.19 547.79 l 910.04 634.96 894.05 634.96 886.84 546.47 b 886.33 540.23 885.1 536.17 883.17 534.42 881.24 532.59 879.11 531.68 876.74 531.68 874.91 531.68 873.09 532.28 871.25 533.58 869.43 534.87 867.94 536.79 866.79 539.31 865.6 541.85 865.16 545.08 865.44 549.03 l 871.4 634.96 855.41 634.96 847.97 512.64 m 973.01 686.36 l 952.08 512.64 962.53 512.64 964.93 520.12 b 966.55 517.34 968.59 514.95 971.14 513.02 973.66 511.16 976.68 510.19 980.17 510.19 987.07 510.19 992.96 513.54 997.84 520.34 1002.75 527.2 1006.05 536.33 1007.76 547.71 l 1014.98 596.07 b 1016.05 603.21 1016.17 609.99 1015.28 616.31 1014.39 622.68 1012.32 627.83 1009.08 631.81 1005.83 635.81 1001.21 637.77 995.24 637.77 992.73 637.77 990.4 637.35 988.3 636.41 986.17 635.47 984.24 634.28 982.55 632.92 l 989.45 686.36 973.01 686.36 m 990.8 614.97 b 994.42 614.97 996.98 613.48 998.5 610.65 1000.05 607.83 1000.32 603.13 999.42 596.73 l 992.45 547.25 b 991.61 541.31 990.11 537.01 987.95 534.42 985.77 531.83 983.12 530.61 979.92 530.53 978.34 530.61 976.91 530.91 975.57 531.68 974.26 532.36 973.18 533.27 972.28 534.42 971.37 535.48 970.7 536.63 970.26 537.78 l 979.5 609.32 b 980.65 610.65 982.19 611.89 984.09 613.06 986 614.31 988.28 614.97 990.8 614.97 l 990.8 614.97 m 1016.15 512.64 l 1031.06 512.64 1051.34 634.96 1035.39 634.96 1016.15 512.64 m 1013.16 494.09 l 1008.89 466.92 1023.55 466.92 1028.06 494.09 1013.16 494.09 m 1046.69 512.64 l 1061.64 512.64 1064.15 526.37 b 1064.49 523.35 1065.53 520.64 1067.34 518.32 1069.14 516 1071.34 514.21 1073.93 512.86 1076.53 511.6 1079.28 510.93 1082.12 510.93 l 1086.67 535.79 b 1084.77 536.02 1082.75 536.48 1080.64 537.24 1078.51 537.93 1076.52 538.93 1074.64 540.16 1072.78 541.46 1071.31 543 1070.15 544.78 1069.04 546.63 1068.58 548.8 1068.69 551.13 l 1084.07 634.96 1068.08 634.96 1046.69 512.64 m 1090.37 512.64 l 1105.28 512.64 1130.77 634.96 1114.82 634.96 1090.37 512.64 m 1086.59 494.09 l 1081.16 466.92 1095.82 466.92 1101.48 494.09 1086.59 494.09 m 1138.6 592.89 l 1111.19 466.92 1125.75 466.92 1154.12 592.4 b 1155.17 597.06 1156.33 600.74 1157.68 603.7 1159.03 606.59 1160.65 608.75 1162.58 610.07 1164.5 611.4 1166.89 612.06 1169.69 612.06 l 1171.68 612.06 1176.12 636.41 1169.42 636.41 b 1164.73 636.41 1160.51 635.04 1156.7 632.15 1152.92 629.35 1149.48 624.7 1146.49 618.32 1143.5 611.89 1140.9 603.46 1138.6 592.89 l 1138.6 592.89 m 1215.14 637.77 b 1208.51 637.77 1202.74 636.07 1197.9 632.57 1193.05 629.18 1188.96 624.28 1185.67 618.07 1182.38 611.81 1179.75 604.53 1177.75 596.16 l 1166.27 548.02 b 1164.34 539.92 1163.74 533.04 1164.42 527.43 1165.12 521.84 1167.02 517.57 1170.1 514.58 1173.21 511.6 1177.46 510.19 1182.83 510.19 1188.2 510.19 1193.17 511.6 1197.75 514.58 1202.34 517.57 1206.4 521.84 1209.94 527.43 1213.49 533.04 1216.39 539.92 1218.56 548.02 l 1231.45 596.16 b 1233.68 604.44 1234.78 611.73 1234.74 617.98 1234.7 624.28 1233.17 629.18 1230.09 632.57 1227.01 636.07 1222.02 637.77 1215.14 637.77 l 1215.14 637.77 m 1209.37 614.97 b 1212.75 614.97 1215.13 613.64 1216.54 611.07 1217.94 608.5 1217.84 604.03 1216.16 597.55 l 1202.97 546.71 b 1201.41 540.69 1199.34 536.48 1196.86 534.11 1194.35 531.75 1191.42 530.61 1187.98 530.53 1184.74 530.61 1182.43 531.75 1181.03 534.11 1179.68 536.48 1179.74 540.69 1181.23 546.71 l 1193.8 597.55 b 1195.4 604.03 1197.43 608.5 1200.02 611.07 1202.61 613.64 1205.71 614.97 1209.37 614.97 l 1209.37 614.97 m 1224.67 512.64 l 1239.62 512.64 1243.53 526.37 b 1243.56 523.35 1244.33 520.64 1245.9 518.32 1247.46 516 1249.48 514.21 1251.93 512.86 1254.4 511.6 1257.09 510.93 1259.93 510.93 l 1267.01 535.79 b 1265.13 536.02 1263.17 536.48 1261.13 537.24 1259.07 537.93 1257.18 538.93 1255.43 540.16 1253.7 541.46 1252.38 543 1251.41 544.78 1250.49 546.63 1250.25 548.8 1250.6 551.13 l 1274.54 634.96 1258.55 634.96 1224.67 512.64)}Războiul vampirilor
+Dialogue: 3,0:01:56.89,0:02:06.86,DedzuyaSigns,dark shadow,0,0,0,,{\pos(740,540)\fscx250\fscy500\frx10\fnMonda\b1\c&H0007A8&\blur1.5\fad(0,2500)}Războiul vampirilor
+Dialogue: 4,0:01:56.85,0:01:57.68,DedzuyaSigns,white highlight,0,0,0,,{\pos(740,540)\fscx250\fscy500\frx10\fnMonda\b1\c&HFCE6FD&\blur2\clip(60,300,160,800)\t(\clip(1320,300,1420,800))}Războiul vampirilor
+Dialogue: 1,0:01:58.77,0:02:06.86,DedzuyaSigns,orange shadow,0,0,0,,{\move(740,540,752,552,0,1000)\fscx250\fscy500\frx10\fnMonda\b1\c&H0166DC&\blur1.5\fad(0,2500)\iclip(m 197.17 634.96 l 245.12 470.81 279.27 470.81 b 286.28 470.81 291.22 472.73 294.07 476.43 296.92 480.22 298.24 485.47 297.96 492.27 297.7 499.21 296.33 507.37 293.93 516.75 292.25 523.27 290.39 529.47 288.31 535.18 286.18 541 283.68 546.17 280.75 550.66 277.79 555.26 274.29 558.86 270.18 561.61 l 267.64 634.96 249.51 634.96 252.93 566.49 234 566.49 214.64 634.96 197.17 634.96 m 240.69 542.85 l 261.09 542.85 b 263.9 542.85 266.4 541.69 268.44 539.46 270.52 537.24 272.32 534.26 273.82 530.53 275.35 526.82 276.72 522.67 277.92 518.17 279.05 513.91 279.92 509.74 280.5 505.82 281.08 501.92 281.07 498.69 280.4 496.2 279.73 493.73 278.09 492.49 275.39 492.49 l 254.92 492.49 240.69 542.85 m 297.47 637.77 b 293.85 637.77 291.03 636.32 288.98 633.42 286.99 630.45 285.82 626.39 285.61 621.09 285.36 615.81 286.12 609.65 287.86 602.63 289.34 596.65 291.23 591.43 293.56 586.89 295.85 582.29 299.03 578.12 303.08 574.28 307.14 570.46 312.48 566.73 319.08 563.1 322.76 561.05 325.74 559.25 328.19 557.52 330.6 555.8 332.56 553.93 333.97 551.9 335.41 549.88 336.45 547.56 337.09 544.78 337.81 541.62 338.06 539.01 337.92 536.86 337.77 534.8 337.13 533.2 336.01 532.13 334.9 531.07 333.18 530.61 330.95 530.53 328.41 530.61 326.32 531.22 324.7 532.51 323.07 533.81 321.7 535.64 320.63 538.01 319.57 540.31 318.68 543.08 317.94 546.17 l 316.83 550.81 302.5 550.81 303.38 547.25 b 306.21 535.79 310.38 526.74 315.83 520.12 321.25 513.46 327.99 510.19 336 510.19 341.91 510.19 346.24 511.75 348.93 514.95 351.68 518.17 353.14 522.67 353.35 528.56 353.55 534.49 352.79 541.54 351 549.65 l 340.36 598.12 b 339.09 603.87 338.62 607.66 338.93 609.41 339.26 611.23 340.42 612.06 342.33 612.06 l 336.52 635.98 333.15 635.98 b 328.75 635.98 325.62 634.7 323.77 632.15 321.9 629.69 321.02 625.8 321.06 620.58 319.23 623.61 317.06 626.47 314.58 629.09 312.08 631.73 309.38 633.85 306.51 635.39 303.58 637.01 300.6 637.77 297.47 637.77 l 297.47 637.77 m 307.97 615.89 b 309.27 615.89 310.85 615.4 312.71 614.39 314.57 613.4 316.5 611.89 318.44 609.99 320.44 608 322.28 605.44 323.95 602.38 l 331.12 570.93 b 329.71 572.6 327.66 574.44 324.97 576.43 322.22 578.52 319.37 580.44 316.33 582.37 312.34 584.87 309.43 587.7 307.61 590.78 305.81 593.95 304.44 597.3 303.6 600.83 302.38 605.93 302.2 609.74 303.1 612.23 303.99 614.64 305.61 615.89 307.97 615.89 l 307.97 615.89 m 339.98 493.14 b 336.56 493.14 333.78 491.91 331.57 489.37 329.4 486.91 328.14 483.02 327.78 477.65 327.45 472.37 328.3 465.51 330.33 457.17 l 339.48 457.17 b 338.21 462.49 337.96 466.85 338.72 470.1 339.47 473.44 341.28 475.15 344.19 475.07 347.07 475.15 349.68 473.44 351.99 470.1 354.27 466.85 356.05 462.49 357.26 457.17 l 366.41 457.17 b 364.55 465.51 362.2 472.37 359.41 477.65 356.58 483.02 353.47 486.91 350.15 489.37 346.8 491.91 343.44 493.14 339.98 493.14 l 339.98 493.14 m 352.71 614.81 l 395.6 528.41 396.29 531.22 370.89 531.22 374.81 512.64 413.49 512.64 410.17 530.23 368.14 616.73 367.42 613.89 394.12 613.89 390.15 634.96 348.46 634.96 352.71 614.81 m 433.67 637.77 b 430.21 637.77 427.31 636.66 424.89 634.45 422.5 632.32 420.55 629.86 418.98 627.06 l 416.01 634.96 405.03 634.96 435.41 466.78 449.96 466.78 441.45 516.22 b 443.59 514.36 445.75 512.94 447.97 511.83 450.23 510.71 452.58 510.19 455.08 510.19 460.75 510.19 465.05 511.9 467.9 515.25 470.75 518.69 472.53 523.2 473.13 528.87 473.74 534.57 473.53 540.77 472.52 547.48 l 465.21 595.66 b 463.96 603.95 461.85 611.15 458.85 617.48 455.84 623.78 452.17 628.76 447.87 632.32 443.55 635.98 438.82 637.77 433.67 637.77 l 433.67 637.77 m 434.87 614.73 b 438.29 614.73 441.3 613.23 443.96 610.32 446.58 607.42 448.43 602.72 449.44 596.4 l 457.36 546.94 b 458.31 541 458.08 536.86 456.69 534.34 455.31 531.83 452.95 530.61 449.59 530.53 446.9 530.61 444.49 531.3 442.33 532.82 440.18 534.26 438.75 535.33 438.05 536.02 l 425.49 608.99 b 426.4 610.82 427.61 612.23 429.23 613.23 430.85 614.23 432.72 614.73 434.87 614.73 l 434.87 614.73 m 500.87 637.77 b 494.24 637.77 489.12 636.07 485.61 632.57 482.06 629.18 479.84 624.28 478.93 618.07 478.03 611.81 478.19 604.53 479.39 596.16 l 486.31 548.02 b 487.48 539.92 489.51 533.04 492.33 527.43 495.17 521.84 498.7 517.57 502.93 514.58 507.17 511.6 511.97 510.19 517.34 510.19 522.71 510.19 527.14 511.6 530.58 514.58 534.03 517.57 536.45 521.84 537.85 527.43 539.26 533.04 539.52 539.92 538.6 548.02 l 533.09 596.16 b 532.14 604.44 530.46 611.73 528.03 617.98 525.58 624.28 522.18 629.18 517.8 632.57 513.39 636.07 507.74 637.77 500.87 637.77 l 500.87 637.77 m 503.81 614.97 b 507.19 614.97 510.08 613.64 512.47 611.07 514.86 608.5 516.46 604.03 517.26 597.55 l 523.51 546.71 b 524.25 540.69 523.8 536.48 522.22 534.11 520.61 531.75 518.12 530.61 514.71 530.53 511.44 530.61 508.69 531.75 506.39 534.11 504.13 536.48 502.59 540.69 501.77 546.71 l 494.9 597.55 b 494.02 604.03 494.35 608.5 495.96 611.07 497.56 613.64 500.15 614.97 503.81 614.97 l 503.81 614.97 m 556.24 512.64 l 571.15 512.64 559.16 634.96 543.21 634.96 556.24 512.64 m 558.14 494.09 l 561.04 466.92 575.7 466.92 573.04 494.09 558.14 494.09 m 594.78 637.77 b 590.75 637.77 587.39 636.07 584.75 632.74 582.12 629.44 580.26 624.96 579.16 619.24 578.12 613.56 577.87 607.25 578.5 600.17 l 586.32 512.64 601.3 512.64 594.65 595.01 b 594.31 599.35 594.54 602.88 595.43 605.52 596.27 608.16 597.49 610.07 599.03 611.23 600.55 612.48 602.13 613.06 603.76 613.06 605.71 613.06 607.67 612.39 609.68 610.98 611.64 609.65 613.37 607.5 614.83 604.61 616.28 601.73 617.18 597.96 617.51 593.22 l 623.01 512.64 637.95 512.64 630.65 634.96 615.6 634.96 616.08 620.67 b 614.49 626.05 611.62 630.28 607.55 633.25 603.42 636.24 599.19 637.77 594.78 637.77 l 594.78 637.77 m 651.81 592.89 l 658.04 466.92 672.59 466.92 667.46 592.4 b 667.27 597.06 667.44 600.74 668.01 603.7 668.58 606.59 669.63 608.75 671.2 610.07 672.77 611.4 674.98 612.06 677.78 612.06 l 679.77 612.06 677.71 636.41 671.01 636.41 b 666.32 636.41 662.47 635.04 659.43 632.15 656.4 629.35 654.2 624.7 652.91 618.32 651.64 611.89 651.28 603.46 651.81 592.89 l 651.81 592.89 m 715.9 512.64 l 730.76 512.64 745.75 608.16 744.21 608.16 758.65 512.64 772.75 512.64 753.53 634.96 736.51 634.96 715.9 512.64 m 801.89 637.77 b 798.26 637.77 795.05 636.32 792.22 633.42 789.43 630.45 787.16 626.39 785.52 621.09 783.85 615.81 782.94 609.65 782.78 602.63 782.65 596.65 783.14 591.43 784.24 586.89 785.29 582.29 787.34 578.12 790.35 574.28 793.38 570.46 797.71 566.73 803.33 563.1 806.45 561.05 808.95 559.25 810.94 557.52 812.88 555.8 814.34 553.93 815.2 551.9 816.1 549.88 816.51 547.56 816.39 544.78 816.26 541.62 815.8 539.01 815.09 536.86 814.38 534.8 813.3 533.2 811.9 532.13 810.5 531.07 808.66 530.61 806.4 530.53 803.88 530.61 801.96 531.22 800.69 532.51 799.41 533.81 798.54 535.64 798.11 538.01 797.67 540.31 797.52 543.08 797.62 546.17 l 797.77 550.81 783.44 550.81 783.35 547.25 b 783.09 535.79 784.81 526.74 788.47 520.12 792.1 513.46 797.95 510.19 805.97 510.19 811.87 510.19 816.62 511.75 820.18 514.95 823.79 518.17 826.48 522.67 828.28 528.56 830.08 534.49 831.22 541.54 831.62 549.65 l 834.06 598.12 b 834.35 603.87 834.91 607.66 835.69 609.41 836.51 611.23 837.89 612.06 839.8 612.06 l 840.45 635.98 837.08 635.98 b 832.68 635.98 829.21 634.7 826.66 632.15 824.13 629.69 822.2 625.8 820.84 620.58 819.82 623.61 818.43 626.47 816.65 629.09 814.87 631.73 812.73 633.85 810.28 635.39 807.79 637.01 805.01 637.77 801.89 637.77 l 801.89 637.77 m 806.47 615.89 b 807.78 615.89 809.23 615.4 810.81 614.39 812.4 613.4 813.93 611.89 815.35 609.99 816.82 608 817.96 605.44 818.81 602.38 l 817.49 570.93 b 816.53 572.6 814.97 574.44 812.82 576.43 810.63 578.52 808.31 580.44 805.78 582.37 802.47 584.87 800.32 587.7 799.34 590.78 798.39 593.95 797.93 597.3 798.04 600.83 798.2 605.93 799.04 609.74 800.62 612.23 802.16 614.64 804.12 615.89 806.47 615.89 l 806.47 615.89 m 847.97 512.64 l 862.91 512.64 863.62 522.9 b 864.12 521.69 865.05 520.04 866.41 518.09 867.77 516.07 869.56 514.28 871.86 512.64 874.12 511.01 876.9 510.19 880.16 510.19 883.96 510.19 887.31 511.3 890.26 513.54 893.19 515.85 895.66 519.44 897.61 524.41 899.4 520.19 901.74 516.75 904.62 514.13 907.52 511.46 911.27 510.19 915.91 510.19 919.71 510.19 923.11 511.53 926.19 514.21 929.29 516.89 931.9 520.72 933.98 525.61 936.11 530.53 937.52 536.25 938.25 542.93 l 948.44 634.96 932.45 634.96 923.41 546.47 b 922.78 540.23 921.54 536.17 919.69 534.42 917.84 532.59 915.73 531.68 913.4 531.68 911.61 531.68 909.84 532.28 908.05 533.42 906.26 534.64 904.79 536.48 903.65 538.85 902.5 541.31 902.03 544.23 902.19 547.79 l 910.04 634.96 894.05 634.96 886.84 546.47 b 886.33 540.23 885.1 536.17 883.17 534.42 881.24 532.59 879.11 531.68 876.74 531.68 874.91 531.68 873.09 532.28 871.25 533.58 869.43 534.87 867.94 536.79 866.79 539.31 865.6 541.85 865.16 545.08 865.44 549.03 l 871.4 634.96 855.41 634.96 847.97 512.64 m 973.01 686.36 l 952.08 512.64 962.53 512.64 964.93 520.12 b 966.55 517.34 968.59 514.95 971.14 513.02 973.66 511.16 976.68 510.19 980.17 510.19 987.07 510.19 992.96 513.54 997.84 520.34 1002.75 527.2 1006.05 536.33 1007.76 547.71 l 1014.98 596.07 b 1016.05 603.21 1016.17 609.99 1015.28 616.31 1014.39 622.68 1012.32 627.83 1009.08 631.81 1005.83 635.81 1001.21 637.77 995.24 637.77 992.73 637.77 990.4 637.35 988.3 636.41 986.17 635.47 984.24 634.28 982.55 632.92 l 989.45 686.36 973.01 686.36 m 990.8 614.97 b 994.42 614.97 996.98 613.48 998.5 610.65 1000.05 607.83 1000.32 603.13 999.42 596.73 l 992.45 547.25 b 991.61 541.31 990.11 537.01 987.95 534.42 985.77 531.83 983.12 530.61 979.92 530.53 978.34 530.61 976.91 530.91 975.57 531.68 974.26 532.36 973.18 533.27 972.28 534.42 971.37 535.48 970.7 536.63 970.26 537.78 l 979.5 609.32 b 980.65 610.65 982.19 611.89 984.09 613.06 986 614.31 988.28 614.97 990.8 614.97 l 990.8 614.97 m 1016.15 512.64 l 1031.06 512.64 1051.34 634.96 1035.39 634.96 1016.15 512.64 m 1013.16 494.09 l 1008.89 466.92 1023.55 466.92 1028.06 494.09 1013.16 494.09 m 1046.69 512.64 l 1061.64 512.64 1064.15 526.37 b 1064.49 523.35 1065.53 520.64 1067.34 518.32 1069.14 516 1071.34 514.21 1073.93 512.86 1076.53 511.6 1079.28 510.93 1082.12 510.93 l 1086.67 535.79 b 1084.77 536.02 1082.75 536.48 1080.64 537.24 1078.51 537.93 1076.52 538.93 1074.64 540.16 1072.78 541.46 1071.31 543 1070.15 544.78 1069.04 546.63 1068.58 548.8 1068.69 551.13 l 1084.07 634.96 1068.08 634.96 1046.69 512.64 m 1090.37 512.64 l 1105.28 512.64 1130.77 634.96 1114.82 634.96 1090.37 512.64 m 1086.59 494.09 l 1081.16 466.92 1095.82 466.92 1101.48 494.09 1086.59 494.09 m 1138.6 592.89 l 1111.19 466.92 1125.75 466.92 1154.12 592.4 b 1155.17 597.06 1156.33 600.74 1157.68 603.7 1159.03 606.59 1160.65 608.75 1162.58 610.07 1164.5 611.4 1166.89 612.06 1169.69 612.06 l 1171.68 612.06 1176.12 636.41 1169.42 636.41 b 1164.73 636.41 1160.51 635.04 1156.7 632.15 1152.92 629.35 1149.48 624.7 1146.49 618.32 1143.5 611.89 1140.9 603.46 1138.6 592.89 l 1138.6 592.89 m 1215.14 637.77 b 1208.51 637.77 1202.74 636.07 1197.9 632.57 1193.05 629.18 1188.96 624.28 1185.67 618.07 1182.38 611.81 1179.75 604.53 1177.75 596.16 l 1166.27 548.02 b 1164.34 539.92 1163.74 533.04 1164.42 527.43 1165.12 521.84 1167.02 517.57 1170.1 514.58 1173.21 511.6 1177.46 510.19 1182.83 510.19 1188.2 510.19 1193.17 511.6 1197.75 514.58 1202.34 517.57 1206.4 521.84 1209.94 527.43 1213.49 533.04 1216.39 539.92 1218.56 548.02 l 1231.45 596.16 b 1233.68 604.44 1234.78 611.73 1234.74 617.98 1234.7 624.28 1233.17 629.18 1230.09 632.57 1227.01 636.07 1222.02 637.77 1215.14 637.77 l 1215.14 637.77 m 1209.37 614.97 b 1212.75 614.97 1215.13 613.64 1216.54 611.07 1217.94 608.5 1217.84 604.03 1216.16 597.55 l 1202.97 546.71 b 1201.41 540.69 1199.34 536.48 1196.86 534.11 1194.35 531.75 1191.42 530.61 1187.98 530.53 1184.74 530.61 1182.43 531.75 1181.03 534.11 1179.68 536.48 1179.74 540.69 1181.23 546.71 l 1193.8 597.55 b 1195.4 604.03 1197.43 608.5 1200.02 611.07 1202.61 613.64 1205.71 614.97 1209.37 614.97 l 1209.37 614.97 m 1224.67 512.64 l 1239.62 512.64 1243.53 526.37 b 1243.56 523.35 1244.33 520.64 1245.9 518.32 1247.46 516 1249.48 514.21 1251.93 512.86 1254.4 511.6 1257.09 510.93 1259.93 510.93 l 1267.01 535.79 b 1265.13 536.02 1263.17 536.48 1261.13 537.24 1259.07 537.93 1257.18 538.93 1255.43 540.16 1253.7 541.46 1252.38 543 1251.41 544.78 1250.49 546.63 1250.25 548.8 1250.6 551.13 l 1274.54 634.96 1258.55 634.96 1224.67 512.64)}Războiul vampirilor
+Dialogue: 0,0:02:06.86,0:02:14.32,DedzuyaSigns,,0,0,0,,{\an2\pos(740,860)\fnLibre Franklin Medium\fsp10\c&HE0C8B8&\alpha&HC0&\blur0.9\t(0,700,0.8,\alpha&H00&)\t(6460,0,1.2,\alpha&HF0&)}Paris
+Dialogue: 0,0:08:01.75,0:08:06.63,DedzuyaSigns,,0,0,0,,{\an2\pos(1100,350)\fad(400,800)\fscx130\fscy130\fnLibre Franklin Medium\fsp30\c&HC1C9B9&\1a&H20&\blur0.9}SIECS
+Dialogue: 0,0:08:01.75,0:08:06.63,DedzuyaSigns,,0,0,0,,{\an8\pos(1080,340)\fad(400,800)\fscx56\fscy56\fnLibre Franklin Medium\c&HC1C9B9&\1a&H20&\blur0.9}(Serviciul de Informații \NExterne și Contraspionaj)
+Dialogue: 0,0:50:11.01,0:50:13.01,More/ She Wants Real Love TL,,0,0,0,,Miugoki sae mo
+Dialogue: 0,0:50:13.11,0:50:16.73,More/ She Wants Real Love TL,,0,0,0,,Dekinaku naru hodo no kuchimoto
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Bara no hanataba niaiso na Woman
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Toorisugiteku otokotachi wa minna furikaeru
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Ayashige na kimi dare demo sugu Knock out
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Karada no oku made tsukisasaru you na koe
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Heart de kiitara
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,You know? Break up!
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Sonna kimi demo
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Dokoka kurai kage o hikizuri
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Sabishisugiru yo sono yokogao Lonely
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Kimi o yoku shiru yatsura wa
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Sorotte kou iu no sa
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Ano ko no koto wa wasurero yo to Why me?
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Akiramekirarenai
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Donna ni kurushikutemo
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Kakushita himitsu o boku ni oshiete kure
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Umarekaware tara
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Hontou no koi ga shitai
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Motto aisarete aishite kureru made
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,More Love
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Chikazuku otoko
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Takusan tashika ni iru keredo
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Watashi no mune ni nokoru hito inai
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Shinjite ikeru
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Koi ga tooku hanarete shimau
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Naze konna ni mo kanashisugiru no ka
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Donna ni aishite
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Donna ni aisarete mo
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Kotoba ni dekinai munashisa shika nakute
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,She wants more,
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,She wants real love
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Dare yori shiawase o
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Umarekaware tara
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Hontou no koi ga shitai
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,Motto aisarete aishite kureru made
+Dialogue: 0,0:00:00.00,0:00:00.00,More/ She Wants Real Love TL,,0,0,0,,More Love
+Dialogue: 0,0:08:06.63,0:08:07.73,DedzuyaSigns,,0,0,0,,
