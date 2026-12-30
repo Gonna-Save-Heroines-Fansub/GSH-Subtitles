@@ -588,66 +588,66 @@ Dialogue: 0,0:08:01.75,0:08:06.63,DedzuyaSigns,,0,0,0,,{\an8\pos(1080,340)\fad(4
 Dialogue: 0,0:12:17.76,0:12:19.97,DedzuyaSigns,,0,0,0,,{\an2\pos(740,860)\fscx110\fscy110\fnLibre Franklin SemiBold\c&HD1CBBA&\blur0.9\fad(450,700)}Și tu...
 Dialogue: 0,0:52:22.12,0:52:31.38,DedzuyaSigns,,0,0,0,,{\fad(1700,0)\an9\fnLibre Baskerville\i1\fsp1\b1\c&HAC8A80&\blur1.4\pos(1370,40)\fscx120\fscy120\t(6860,0,1,\c&H000000&)}Sfârșit
 Dialogue: 0,0:50:10.71,0:50:16.73,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\move(1420,-30,1420,20,0,300)\blur6\t(0,300,1,\blur2)\xshad0.001\alpha&HFF&\4a&H00&\ko0}Mă blochez atunci când îți văd buzele senzuale
-Dialogue: 1,0:50:10.71,0:50:16.73,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\bord0\move(1420,-30,1420,20,0,300)\blur2\t(0,300,1,\blur0.8)}Mă blochez atunci când îți văd buzele senzuale
+Dialogue: 1,0:50:10.71,0:50:16.73,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,-30,1420,20,0,300)\bord0\blur2\fad(300,0)\t(0,300,\blur0.8)}Mă blochez atunci când îți văd buzele senzuale
 Dialogue: 0,0:50:16.73,0:50:17.03,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\move(1420,20,1420,70)\blur3\t(\blur6)\xshad0.001\alpha&HFF&\4a&H00&\ko0}Mă blochez atunci când îți văd buzele senzuale
-Dialogue: 1,0:50:16.73,0:50:17.03,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\bord0\move(1420,20,1420,70)\blur0.8\t(\blur2)}Mă blochez atunci când îți văd buzele senzuale
+Dialogue: 1,0:50:16.73,0:50:17.03,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,20,1420,70)\bord0\blur0.8\fad(0,300)\t(\blur2)}Mă blochez atunci când îți văd buzele senzuale
 Dialogue: 0,0:50:16.64,0:50:22.04,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\move(1420,-30,1420,20,0,300)\blur6\t(0,300,1,\blur2)\xshad0.001\alpha&HFF&\4a&H00&\ko0}Ești genul de femeie care arată perfect cu un buchet de trandafiri
-Dialogue: 1,0:50:16.64,0:50:22.04,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\bord0\move(1420,-30,1420,20,0,300)\blur2\t(0,300,1,\blur0.8)}Ești genul de femeie care arată perfect cu un buchet de trandafiri
+Dialogue: 1,0:50:16.64,0:50:22.04,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,-30,1420,20,0,300)\bord0\blur2\fad(300,0)\t(0,300,\blur0.8)}Ești genul de femeie care arată perfect cu un buchet de trandafiri
 Dialogue: 0,0:50:22.04,0:50:22.34,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\move(1420,20,1420,70)\blur3\t(\blur6)\xshad0.001\alpha&HFF&\4a&H00&\ko0}Ești genul de femeie care arată perfect cu un buchet de trandafiri
-Dialogue: 1,0:50:22.04,0:50:22.34,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\bord0\move(1420,20,1420,70)\blur0.8\t(\blur2)}Ești genul de femeie care arată perfect cu un buchet de trandafiri
+Dialogue: 1,0:50:22.04,0:50:22.34,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,20,1420,70)\bord0\blur0.8\fad(0,300)\t(\blur2)}Ești genul de femeie care arată perfect cu un buchet de trandafiri
 Dialogue: 0,0:50:22.45,0:50:28.31,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\move(1420,-30,1420,20,0,300)\blur6\t(0,300,1,\blur2)\xshad0.001\alpha&HFF&\4a&H00&\ko0}Toți bărbații își întorc privirea după tine
-Dialogue: 1,0:50:22.45,0:50:28.31,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\bord0\move(1420,-30,1420,20,0,300)\blur2\t(0,300,1,\blur0.8)}Toți bărbații își întorc privirea după tine
+Dialogue: 1,0:50:22.45,0:50:28.31,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,-30,1420,20,0,300)\bord0\blur2\fad(300,0)\t(0,300,\blur0.8)}Toți bărbații își întorc privirea după tine
 Dialogue: 0,0:50:28.31,0:50:28.61,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\move(1420,20,1420,70)\blur3\t(\blur6)\xshad0.001\alpha&HFF&\4a&H00&\ko0}Toți bărbații își întorc privirea după tine
-Dialogue: 1,0:50:28.31,0:50:28.61,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\bord0\move(1420,20,1420,70)\blur0.8\t(\blur2)}Toți bărbații își întorc privirea după tine
+Dialogue: 1,0:50:28.31,0:50:28.61,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,20,1420,70)\bord0\blur0.8\fad(0,300)\t(\blur2)}Toți bărbații își întorc privirea după tine
 Dialogue: 0,0:50:28.29,0:50:33.63,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\move(1420,-30,1420,20,0,300)\blur6\t(0,300,1,\blur2)\xshad0.001\alpha&HFF&\4a&H00&\ko0}Ești atât de sexy și misterioasă, încât poți face pe oricine să leșine
-Dialogue: 1,0:50:28.29,0:50:33.63,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\bord0\move(1420,-30,1420,20,0,300)\blur2\t(0,300,1,\blur0.8)}Ești atât de sexy și misterioasă, încât poți face pe oricine să leșine
+Dialogue: 1,0:50:28.29,0:50:33.63,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,-30,1420,20,0,300)\bord0\blur2\fad(300,0)\t(0,300,\blur0.8)}Ești atât de sexy și misterioasă, încât poți face pe oricine să leșine
 Dialogue: 0,0:50:33.63,0:50:33.93,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\move(1420,20,1420,70)\blur3\t(\blur6)\xshad0.001\alpha&HFF&\4a&H00&\ko0}Ești atât de sexy și misterioasă, încât poți face pe oricine să leșine
-Dialogue: 1,0:50:33.63,0:50:33.93,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\bord0\move(1420,20,1420,70)\blur0.8\t(\blur2)}Ești atât de sexy și misterioasă, încât poți face pe oricine să leșine
+Dialogue: 1,0:50:33.63,0:50:33.93,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,20,1420,70)\bord0\blur0.8\fad(0,300)\t(\blur2)}Ești atât de sexy și misterioasă, încât poți face pe oricine să leșine
 Dialogue: 0,0:50:33.66,0:50:39.46,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\move(1420,-30,1420,20,0,300)\blur6\t(0,300,1,\blur2)\xshad0.001\alpha&HFF&\4a&H00&\ko0}Vocea ta suavă îmi mângâie sufletul
-Dialogue: 1,0:50:33.66,0:50:39.46,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\bord0\move(1420,-30,1420,20,0,300)\blur2\t(0,300,1,\blur0.8)}Vocea ta suavă îmi mângâie sufletul
+Dialogue: 1,0:50:33.66,0:50:39.46,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,-30,1420,20,0,300)\bord0\blur2\fad(300,0)\t(0,300,\blur0.8)}Vocea ta suavă îmi mângâie sufletul
 Dialogue: 0,0:50:39.46,0:50:39.76,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\move(1420,20,1420,70)\blur3\t(\blur6)\xshad0.001\alpha&HFF&\4a&H00&\ko0}Vocea ta suavă îmi mângâie sufletul
-Dialogue: 1,0:50:39.46,0:50:39.76,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\bord0\move(1420,20,1420,70)\blur0.8\t(\blur2)}Vocea ta suavă îmi mângâie sufletul
+Dialogue: 1,0:50:39.46,0:50:39.76,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,20,1420,70)\bord0\blur0.8\fad(0,300)\t(\blur2)}Vocea ta suavă îmi mângâie sufletul
 Dialogue: 0,0:50:39.54,0:50:44.67,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\move(1420,-30,1420,20,0,300)\blur6\t(0,300,1,\blur2)\xshad0.001\alpha&HFF&\4a&H00&\ko0}Dar dacă-mi voi asculta inima, sunt sigur că mi-o vei frânge
-Dialogue: 1,0:50:39.54,0:50:44.67,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\bord0\move(1420,-30,1420,20,0,300)\blur2\t(0,300,1,\blur0.8)}Dar dacă-mi voi asculta inima, sunt sigur că mi-o vei frânge
+Dialogue: 1,0:50:39.54,0:50:44.67,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,-30,1420,20,0,300)\bord0\blur2\fad(300,0)\t(0,300,\blur0.8)}Dar dacă-mi voi asculta inima, sunt sigur că mi-o vei frânge
 Dialogue: 0,0:50:44.67,0:50:44.97,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\move(1420,20,1420,70)\blur3\t(\blur6)\xshad0.001\alpha&HFF&\4a&H00&\ko0}Dar dacă-mi voi asculta inima, sunt sigur că mi-o vei frânge
-Dialogue: 1,0:50:44.67,0:50:44.97,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\bord0\move(1420,20,1420,70)\blur0.8\t(\blur2)}Dar dacă-mi voi asculta inima, sunt sigur că mi-o vei frânge
+Dialogue: 1,0:50:44.67,0:50:44.97,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,20,1420,70)\bord0\blur0.8\fad(0,300)\t(\blur2)}Dar dacă-mi voi asculta inima, sunt sigur că mi-o vei frânge
 Dialogue: 0,0:50:45.66,0:50:51.61,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\move(1420,-30,1420,20,0,300)\blur6\t(0,300,1,\blur2)\xshad0.001\alpha&HFF&\4a&H00&\ko0}Chiar și tu pari să ascunzi un trecut întunecat
-Dialogue: 1,0:50:45.66,0:50:51.61,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\bord0\move(1420,-30,1420,20,0,300)\blur2\t(0,300,1,\blur0.8)}Chiar și tu pari să ascunzi un trecut întunecat
+Dialogue: 1,0:50:45.66,0:50:51.61,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,-30,1420,20,0,300)\bord0\blur2\fad(300,0)\t(0,300,\blur0.8)}Chiar și tu pari să ascunzi un trecut întunecat
 Dialogue: 0,0:50:51.61,0:50:51.91,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\move(1420,20,1420,70)\blur3\t(\blur6)\xshad0.001\alpha&HFF&\4a&H00&\ko0}Chiar și tu pari să ascunzi un trecut întunecat
-Dialogue: 1,0:50:51.61,0:50:51.91,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\bord0\move(1420,20,1420,70)\blur0.8\t(\blur2)}Chiar și tu pari să ascunzi un trecut întunecat
-Dialogue: 0,0:50:51.58,0:50:56.91,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\move(1420,-30,1420,20,0,300)\blur6\t(0,300,1,\blur2)\xshad0.001\alpha&HFF&\4a&H00&\ko0}Pari atât de singură, privindu-te din profil
-Dialogue: 1,0:50:51.58,0:50:56.91,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\bord0\move(1420,-30,1420,20,0,300)\blur2\t(0,300,1,\blur0.8)}Pari atât de singură, privindu-te din profil
-Dialogue: 0,0:50:56.91,0:50:57.21,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\move(1420,20,1420,70)\blur3\t(\blur6)\xshad0.001\alpha&HFF&\4a&H00&\ko0}Pari atât de singură, privindu-te din profil
-Dialogue: 1,0:50:56.91,0:50:57.21,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\bord0\move(1420,20,1420,70)\blur0.8\t(\blur2)}Pari atât de singură, privindu-te din profil
+Dialogue: 1,0:50:51.61,0:50:51.91,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,20,1420,70)\bord0\blur0.8\fad(0,300)\t(\blur2)}Chiar și tu pari să ascunzi un trecut întunecat
+Dialogue: 0,0:50:51.58,0:50:56.91,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\move(1420,-30,1420,20,0,300)\blur6\t(0,300,1,\blur2)\xshad0.001\alpha&HFF&\4a&H00&\ko0}Pari atât de singură când te privesc din profil
+Dialogue: 1,0:50:51.58,0:50:56.91,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,-30,1420,20,0,300)\bord0\blur2\fad(300,0)\t(0,300,\blur0.8)}Pari atât de singură când te privesc din profil
+Dialogue: 0,0:50:56.91,0:50:57.21,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\move(1420,20,1420,70)\blur3\t(\blur6)\xshad0.001\alpha&HFF&\4a&H00&\ko0}Pari atât de singură când te privesc din profil
+Dialogue: 1,0:50:56.91,0:50:57.21,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,20,1420,70)\bord0\blur0.8\fad(0,300)\t(\blur2)}Pari atât de singură când te privesc din profil
 Dialogue: 0,0:50:57.40,0:51:03.19,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\move(1420,-30,1420,20,0,300)\blur6\t(0,300,1,\blur2)\xshad0.001\alpha&HFF&\4a&H00&\ko0}Toți cei care te-au cunoscut îmi spun același lucru:
-Dialogue: 1,0:50:57.40,0:51:03.19,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\bord0\move(1420,-30,1420,20,0,300)\blur2\t(0,300,1,\blur0.8)}Toți cei care te-au cunoscut îmi spun același lucru:
+Dialogue: 1,0:50:57.40,0:51:03.19,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,-30,1420,20,0,300)\bord0\blur2\fad(300,0)\t(0,300,\blur0.8)}Toți cei care te-au cunoscut îmi spun același lucru:
 Dialogue: 0,0:51:03.19,0:51:03.49,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\move(1420,20,1420,70)\blur3\t(\blur6)\xshad0.001\alpha&HFF&\4a&H00&\ko0}Toți cei care te-au cunoscut îmi spun același lucru:
-Dialogue: 1,0:51:03.19,0:51:03.49,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\bord0\move(1420,20,1420,70)\blur0.8\t(\blur2)}Toți cei care te-au cunoscut îmi spun același lucru:
+Dialogue: 1,0:51:03.19,0:51:03.49,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,20,1420,70)\bord0\blur0.8\fad(0,300)\t(\blur2)}Toți cei care te-au cunoscut îmi spun același lucru:
 Dialogue: 0,0:51:03.25,0:51:07.20,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\move(1420,-30,1420,20,0,300)\blur6\t(0,300,1,\blur2)\xshad0.001\alpha&HFF&\4a&H00&\ko0}„E mai bine să stai departe de ea”
-Dialogue: 1,0:51:03.25,0:51:07.20,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\bord0\move(1420,-30,1420,20,0,300)\blur2\t(0,300,1,\blur0.8)}„E mai bine să stai departe de ea”
+Dialogue: 1,0:51:03.25,0:51:07.20,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,-30,1420,20,0,300)\bord0\blur2\fad(300,0)\t(0,300,\blur0.8)}„E mai bine să stai departe de ea”
 Dialogue: 0,0:51:07.20,0:51:07.50,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\move(1420,20,1420,70)\blur3\t(\blur6)\xshad0.001\alpha&HFF&\4a&H00&\ko0}„E mai bine să stai departe de ea”
-Dialogue: 1,0:51:07.20,0:51:07.50,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\bord0\move(1420,20,1420,70)\blur0.8\t(\blur2)}„E mai bine să stai departe de ea”
+Dialogue: 1,0:51:07.20,0:51:07.50,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,20,1420,70)\bord0\blur0.8\fad(0,300)\t(\blur2)}„E mai bine să stai departe de ea”
 Dialogue: 0,0:51:07.07,0:51:08.78,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\move(1420,-30,1420,20,0,300)\blur6\t(0,300,1,\blur2)\xshad0.001\alpha&HFF&\4a&H00&\ko0}De ce ești tu aleasa inimii mele?
-Dialogue: 1,0:51:07.07,0:51:08.78,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\bord0\move(1420,-30,1420,20,0,300)\blur2\t(0,300,1,\blur0.8)}De ce ești tu aleasa inimii mele?
+Dialogue: 1,0:51:07.07,0:51:08.78,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,-30,1420,20,0,300)\bord0\blur2\fad(300,0)\t(0,300,\blur0.8)}De ce ești tu aleasa inimii mele?
 Dialogue: 0,0:51:08.78,0:51:09.08,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\move(1420,20,1420,70)\blur3\t(\blur6)\xshad0.001\alpha&HFF&\4a&H00&\ko0}De ce ești tu aleasa inimii mele?
-Dialogue: 1,0:51:08.78,0:51:09.08,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\bord0\move(1420,20,1420,70)\blur0.8\t(\blur2)}De ce ești tu aleasa inimii mele?
+Dialogue: 1,0:51:08.78,0:51:09.08,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,20,1420,70)\bord0\blur0.8\fad(0,300)\t(\blur2)}De ce ești tu aleasa inimii mele?
 Dialogue: 0,0:51:08.70,0:51:14.48,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\move(1420,-30,1420,20,0,300)\blur6\t(0,300,1,\blur2)\xshad0.001\alpha&HFF&\4a&H00&\ko0}Indiferent cât de mult sufăr, nu pot renunța la tine
-Dialogue: 1,0:51:08.70,0:51:14.48,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\bord0\move(1420,-30,1420,20,0,300)\blur2\t(0,300,1,\blur0.8)}Indiferent cât de mult sufăr, nu pot renunța la tine
+Dialogue: 1,0:51:08.70,0:51:14.48,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,-30,1420,20,0,300)\bord0\blur2\fad(300,0)\t(0,300,\blur0.8)}Indiferent cât de mult sufăr, nu pot renunța la tine
 Dialogue: 0,0:51:14.48,0:51:14.78,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\move(1420,20,1420,70)\blur3\t(\blur6)\xshad0.001\alpha&HFF&\4a&H00&\ko0}Indiferent cât de mult sufăr, nu pot renunța la tine
-Dialogue: 1,0:51:14.48,0:51:14.78,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\bord0\move(1420,20,1420,70)\blur0.8\t(\blur2)}Indiferent cât de mult sufăr, nu pot renunța la tine
+Dialogue: 1,0:51:14.48,0:51:14.78,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,20,1420,70)\bord0\blur0.8\fad(0,300)\t(\blur2)}Indiferent cât de mult sufăr, nu pot renunța la tine
 Dialogue: 0,0:51:14.50,0:51:22.49,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\move(1420,-30,1420,20,0,300)\blur6\t(0,300,1,\blur2)\xshad0.001\alpha&HFF&\4a&H00&\ko0}Vreau să-ți aflu chiar și cele mai întunecate secrete
-Dialogue: 1,0:51:14.50,0:51:22.49,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\bord0\move(1420,-30,1420,20,0,300)\blur2\t(0,300,1,\blur0.8)}Vreau să-ți aflu chiar și cele mai întunecate secrete
+Dialogue: 1,0:51:14.50,0:51:22.49,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,-30,1420,20,0,300)\bord0\blur2\fad(300,0)\t(0,300,\blur0.8)}Vreau să-ți aflu chiar și cele mai întunecate secrete
 Dialogue: 0,0:51:22.49,0:51:22.79,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\move(1420,20,1420,70)\blur3\t(\blur6)\xshad0.001\alpha&HFF&\4a&H00&\ko0}Vreau să-ți aflu chiar și cele mai întunecate secrete
-Dialogue: 1,0:51:22.49,0:51:22.79,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\bord0\move(1420,20,1420,70)\blur0.8\t(\blur2)}Vreau să-ți aflu chiar și cele mai întunecate secrete
+Dialogue: 1,0:51:22.49,0:51:22.79,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,20,1420,70)\bord0\blur0.8\fad(0,300)\t(\blur2)}Vreau să-ți aflu chiar și cele mai întunecate secrete
 Dialogue: 0,0:51:23.30,0:51:35.06,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\move(1420,-30,1420,20,0,300)\blur6\t(0,300,1,\blur2)\xshad0.001\alpha&HFF&\4a&H00&\ko0}De m-aș mai naște încă o data, vreau să simt iubirea adevărată
-Dialogue: 1,0:51:23.30,0:51:35.06,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\bord0\move(1420,-30,1420,20,0,300)\blur2\t(0,300,1,\blur0.8)}De m-aș mai naște încă o data, vreau să simt iubirea adevărată
+Dialogue: 1,0:51:23.30,0:51:35.06,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,-30,1420,20,0,300)\bord0\blur2\fad(300,0)\t(0,300,\blur0.8)}De m-aș mai naște încă o data, vreau să simt iubirea adevărată
 Dialogue: 0,0:51:35.06,0:51:35.36,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\move(1420,20,1420,70)\blur3\t(\blur6)\xshad0.001\alpha&HFF&\4a&H00&\ko0}De m-aș mai naște încă o data, vreau să simt iubirea adevărată
-Dialogue: 1,0:51:35.06,0:51:35.36,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\bord0\move(1420,20,1420,70)\blur0.8\t(\blur2)}De m-aș mai naște încă o data, vreau să simt iubirea adevărată
+Dialogue: 1,0:51:35.06,0:51:35.36,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,20,1420,70)\bord0\blur0.8\fad(0,300)\t(\blur2)}De m-aș mai naște încă o data, vreau să simt iubirea adevărată
 Dialogue: 0,0:51:34.94,0:51:49.10,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\move(1420,-30,1420,20,0,300)\blur6\t(0,300,1,\blur2)\xshad0.001\alpha&HFF&\4a&H00&\ko0}Așa că iubește-mă până voi învăța și eu, la rândul meu, să iubesc
-Dialogue: 1,0:51:34.94,0:51:49.10,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\bord0\move(1420,-30,1420,20,0,300)\blur2\t(0,300,1,\blur0.8)}Așa că iubește-mă până voi învăța și eu, la rândul meu, să iubesc
+Dialogue: 1,0:51:34.94,0:51:49.10,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,-30,1420,20,0,300)\bord0\blur2\fad(300,0)\t(0,300,\blur0.8)}Așa că iubește-mă până voi învăța și eu, la rândul meu, să iubesc
 Dialogue: 0,0:51:49.10,0:51:49.40,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\move(1420,20,1420,70)\blur3\t(\blur6)\xshad0.001\alpha&HFF&\4a&H00&\ko0}Așa că iubește-mă până voi învăța și eu, la rândul meu, să iubesc
-Dialogue: 1,0:51:49.10,0:51:49.40,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\bord0\move(1420,20,1420,70)\blur0.8\t(\blur2)}Așa că iubește-mă până voi învăța și eu, la rândul meu, să iubesc
+Dialogue: 1,0:51:49.10,0:51:49.40,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,20,1420,70)\bord0\blur0.8\fad(0,300)\t(\blur2)}Așa că iubește-mă până voi învăța și eu, la rândul meu, să iubesc
 Dialogue: 0,0:51:49.01,0:51:54.56,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\move(1420,-30,1420,20,0,300)\blur6\t(0,300,1,\blur2)\xshad0.001\alpha&HFF&\4a&H00&\ko0}Arată-mi ce înseamnă iubirea
-Dialogue: 1,0:51:49.01,0:51:54.56,More/She Wants Real Love TL,,0,0,0,fx,{\fad(300,0)\bord0\move(1420,-30,1420,20,0,300)\blur2\t(0,300,1,\blur0.8)}Arată-mi ce înseamnă iubirea
+Dialogue: 1,0:51:49.01,0:51:54.56,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,-30,1420,20,0,300)\bord0\blur2\fad(300,0)\t(0,300,\blur0.8)}Arată-mi ce înseamnă iubirea
 Dialogue: 0,0:51:54.56,0:51:54.86,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\move(1420,20,1420,70)\blur3\t(\blur6)\xshad0.001\alpha&HFF&\4a&H00&\ko0}Arată-mi ce înseamnă iubirea
-Dialogue: 1,0:51:54.56,0:51:54.86,More/She Wants Real Love TL,,0,0,0,fx,{\fad(0,300)\bord0\move(1420,20,1420,70)\blur0.8\t(\blur2)}Arată-mi ce înseamnă iubirea
+Dialogue: 1,0:51:54.56,0:51:54.86,More/She Wants Real Love TL,,0,0,0,fx,{\move(1420,20,1420,70)\bord0\blur0.8\fad(0,300)\t(\blur2)}Arată-mi ce înseamnă iubirea
